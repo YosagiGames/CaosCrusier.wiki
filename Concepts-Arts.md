@@ -1,15 +1,15 @@
-## Objetivo
+# Processo de Desenvolvimento Artístico
 
-## Sumário
-Processo Inicial
-- Parte Artística Inicial dos Personagens
-- Parte Artística Inicial das Fases
+### Concepts Arts Iniciais dos Personagens
+### Concepts Arts Iniciais das Fases
 
-Desenvolvimento
-- Turn Around dos Personagens
+## Desenvolvimento
 
-Finalização
-- Arte Definitiva dos Personagens Colorida
-- Arte Definitiva dos Cenários
-- Artes dos Trajes Pilotos
-- Artes dos Capacetes
+### Turn Around dos Personagens
+
+## Artes Finalizadas
+
+### Arte Definitiva Colorida dos Personagens 
+### Arte Definitiva dos Cenários
+### Artes dos Trajes (Pilotos)
+### Artes dos Capacetes
