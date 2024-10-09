@@ -1,8 +1,12 @@
-## Objetivo
+# Processo de Desenvolvimento e Programação C#
 
-## Sumário
-- Programação da Movimentação dos Personagens
-- Script Câmera
-- Programação dos Fatores Dificuldades de cada Cenário
-- Habilidade dos Personagens
-- Sistema de Pontuação
+
+## Movimentação dos Personagens
+
+## Script Câmera 
+
+## Fatores Dificuldades das Pistas
+
+## Habilidade dos Personagens
+
+## Sistema de Pontuação
