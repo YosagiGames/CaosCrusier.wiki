@@ -3,11 +3,11 @@
 ### Concepts Arts Iniciais dos Personagens
 ### Concepts Arts Iniciais das Fases
 
-## Desenvolvimento
+# Desenvolvimento
 
 ### Turn Around dos Personagens
 
-## Artes Finalizadas
+# Artes Finalizadas
 
 ### Arte Definitiva Colorida dos Personagens 
 ### Arte Definitiva dos Cenários
