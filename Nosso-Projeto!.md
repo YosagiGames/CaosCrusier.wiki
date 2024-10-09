@@ -15,5 +15,8 @@ Caos Cruiser possui o objetivo de ser intuitivo, imersivo e uma fonte de entrete
 
 
 
+(observações: Todas as empresas citadas são empresas fantasias).
+
+
 
 
