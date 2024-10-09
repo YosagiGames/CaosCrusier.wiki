@@ -9,7 +9,7 @@ Atualmente, os habitantes de Annes também se desenvolveram, mas em um ritmo mui
 
 ## Nossos Personagens, Habilidades e Pilotos!
 
-### **Ultravioleta **
+### **Ultravioleta**
 
 O carro que explora toda a extrema tecnologia japonesa, contando com flutuadores para lidar com o antigo e novo terreno japonês, próprio para curvas de alta e baixa velocidade e áreas com direção mais cautelosa, Criado em um projeto do governo japonês para mostrar sua autoridade e seu alto e rápido avanço ao mundo, os mecânicos Welli Ichi e Will Anata, os dois ousaram em toda criação do carro, o combustível vindo da matéria-prima fujiana e com um sistema de aerodinâmica ativa, transformando um carro em uma supermáquina a caminho de dominar a competição. Sua aparência explora toda a essência neo japonesa com a forma de uma antiga máquina de competição alemã que dominou as corridas de longa duração com sua ousada ideia de unidade de potência nos períodos pré-terremotos.
 
