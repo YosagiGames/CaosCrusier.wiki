@@ -23,10 +23,11 @@ Aparência: Homem de 84 anos (corredor mais velho da lista), esguio, careca com 
 
 História: Tashi vive sua vida em Pokhara, vivendo de forma simples na agricultura. Ele entrou no mundo das corridas através de seu neto, mostrando seu talento e controle no volante enquanto aprendia a dirigir. Tashi apesar da grande habilidade sentia uma dificuldade na pilotagem pela falta de acessibilidade e sempre acabava se desgastando muito. Ao meio de buscas para pilotos experientes a federação japonesa acabou encontrando Tashi e viu nela o piloto perfeito para seu carro da mais alta tecnologia.
 
+##
+
 ### Caçador
 
 Um carro revolucionando a engenharia biológica e mecânica brasileira feito a partir de um experimento do doutor Nildo alvejante e o mecânico Alano Domingues que planejavam criar uma máquina mortífera mas falharam, porém não descartaram o projeto e foram adaptando ele após o anúncio da grande corrida Caos Crusier. O carro era um protótipo de uma marca italiana que foi feita uma fusão com um lobo de uma espécie antiga que costumavam andar em linha para serem mais velozes, então o carro adotou tais características e seguindo o regulamento da competição ele foi aceito como um carro competidor. Sua aparência é amedrontadora com um osso da mandíbula de um lobo sobre o carro, deixando-o aterrorizante, causando uma ameaça ao carro da frente, dado a sua habilidade anciã.
-
 
 #### Habilidade - **Caça intensa**
 
@@ -38,6 +39,8 @@ Ao permanecer X segundos no vácuo de outro carro, [] ganha um aumento consider�
 Aparência: Mulher de 25 anos, corpo médio, estatura média, olhos pretos, pele parda com cabelos curtos ondulados e castanhos (possui uma mecha de cor roxa).
 
 História: Nasceu na cidade de Libéria, tendo vivido de seus 12 aos seus 22 no Brasil. Maria era filha de uma corredora de carros da Costa Rica e de um mergulhador brasileiro. Viveu no brasil durante sua adolescência, então sabe tanto espanhol quanto português brasileiro e é bem situada em ambas as culturas. Ela segue a carreira da mãe como corredora e atualmente está entre uma das melhores. Na busca do Brasil pelos pilotos, foi realizada uma pequena competição com os atuais melhores pilotos que tivessem cidadania brasileira, Maria então acabou no topo da competição superando todos seus adversários, incluindo o seu maior rival Luis Amilton.
+
+##
 
 ### E.V.A
 
@@ -55,6 +58,7 @@ Aparência: Mulher de 29 anos, branca e alta, cabelos cacheados ruivos e olhos v
 História: Nascida em Gisborne, Ava foi criada no porto e sempre teve paixão pelo oceano e pelas suas criaturas. Ela viajava no alto-mar com o pai e sempre apreciou essas viagens, se tornando uma motonauta na juventude. Seu talento no jet-ski é tanto que mesmo em um carro ela se sobressai como pilota. Com os grandes terremotos que ocorreram pelo mundo a nova Zelândia acabou afundando no oceano e Ava e sua família tiveram de fugir para a Austrália, então com o tempo ela foi se dedicando a carreira de piloto, ganhando diversos campeonatos regionais até chegar ao topo. Mesmo com toda a fama, a elite
 Australiana não gosta de Ava por conta de seu estilo e nacionalidade, porém isso não impediu Platun de escolher ela como a grande pilota para representar o país na Caos Cruiser.
 
+##
 
 ### Raptor
 
@@ -70,6 +74,8 @@ Aparência: Homem de 19 anos (corredor mais novo da lista), estatura média, cor
 
 História: Petroski nasceu e cresceu na cidade de Breslávia, sendo desde sempre um prodígio nos esportes com seus rápidos raciocínio, reflexos e velocidade. Seus pais são professores em uma universidade, porém ele decidiu seguir uma carreira que exija mais de seus talentos. Petroski viajava direto por diversos países da Europa e em uma das viagens para o Reino Unido ele acabou agradando alguns engenheiros que o chamaram para testar um novo carro incrível que estavam projetando, o carro em questão era o “nome do carro” que se comportou melhor do que o esperado com Petroski. Após isso, o governo britânico proclamou Petroski como piloto do Raptor.
 
+##
+
 ### Apophis
 
 O orgulho egipcio, Apophis é o que o povo harimo tem seu maior prazer em ver funcionando, aos tempos antigos quando ainda tinham uma grande parceria com uma empresa de veículos super confiáveis e de grande desempenho em eventos automobilísticos de grande duração, eles dominavam a competição com uma máquina revolucionária que usava despressurização para se manter correndo. Relembrando os tempos antigos eles conseguiram recuperar a máquina e colocar sua cultura harimo. Então com sua carroceria frontal mais baixa e traseira mais alta o carro é capaz de rampar seus adversários à frente. Sua aparência pode ser ameaçada pela serpente escondida e até minimalista, mas pode pegar de surpresa seus adversários.
@@ -80,10 +86,12 @@ Ao colidir com outro carro, [] ganha um impulso de velocidade e joga o adversár
 
 #### Piloto: **Aten Tausert - Egipicio**
 
-Aparencia: Homem de 45 anos de idade, alto, um pouco acima do peso, negro, olhos azuis e cabelos castanhos lizos.
+Aparência: Homem de 45 anos de idade, alto, um pouco acima do peso, negro, olhos azuis e cabelos castanhos lizos.
 
 História: Aten foi nascido e criado no Cairo, e foi desde cedo apresentado à tecnologia de seu país por ser filho de um cientista famoso. Sua paixão pelas corridas nasceu após ele acompanhar seu irmão, que por sua vez era piloto de um trem bala que percorria todo o rio Nilo. Desde então, Aten decidiu dedicar sua vida às corridas, atrás daquele sentimento da alta velocidade que experienciou com seu irmão. Aten criou um grande vínculo com Harimo por conta de sua tecnologia avançada e seus experimentos com velocidades, a grande cidade promovia testes em formas de corrida para ver seus veículos. Aten por seu amor pela velocidade sempre tentava participar e por conta de seu alto desempenho em tais testes ele foi chamado para pilotar a grande máquina
 egípcia.
+
+##
 
 ### Mercúrio
 
@@ -98,6 +106,8 @@ O Mercúrio foi a criação do povo de Annes mesmo que estejam realizando a corr
 Aparência: Mulher de 30 anos, pálida, estatura média, atlética, cabelos amarrados loiros, cicatriz no olho, olhos castanhos.
 
 História: Nascida em São Petersburgo, se tornou uma soldado do governo durante sua maioridade. Após um ferimento grave se aposentou do cargo, mas foi chamada para ser uma piloto em uma base de pesquisas no Antárctica. Yelena aceita e vai viver no continente inóspito da Antártica. Suas habilidades se destacaram tanto que, mesmo sendo apenas um soldado em uma missão, foi convidada para o campeonato como representante do povo de Annes.
+
+##
 
 
 ## Nossas Pistas!
