@@ -101,7 +101,7 @@ O Mercúrio foi a criação do povo de Annes mesmo que estejam realizando a corr
 
 É o carro naturalmente mais veloz dentre a seleção, compensando com menor estabilidade.
 
-#### Piloto: **Aten Tausert - Egipicio**
+#### Piloto: **Yelena Papova - Antarctica**
 
 Aparência: Mulher de 30 anos, pálida, estatura média, atlética, cabelos amarrados loiros, cicatriz no olho, olhos castanhos.
 
