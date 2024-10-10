@@ -87,7 +87,7 @@ Ao colidir com outro carro, [] ganha um impulso de velocidade e joga o adversár
 
 **Aparência:** Homem de 19 anos (corredor mais novo da lista), estatura média, corpo magro, cabelos longos e loiros arrumados em tranças em sua nuca, olhos vermelhos, pele branca.
 
-**História:** Petroski nasceu e cresceu na cidade de Breslávia, sendo desde sempre um prodígio nos esportes com seus rápidos raciocínio, reflexos e velocidade. Seus pais são professores em uma universidade, porém ele decidiu seguir uma carreira que exija mais de seus talentos. Petroski viajava direto por diversos países da Europa e em uma das viagens para o Reino Unido ele acabou agradando alguns engenheiros que o chamaram para testar um novo carro incrível que estavam projetando, o carro em questão era o “nome do carro” que se comportou melhor do que o esperado com Petroski. Após isso, o governo britânico proclamou Petroski como piloto do Raptor.
+**História:** Petroski nasceu e cresceu na cidade de Breslávia, sendo desde sempre um prodígio nos esportes com seus rápidos raciocínio, reflexos e velocidade. Seus pais são professores em uma universidade, porém ele decidiu seguir uma carreira que exija mais de seus talentos. Petroski viajava direto por diversos países da Europa e em uma das viagens para o Reino Unido ele acabou agradando alguns engenheiros que o chamaram para testar um novo carro incrível que estavam projetando, o carro em questão era o “Raptor” que se comportou melhor do que o esperado com Petroski. Após isso, o governo britânico proclamou Petroski como piloto do Raptor.
 
 ##
 
