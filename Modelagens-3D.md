@@ -5,7 +5,7 @@
 
 ### Modelagens dos Cenários (abordar respectivamente cada país com fotos, ângulos etc)
 
-### Modelagem dos Personagens (abordar respectivamente cada país com fotos, ângulos, partes específicas de destaque)
+### Modelagem dos Personagens (abordar respectivamente cada personagem com fotos, ângulos, partes específicas de destaque)
 
 
 ## Processo de Desenvolvimento
