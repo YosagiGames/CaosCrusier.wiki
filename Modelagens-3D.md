@@ -5,6 +5,31 @@
 
 ### Modelagens dos Cenários (abordar respectivamente cada país com fotos, ângulos etc)
 
+#### Cenários
+
+ - **Australia - Melbourne**
+
+##### elementos
+
+ - **Brasil - Guarapári**
+
+##### elementos
+
+ - **Egito - Harimo**
+
+##### elementos
+
+ - **Japão - Fujikawa**
+
+##### elementos
+
+ - **Reino Unido - NeoLondres**
+
+##### elementos
+
+
+
+
 ### Modelagem dos Personagens (abordar respectivamente cada personagem com fotos, ângulos, partes específicas de destaque)
 
 
