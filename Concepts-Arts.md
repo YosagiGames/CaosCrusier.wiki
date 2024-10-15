@@ -5,8 +5,12 @@
 #### Apophis Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Apophis/917.png" width="600">
 
+***
+
 #### Caçador Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Cacador/Ferrari1.jpeg" width="600">
+
+***
 
 #### E.V.A Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/E.V.A/GT40.png" width="600">
@@ -140,12 +144,36 @@ width="600">
 #### Ultravioleta Turn Around
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/TurnAroundPersonagens/Ultravioleta/print.png" width="600">
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/TurnAroundPersonagens/Ultravioleta/audir8cima.png" width="400" height="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/TurnAroundPersonagens/Ultravioleta/audir8cima.png" width="600">
 
 # Artes Finalizadas
 
 ### Arte Definitiva Colorida dos Personagens 
 
+#### Apophis Arte Pintada
+
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/porsche917.jpeg" width="600">
+
+#### Caçador Arte Pintada
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/Ferrari%20250Cor.jpeg" width="600">
+
+#### E.V.A Arte Pintada
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/fordgt40.jpeg" width="600">
+
+#### Mercúrio Arte Pintada
+ 
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/porsche936.jpeg" width="600">
+
+#### Raptor Arte Pintada
+
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/porsche936.jpeg" width="600">
+
+#### Ultravioleta Arte Pintada
+
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/audior8.jpeg" width="600">
+
+
+<img src="" width="600">
 ### Arte Definitiva dos Cenários
 
 ### Artes dos Trajes (Pilotos)
