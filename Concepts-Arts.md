@@ -40,6 +40,29 @@
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/s_%20mato%20(2).jpg" width="600">
 
+#### Austrália Concept Art
+
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20AustraliaCenario1.jpg" width="600">
+
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20AustraliaCenario2.jpg" width="600">
+
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO.jpg" width="600">
+
+#### Reino Unido Concept Art
+
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20ReinoUnidoCenario1.jpg" width="600">
+
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20ReinoUnidoCenario2.jpg" width="600">
+
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20ReinoUnidoCenario3.jpg" width="600">
+
+#### Japão Concept Art
+
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20(1).jpg" width="600">
+
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20JapaoCenario2.jpg" width="600">
+
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20JapaoCenario3.jpg" width="600">
 
 # Desenvolvimento
 
