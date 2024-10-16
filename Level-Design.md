@@ -33,6 +33,26 @@ Para montar o level design, com exceção do Egito, foram analisadas as pistas d
 
 # Desafios
 
+## Austrália
+
+O desafio da pista australiana é uma neblina densa que vem das fábricas e toda a fumaça que paira por Melbourne, dificultando a visibilidade da pista, fazendo o jogador ficar apreensivo sem saber o que pode vir a frente.
+
+## Brasil
+
+Os desafios na pista do Brasil são diversos, árvores e bondinhos caídos atrapalhando o caminho, buracos espalhados pela pista e rampas que podem ajudar (ou dificultar) o jogador.
+
+## Egito
+
+O desafio do Egito é um flash de luz que 
+
+## Japão
+
+
+
+## Reino Unido
+
+
+
 # Fluxos de Níveis 
 
 # Balanceamento de Dificuldade 
