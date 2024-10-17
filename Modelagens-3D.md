@@ -43,6 +43,20 @@
 - Torres ponte - Torres presentes na lateral da ponte, antes de seu inicio.
 <img width="800" src="https://github.com/user-attachments/assets/df6b12fc-1f9d-489f-b309-d7891cbfcf88">
 
+- Fabrica fase 3 - Presente da terceira parte do circuito essa fabrica é bem maior e mais detalhada que a primeira, com chaminés, tubos e grandes cilindros de vapor.
+
+<img width="800" src="https://github.com/user-attachments/assets/8e094915-5ca8-4884-99d6-cb2765431aa8">
+
+- Ponte do trem - Localizada atravessando o circuito por cima, esta ponte é onde passa o trem de Melbourne soltando todo seu vapor.
+
+<img width = "800" src="https://github.com/user-attachments/assets/fe5fedf8-74b5-42d5-914c-61200586fb4f">
+
+- Trem Melbourne - Trem característica de Melbourne com uma estética agressiva e única, seguindo estilos Steampunk e mais da época do vapor.
+
+<img width = "800" src="https://github.com/user-attachments/assets/11df00a2-cdd3-460a-82f2-70552521f0b9">
+<img width = "800" src="https://github.com/user-attachments/assets/620b3e59-0333-4822-9b91-3b0be687ee39">
+
+
 ***
 
  ##### Brasil - Guarápari
