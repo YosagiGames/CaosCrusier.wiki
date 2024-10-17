@@ -11,7 +11,7 @@
 
 - **elementos**
 - Ponte fase 1 - Ponte que esta presente entre os prédios na fase um da Austrália, tem uma estetica mais industrial de estilo Steampunk.
-<img width = "800" src="https://github.com/user-attachments/assets/c8f003d4-9a59-472b-85c2-4dad29e507cc">
+<img width = "800" src="https://github.com/user-attachments/assets/464caf3f-d1c3-4912-b775-28101a4dfc87">
 
 
 - **elementos**
