@@ -10,6 +10,10 @@
  ##### Australia - Melbourne
 
 - **elementos**
+
+- Pista Australia - Pista do respectivo pais, com curvas de alta e baixa velocidade, contém uma lateral de pista bem alta.
+<img width="800" src="https://github.com/user-attachments/assets/9ad4d730-cb91-49af-81a5-9f9ce8940e92">
+
 - Ponte fase 1 - Ponte que esta presente entre os prédios na fase um da Austrália, tem uma estética mais industrial de estilo Steampunk.
 
 <img width = "800" src="https://github.com/user-attachments/assets/464caf3f-d1c3-4912-b775-28101a4dfc87">
@@ -17,9 +21,28 @@
 
 - Predios fase 1 - Diferentes tipos de prédios presentes na fase 1 para gerar uma diversidade durante o decorrer da fase. Os prédios seguem uma estética mais vitoriana e antiga
 
-<img width="800" src="https://github.com/user-attachments/assets/e24ed80c-2a37-4c3e-b15d-1c91334786a6">
+<img width="800" src="https://github.com/user-attachments/assets/cac05c1d-4559-4ccb-927e-ef363e584c22">
+
+- Fabrica Fase 1 - fabrica presente ao fim da primeira parte da Austrália com uma estética bem industrial e agressiva.
+<img width="800" src="https://github.com/user-attachments/assets/0aa4587f-67dc-4331-abb3-64f8ff7ee261">
 
 
+- Ponte fase 2 -  Ponte bem característica da fase 2 da Austrália contém aspectos da arquitetura presente na Austrália atualmente, baseada na ponte da baia de Sydney.
+
+<img width = "800" src="https://github.com/user-attachments/assets/b8b3bd62-0747-400b-a30c-33635b1c65b5">
+
+- Opera House - A Opera House é baseada na própria Opera House presente em Sydney na Austrália.
+
+<img width="800" src="https://github.com/user-attachments/assets/3e71c66a-7275-4c96-8de1-85adcf384468">
+<img width="800" src="https://github.com/user-attachments/assets/81affb75-71f1-4017-aea6-0e774c9edcdc">
+
+- Barreiras - Barreiras presentes na lateral da pista na segunda parte da pista.
+
+<img width="800" src="https://github.com/user-attachments/assets/5ab80a8a-abed-42be-9282-ac90a61ce9b8">
+
+***
+
+ ##### Brasil - Guarápari
 
 - **elementos**
 
