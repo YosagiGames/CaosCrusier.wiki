@@ -56,6 +56,18 @@
 <img width = "800" src="https://github.com/user-attachments/assets/11df00a2-cdd3-460a-82f2-70552521f0b9">
 <img width = "800" src="https://github.com/user-attachments/assets/620b3e59-0333-4822-9b91-3b0be687ee39">
 
+- Arquibancadas - São as arquibancadas presentes na fase 3, tem seu estilo mais antigo mesmo, bem simples.
+
+<img width="800" src="https://github.com/user-attachments/assets/477629d5-8992-4e32-9826-34336749cde8">
+
+- Grades de proteção - Grades de proteção em caso de colisão, contem engrenagens e tubos passando vapor por elas.
+
+<img width="800" src="https://github.com/user-attachments/assets/a25a9e2b-1c90-41b7-8e7b-3523996f3b18">
+
+- Tudo e Relogio - um grande tubo conectado a uma carcaça de relogio.
+
+<img width="800" src="https://github.com/user-attachments/assets/486cd9c1-d94c-4c0c-86a0-88192b8d2858">
+
 
 ***
 
