@@ -40,6 +40,9 @@
 
 <img width="800" src="https://github.com/user-attachments/assets/5ab80a8a-abed-42be-9282-ac90a61ce9b8">
 
+- Torres ponte - Torres presentes na lateral da ponte, antes de seu inicio.
+<img width="800" src="https://github.com/user-attachments/assets/df6b12fc-1f9d-489f-b309-d7891cbfcf88">
+
 ***
 
  ##### Brasil - Guarápari
