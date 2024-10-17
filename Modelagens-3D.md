@@ -10,8 +10,9 @@
  ##### Australia - Melbourne
 
 - **elementos**
+- Ponte fase 1 - Ponte que esta presente entre os prédios na fase um da Austrália, tem uma estetica mais industrial de estilo Steampunk.
+<img width = "700" src="https://github.com/user-attachments/assets/c8f003d4-9a59-472b-85c2-4dad29e507cc">
 
- ##### Brasil - Guarapári
 
 - **elementos**
 
