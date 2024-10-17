@@ -43,7 +43,7 @@ Os desafios na pista do Brasil são diversos, árvores e bondinhos caídos atrap
 
 ## Egito
 
-O desafio do Egito é um flash de luz que 
+O desafio do Egito é um flash de luz aleatório que cega o jogador
 
 ## Japão
 
