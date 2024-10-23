@@ -4,13 +4,120 @@
 ## Movimentação dos Personagens
 - Todos os carros, tanto os controlados pelo jogador quanto pela máquina, utilizam o mesmo comportamento para sua movimentação. Os carros são divididos por diferentes níveis de velocidade, que mudam sua aceleração escalar e velocidade máxima
 ### Lógica geral
-![Imagem do classe 1]()
+```
+public void DefirValores(float lvl, WheelCollider[] rodas, AnimationCurve curve, float[] marchas, Rigidbody rigid)
+{
+    torqueMax = 1500f + (lvl * 700f);
+    rpmMax = 2750f + (lvl * 450f);
+    rpmMin = 480f + (lvl * 300f);
+    freio = (torqueMax * 5f) + (2500f * lvl);
+    rodasGuias = rodas;
+    curva = curve;
+    racioMarchas = marchas;
+    rb = rigid;
+    marchaAtual = 0;
+    indoFrente = true;
+}
+```
 - O primeiro método da classe define os principais valores que serão usados para a movimentação do carro. Este é uma método que é chamada apenas uma vez, ou seja, só é utilizado quando o carro passa a existir.
 
-![Imagem do Script 2]()
+```
+   public void DefinirDirecao(float acel, float senti)
+   {
+       acc = acel;
+       sent = senti;
+   }
+```
 - Esta é um método que define a aceleração e o sentido do carro, direções verticais e horizontais respectivamente. Este método é constantemente atualizado.
 
-![Imagem do Script 3]()
+```
+public void Andar(UnityEngine.Vector3 up, float lvl, UnityEngine.Vector3 forwardR)
+{
+    //guia do carro
+    for(int i = 0; i < rodasGuias.Length / 2; i++)
+    {
+        rodasGuias[i].steerAngle = sent * curva.Evaluate(vel) * (1 + (((6f / (lvl + 0.5f)) - 2f) / 4f));
+    }
+    if (sent == 0) {
+        for (int i = 0; i < rodasGuias.Length / 2; i++)
+        {
+            rodasGuias[i].steerAngle = 0;
+        }
+    }
+
+    vel = Mathf.Floor(rb.velocity.magnitude * 3.6f);
+    rpm = Mathf.Floor(vel * racioMarchas[marchaAtual] * 5f);
+
+    if (!indoFrente)
+    { 
+        marchaAtual = 4;
+        rpmMax = 1000 + (lvl * 50);
+        rpmMin = 160 + (lvl * 100);
+    }
+    else
+    {
+        rpmMax = 2750f + (lvl * 450f);
+        rpmMin = 480f + (lvl * 300f);
+    }
+    if(rpm > rpmMax && indoFrente)
+    {
+        marchaAtual++;
+        if(marchaAtual == racioMarchas.Length)
+        {
+            marchaAtual--;
+        }
+    }
+    if(rpm < rpmMin && indoFrente)
+    {
+        marchaAtual--;
+        if(marchaAtual <  0){
+            marchaAtual = 0;
+        }
+    }
+
+    if (acc < 0f && vel == 0)
+    {
+        indoFrente = false;
+    }
+    else if (acc > 0f && vel == 0)
+    {
+        indoFrente = true;
+    }
+
+
+    carForca = forwardR * ((torqueMax / (marchaAtual + 1)) + (torqueMax / 1.25f));
+
+    if ((indoFrente && acc < 0) || (!indoFrente && acc > 0)) //freio
+    {
+        for (int i = 0; i < rodasGuias.Length; i++)
+        {
+            rodasGuias[i].brakeTorque = freio / 1.5f;
+        }
+        rb.AddTorque((up * (freio / 5) * vel / 55f) * sent);
+        acc = 0;
+    }
+    else
+    {
+        for (int i = 0; i < rodasGuias.Length; i++)
+        {
+            rodasGuias[i].brakeTorque = 0;
+        }
+    }
+
+    for (int i = 0; i < rodasGuias.Length / 2; i++)
+    {  
+        if((rpm > rpmMax && marchaAtual == 4) || acc == 0)
+        {
+            rodasGuias[i].motorTorque = 0;
+        }
+        else
+        {
+            rodasGuias[i].motorTorque = Mathf.Floor(carForca.magnitude * acc);
+        }
+    }
+            
+}
+```
 - Este é o método que efetivamente move o carro, funcionando em diversas partes.
    - **Guia do Carro**. Nesse segmento do método, é definida a angulação das rodas para guiar os carros. Para auxiliar essa rotação, é utilizado uma rotação com uma força externa para girar o carro para o sentido correto.
    - **Velocidade e RMP**. Aqui são definidos os valores de velocidade e RPM (rotações por minuto) do carro. Estes valores são utilizados para definir forças que influenciam no carro.
@@ -18,21 +125,198 @@
    - **Forças Exercidas no carro**. A primeira funcionalidade desse segmento é definir se  o carro está indo para frente ou para trás. Após isso, é verificado se a aceleração está no mesmo sentido que o carro está indo no momento e, caso não esteja, é aplicado uma força de travagem nas rodas para desacelerar o carro. Após isso, se o carro estiver indo no mesmo sentido que a aceleração, é feita uma equação para calcular a força que será exercida nas rodas.
 
 ### Input: Jogador
-![Imagem do Script do Jogador]()
+```
+public class CarroJogador : MonoBehaviour
+{
+    CarroBehavior car = new();
+
+    public GameObject carro;
+    public AnimationCurve curva;
+    public WheelCollider[] rodas;
+    public float[] marchas;
+
+    public float lvlVel;
+    private float acc;
+    private float sent;
+
+    bool contestadoE;
+    bool contestadoD;
+    public int ultrapassagens;
+
+    public TMP_Text _vel;
+    public TMP_Text _ult;
+
+    int pontuacao;
+
+    Rigidbody rb;
+
+
+    public Transform centro;
+    void Start()
+    {
+        rb = carro.GetComponent<Rigidbody>();
+        rb.centerOfMass = centro.localPosition; 
+        acc = 0;
+        sent = 0;
+        car.DefirValores(lvlVel, rodas, curva, marchas, rb);
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        sent = Input.GetAxis("Horizontal");
+        acc = Input.GetAxis("Vertical");
+        _vel.text = car.vel.ToString() + " KM/H";
+        _ult.text = ultrapassagens.ToString();
+
+    }
+    void FixedUpdate() 
+    {
+        car.DefinirDirecao(acc, sent);
+        car.Andar(transform.up, lvlVel, rodas[0].transform.forward);
+    }
+```
 - Um carro controlado pelo jogador, naturalmente possui um input definido pelo mesmo. A aceleração e o sentido são definidos pelo `Input` predefinido pela própria engine.
 ### Input: Máquina
-![Imagem do Script da IA]()
+```
+public class CarroIA : MonoBehaviour
+{
+    CarroBehavior mov = new CarroBehavior();
+    
+    Rigidbody rb;
+    Caminho[] rotas;
+    float vel;
+
+    public string rota;
+    public int atual;
+    public GameObject carro;
+    public AnimationCurve curva;
+    public WheelCollider[] rodas;
+    public int lvl;
+    public float[] marchas;
+
+    public Transform centro;
+    float acc;
+    float sent;
+
+    public bool passado = false;
+    private float lifeTime;
+
+    
+    // Start is called before the first frame update
+    void Start()
+    {
+        rb = carro.GetComponent<Rigidbody>();
+        rb.centerOfMass = centro.localPosition;
+        GameObject parentWaypoint = GameObject.Find($"Caminho-{rota}");
+        rotas = parentWaypoint.GetComponentsInChildren<Caminho>();
+        lifeTime = 10f;
+        mov.DefirValores(lvl, rodas,curva, marchas, rb);
+    }
+
+    void FixedUpdate() {
+        vel = rb.velocity.magnitude * 3.6f;
+
+        if (rotas[atual].velRecomendada * 3.6f > vel)
+        {
+            acc = 1f;
+        }
+        else
+        {
+            acc = -1f;
+        }
+
+        Vector3 dir = transform.InverseTransformPoint(new Vector3(rotas[atual].transform.position.x, transform.position.y, rotas[atual].transform.position.z));
+        sent = Mathf.Clamp((dir.x / dir.magnitude) * 5f, -1, 1);
+
+        if (Vector3.Distance(transform.position, rotas[atual].transform.position) < 10f)
+        {
+            atual++;
+            if(atual == rotas.Length)
+            {
+                atual = 0;
+            }
+        }
+        mov.DefinirDirecao(acc, sent);
+        mov.Andar(transform.up, lvl, rodas[1].transform.forward);
+
+       
+        if (passado)
+        {
+            if (lifeTime > 0) { 
+                lifeTime -= Time.deltaTime;
+            }
+            else
+            {
+                Destroy(carro);
+            }
+        }
+        else
+        {
+            lifeTime = 10f;
+        }
+    }
+}
+```
 - Um carro controlado pela máquina é guiado por "Waypoins" na pista e tem seus inputs definidos por eles. Cada waypoint possui um valor de velocidade armazenado em si, caso a velocidade armazenada no waypoint seja maior que a velocidade atual do carro, a aceleração será positiva, caso o contrario será negativa. Para definir o sentido, é utilizado o método `Clamp` para limitar a diferença da distancia do carro para o waypoint entre -1 e 1.
 
 
 ## Script Câmera 
 - Cada carro controlado pelo jogador possui uma câmera dinâmica atrelada a si. A câmera é programada para que acompanhe o carro e siga seus movimentos, para aumentar a imersão durante o jogo.
 
-![Imagem do Script 1]()
+```
+public class CarCam : MonoBehaviour
+{
+    Transform rootNode;
+    Transform carCam;
+    Transform car;
+    Rigidbody carPhysics;
+
+    public float rotationThreshold = 1f;
+    
+    public float cameraStickiness = 10.0f;
+
+    public float cameraRotationSpeed = 5.0f;
+
+    public float cameraH;
+
+    void Awake()
+    {
+        carCam = Camera.main.GetComponent<Transform>();
+        rootNode = GetComponent<Transform>();
+        car = rootNode.parent.GetComponent<Transform>();
+        carPhysics = car.GetComponent<Rigidbody>();
+    }
+
+    void Start()
+    {
+        // Detach the camera so that it can move freely on its own.
+        rootNode.parent = null;
+    }
+
+    void FixedUpdate()
+    {
+        Quaternion look;
+
+        rootNode.position = Vector3.Lerp(rootNode.position, new Vector3(car.position.x, car.position.y + cameraH, car.position.z), cameraStickiness * Time.fixedDeltaTime);
+
+        if (carPhysics.velocity.magnitude < rotationThreshold)
+        {
+            look = Quaternion.LookRotation(car.forward);
+        }
+        else
+        {
+            look = Quaternion.LookRotation(carPhysics.velocity.normalized);
+        }
+        
+        look = Quaternion.Slerp(rootNode.rotation, look, cameraRotationSpeed * Time.fixedDeltaTime);                
+        rootNode.rotation = look;
+    }
+}
+```
 - A função `Lerp` é utilizada para gerar um "atraso" na câmera do jogador, permitindo que a câmera vá tomando uma distancia cada vez maior quanto mais rápido o carro se move, ajudando na sensação de  velocidade.
 ![Demonstração da distancia da câmera aumentando]()
 
-![Imagem do Script 2]()
 - Esta é uma lógica simples que muda o sentido em que a câmera olha para o jogador dependendo da direção que o carro está se movendo. A câmera verifica se a velocidade vetorial do carro é maior que o valor de tolerância para a mudança de direção, quando a condição é atingida, a câmera rotaciona para a nova posição.
 ![Demonstração da mudança de sentido da câmera]()
 
@@ -43,5 +327,210 @@
 ## Fatores Dificuldades das Pistas
 
 ## Habilidade dos Personagens
+- 4(quatro) dos 6(seis) carros possuem habilidades únicas atreladas a si, com os dois excedentes sendo variações de valores de um carro mais rápido e instável e um carro mais lento e estável.
+### E.V.A.
+```
+public class EVA : MonoBehaviour
+{
+    public GameObject carro;
+
+    Rigidbody rb;
+    float vapor = 5f;
+    float cooldown = 10f;
+
+    void Start()
+    {
+        rb = carro.GetComponent<Rigidbody>();
+    }
+
+    void Update()
+    {
+        if(Input.GetKey(KeyCode.E) && vapor > 0)
+        {
+            rb.AddForce(transform.forward * 45f, ForceMode.Impulse);
+            vapor -= Time.deltaTime;
+            cooldown = 10f;
+        }
+        cooldown -= Time.deltaTime;
+        if(cooldown < 0)
+        {
+            cooldown = 0;
+        }
+        if(vapor != 10f && cooldown <= 0)
+        {
+            vapor += Time.deltaTime / 2f;
+            if(vapor > 5f){
+                vapor = 5f;
+            }
+        }
+    }
+}
+```
+- E.V.A. usa um valor interno de combustível para se impulsionar para frente. O valor de combustível (vapor) é diminuído a cada segundo quando se aperta o botão definido. Após alguns segundos de inatividade, o combustível começa a se auto preencher.
+
+### Raptor
+```
+public class Raptor : MonoBehaviour
+{
+    public GameObject carro;
+
+    Rigidbody rb;
+    RaycastHit Hit;
+
+    float cooldown = 0;
+    float hp = 100f;
+
+    float fImpacto;
+    void Start()
+    {
+        rb = carro.GetComponent<Rigidbody>();
+    }
+    void FixedUpdate() {
+        //Limita para que o cooldown não passe de 0
+        if(cooldown <= 0)
+        {
+            cooldown = 0;
+        }
+        //Limita o HP a 100
+        if(hp > 100f)
+        {
+            hp = 100f;
+        }
+    }
+    void Update()
+    {
+        fImpacto = (Mathf.Pow(Mathf.Floor(rb.velocity.magnitude * 3.6f), 2f) * rb.mass) / 6f;
+        if (fImpacto < 8000)
+        {
+            fImpacto = 8000f;
+        }
+        cooldown -= Time.deltaTime;
+        if(cooldown <= 0){
+            hp += Time.deltaTime * 2.5f;
+        }
+    }
+    void OnCollisionEnter(Collision other)
+    {
+       if(other.gameObject.CompareTag("Carro"))
+       {
+            float sent;
+            if(hp >= 25.5f)
+            {
+                Rigidbody rbAlvo = other.gameObject.GetComponent<Rigidbody>();
+
+                if(other.gameObject.transform.position.x > transform.position.x)
+                {
+                    sent = 1f;
+                }
+                else
+                {
+                    sent = -1f;
+                }
+
+                rbAlvo.AddForce(other.gameObject.transform.right * fImpacto *  sent);
+
+                cooldown = 5f;
+                hp -= 25.5f;
+                rb.AddForce(transform.forward * fImpacto);
+            }
+            else
+            {
+                rb.AddForce(-transform.up * fImpacto * 6);
+            }
+       }
+    }
+}
+
+```
+- Raptor possui uma barra de vida que é desgastada quando é colidido com outro carro. Ao colidir, Raptor ganha um impulso de velocidade de acordo com sua velocidade atual e sua própria massa. Caso tente colidir com um carro e não possua pontos de vida o bastante, Raptor terá uma penalidade em seu movimento. Os pontos de vida se regeneram após alguns segundos de inatividade.
+
+### Apophis
+```
+public class Apophis : MonoBehaviour
+{
+    public GameObject eu;
+    Rigidbody rb;
+    Collision colisorFrente;
+    float cooldown = 8f;
+    void Start(){
+        rb = eu.GetComponent<Rigidbody>();
+    }
+    void FixedUpdate() 
+    {
+        cooldown -= Time.deltaTime;
+        if(cooldown <= 0){
+            cooldown = 0;
+        }
+        
+    }
+    void Update()
+    {
+        Debug.Log(cooldown);
+    }
+    void OnCollisionEnter(Collision collision) 
+    {
+        if(collision.contacts[0].thisCollider.name == "rampa (1)" && collision.gameObject.CompareTag("Carro") && cooldown <= 0f)
+        {
+            Debug.Log("Contato");
+            Rigidbody rbAlvo = collision.gameObject.GetComponent<Rigidbody>();
+            rbAlvo.AddForce((-transform.forward * (rb.mass * Mathf.Pow(rb.velocity.magnitude * 3.6f, 2) / 2) + (rbAlvo.mass / 2f * transform.up)) / 5f);
+            rb.AddForce((transform.forward * rbAlvo.mass) + (-transform.up * rbAlvo.mass));
+            cooldown = 8f;
+        }
+    }
+}
+```
+- Apophis funciona com base em seus colisores. Quando um carro colide com o colisor de sua rampa, é aplicada uma força direta ao carro alvo, o lançando para cima. Apophis ganha um aumento momentâneo de velocidade e só pode lançar carros após um determinado tempo.
+
+### Caçador
+```
+public class Cacador : MonoBehaviour
+{
+    public GameObject carro;
+    Rigidbody rb;
+
+    float velAcumulada = 0; 
+    bool noVacuo = false;
+
+    void Start()
+    {
+        rb = carro.GetComponent<Rigidbody>();
+    }
+
+    void FixedUpdate()
+    {
+        if (Physics.Raycast(transform.position, transform.forward, out RaycastHit hit, 18f))
+        {
+            if(hit.collider.gameObject.tag == "Carro") 
+            { 
+                noVacuo = true;
+                velAcumulada += Time.deltaTime * 1.5f;
+                if (velAcumulada > 15f) 
+                {
+                    velAcumulada = 15f;
+                }
+            }
+        }
+        else
+        {
+            noVacuo = false;
+        }
+
+        if (!noVacuo)
+        {
+            if (velAcumulada > 0)
+            {
+                rb.AddForce(transform.forward * velAcumulada, ForceMode.Acceleration);
+                velAcumulada -= Time.deltaTime * 3f;
+                if (velAcumulada < 0f)
+                {
+                    velAcumulada = 0f;
+                }
+            }
+        }
+    }
+}
+```
+- O caçador identifica se existe um carro em sua frente, enquanto isso acontecer, é acumulado um valor de velocidade interna. Após sair de trás de um carro, o valor de velocidade é descarregado por partes. O caçador não possui um tempo de espera para poder ativar sua habilidade.
 
 ## Sistema de Pontuação
