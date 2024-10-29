@@ -55,4 +55,15 @@ O desafio do Egito é um flash de luz aleatório que cega o jogador
 
 # Fluxos de Níveis 
 
+A ordem que os níveis de Caos Crusier seguem não é sequencial, ou seja, fica a critério do jogador decidir qual fase ele irá jogar e toda a sequência após ela, no entanto, é bom ter em mente que cada nível tem sua dificuldade própria, assim sendo interessante de se jogar do mais fácil até o mais difícil, aumentando gradualmente.
+
 # Balanceamento de Dificuldade 
+
+A forma para determinar o nível de dificuldade das fases foi a análise de 4 (quatro) fatores principais:
+
+- Os desafios do nível em questão;
+- A quantidade de ultrapassagens mínima para suceder no nível;
+- O tempo total da corrida;
+- A velocidade dos personagens não-jogáveis (NPC's).
+
+Estes fatores são de extrema importância para balancear as fases e decidir o nível de dificuldade, tendo em vista que cada fase tem uma configuração própria para dar ao jogador uma experiência única.
