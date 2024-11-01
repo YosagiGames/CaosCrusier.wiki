@@ -178,9 +178,7 @@ width="600">
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/audior8.jpeg" width="600">
 
-***
 
-<img src="" width="600">
 ### Arte Definitiva dos Cenários
 
 ***
