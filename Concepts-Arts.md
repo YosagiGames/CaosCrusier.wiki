@@ -172,21 +172,72 @@ width="600">
 
 #### Raptor Arte Pintada
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/porsche936.jpeg" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/mazda.jpeg" width="600">
 
 #### Ultravioleta Arte Pintada
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/audior8.jpeg" width="600">
 
+***
 
 <img src="" width="600">
 ### Arte Definitiva dos Cenários
 
+***
+
+#### Cenário Egito
+
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Egito/EgitoCenario1.jpg" width="600">
+
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Egito/Egito2Cor.jpg" width="600">
+
+***
+
+#### Cenário Brasil
+
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Brasil/brasil3.png" width="600">
+
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Brasil/s_%20mato1commato.png" width="600">
+
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Brasil/s_%20mato1semmato.png" width="600">
+
+***
+
+### Cenário Austrália
+
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Australia/AustraliaCenario1Cor.jpg" width="600">
+
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Australia/AustraliaCenario2Cor.jpg" width="600">
+
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Australia/AustraliaCenario3Cor.jpg" width="600">
+
+***
+
+#### Cenário Reino Unido 
+
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/ReinoUnido/ReinoUnidoCenario1Cor.jpg" width="600">
+
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/ReinoUnido/ReinoUnidoCenario2Cor.jpg" width="600">
+
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/ReinoUnido/ReinoUnidoCenario3Cor.jpg" width="600">
+
+***
+
+#### Cenário Japão
+
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Japao/JapaoCenario1Cor.jpg" width="600">
+
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Japao/JapaoCenario2Cor.jpg" width="600">
+
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Japao/JapaoCenario3Cor.jpg" width="600">
+
+***
+
 ### Artes dos Trajes (Pilotos)
 
-#### Uniformes Femininos ConceptArt
+#### Uniformes Femininos Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Uniformes%26CapacetesPilotos/RoupasFemininasConceptArt.png" width="800">
 
-#### Uniformes Masculinos ConceptArt
+#### Uniformes Masculinos Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Uniformes%26CapacetesPilotos/RoupasMasculinasConceptArt.png" width="800">
 ### Artes dos Capacetes
