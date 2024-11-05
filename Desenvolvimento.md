@@ -166,11 +166,15 @@ public class CarroJogador : MonoBehaviour
         acc = 0;
         sent = 0;
         car.DefirValores(lvlVel, rodas, curva, marchas, rb);
+        for (int i = 0; i < rodas.Length; i++)
+        {
+            rodas[i].ConfigureVehicleSubsteps(5, 12, 15); //Configurando as rodas
+        }
     }
 
     void Update()
     {
-        //Definição da direção dos carros
+        //Definindo da direção dos carros
         sent = Input.GetAxis("Horizontal");
         acc = Input.GetAxis("Vertical");
     }
@@ -233,7 +237,7 @@ public class CarroJogador : MonoBehaviour
             }
         }
 
-        if (!id1)
+        if (!id1) //caso esteja sendo ultrapassado
         {
             for (int i = 0; i < idTras.Length; i++)
             {
@@ -252,16 +256,16 @@ public class CarroJogador : MonoBehaviour
                 }
             }
         }
-
+        //se o carro oponente saiu do lado do carr
         if (id2 && idFrente.Length < hits2.Length) {
-            if (id1)
+            if (id1) //caso o jogador tenha ultrapassado
             {
                 carroOponente.GetComponent<CarroIA>().passado = true;
                 id1 = false;
                 id2 = false;
                 hits2 = null;
             }
-            else
+            else //caso o jogador seja passado
             {
                 carroOponente.GetComponent<CarroIA>().passado = false;
                 id1 = false;
@@ -274,18 +278,20 @@ public class CarroJogador : MonoBehaviour
 
 ```
 - Um carro controlado pelo jogador, naturalmente possui um input definido pelo mesmo. A aceleração e o sentido são definidos pelo `Input` predefinido pela própria engine.
+- O sistema de ultrapassagem funciona com base em Raycast. É criado um raio que parte das rodas para as laterais, cobrindo a largura da pista. Toda vez que um carro é identificado, ocorrem diversas verificações para determinar se o carro foi ultrapassado ou se o jogador foi deixado para trás. Essa verificação ocorre para todos os carros que forem identificados no Raycast, através do método ``RaycastAll``. Para verificar se um carro já foi ultrapassado, uma variável boolean interna dos carros IA se torna real caso o jogador ultrapasse e falsa caso o oposto aconteça.
 ### Input: Máquina
 ```
 public class CarroIA : MonoBehaviour
 {
     CarroBehavior mov = new CarroBehavior();
+    CarroJogador jogador;
     
     Rigidbody rb;
-    Caminho[] rotas;
+    Caminho[] rotas; //caminhos que os carros vão tomar na cena
     float vel;
 
-    public string rota;
-    public int atual;
+    public string rota; //qual rota o carro vai tomar
+    public int atual; //posição atual na rota
     public GameObject carro;
     public AnimationCurve curva;
     public WheelCollider[] rodas;
@@ -294,26 +300,29 @@ public class CarroIA : MonoBehaviour
 
     public Transform centro;
     float acc;
-    float sent;
+    public float sent;
 
     public bool passado = false;
-    private float lifeTime;
+    bool darPonto = true;
 
     
-    // Start is called before the first frame update
     void Start()
     {
+        jogador = GameObject.Find("player").GetComponentInChildren<CarroJogador>();
         rb = carro.GetComponent<Rigidbody>();
         rb.centerOfMass = centro.localPosition;
-        GameObject parentWaypoint = GameObject.Find($"Caminho-{rota}");
-        rotas = parentWaypoint.GetComponentsInChildren<Caminho>();
-        lifeTime = 10f;
+        GameObject parentWaypoint = GameObject.Find($"Caminho-{rota}"); //Acha a rota na cena para seguir
+        rotas = parentWaypoint.GetComponentsInChildren<Caminho>(); //"Caminho" guarda os valores de velocidade para o carro seguir
         mov.DefirValores(lvl, rodas,curva, marchas, rb);
+        for (int i = 0; i < rodas.Length; i++)
+        {
+            rodas[i].ConfigureVehicleSubsteps(5, 12, 15); //configurando as rodas
+        }
     }
 
     void FixedUpdate() {
         vel = rb.velocity.magnitude * 3.6f;
-
+        //Direção do carro
         if (rotas[atual].velRecomendada * 3.6f > vel)
         {
             acc = 1f;
@@ -337,20 +346,24 @@ public class CarroIA : MonoBehaviour
         mov.DefinirDirecao(acc, sent);
         mov.Andar(transform.up, lvl, rodas[1].transform.forward);
 
-       
-        if (passado)
-        {
-            if (lifeTime > 0) { 
-                lifeTime -= Time.deltaTime;
+        //Se o carro for passado e for apto a dar pontos
+        if (passado == darPonto) {
+            if (darPonto) {
+                jogador.ultrapassagens++; //ganha ultrapassagem se puder
             }
             else
             {
-                Destroy(carro);
+                jogador.ultrapassagens--; //perde ultrapassagem se não
             }
+            darPonto = !darPonto; //perde ou ganha novamente a capacidade de dar pontos
         }
-        else
+
+        if (passado) //destroi o carro uma vez que tome certa distancia do jogador ao ser passado
         {
-            lifeTime = 10f;
+            if (Vector3.Distance(transform.position, jogador.transform.position) > 20f ) { 
+                Destroy(carro);
+                Debug.Log("ponto");
+            }
         }
     }
 }
