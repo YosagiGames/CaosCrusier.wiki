@@ -183,10 +183,13 @@ public class CarroJogador : MonoBehaviour
 
     private void LateUpdate()
     {
+        //Chamada da função para verificar ultrapassagens 
         lancar(rodas[0].transform.position, rodas[2].transform.position, rodas[0].transform.right);
         lancar(rodas[1].transform.position, rodas[3].transform.position, -rodas[1].transform.right);
     }
 
+
+    //verificação de ultrapassagem
     Ray ray;
     RaycastHit[] idFrente;
 
@@ -212,19 +215,19 @@ public class CarroJogador : MonoBehaviour
         idTras = Physics.RaycastAll(ray3, 45f * sent.magnitude);
 
         
-
+        //primeira verificação
         for (int i = 0; i < idFrente.Length; i++) {
-            if (!idFrente[i].collider.gameObject.transform.parent.CompareTag("Mapa"))
+            if (!idFrente[i].collider.gameObject.transform.parent.CompareTag("Mapa")) //verifica se não é um elemento do mapa
             {
-                carroOponente = idFrente[i].collider.gameObject.transform.parent.parent.gameObject;
-                if (carroOponente.CompareTag("Carro"))
+                carroOponente = idFrente[i].collider.gameObject.transform.parent.parent.gameObject; //adiciona o componente principal do colisor de um carro
+                if (carroOponente.CompareTag("Carro")) //verifica se o elemento é um carro
                 {
-                    id1 = true;
+                    id1 = true; //a identificação 1 se torna real
                     hits2 = Physics.RaycastAll(ray2, 45f * sent.magnitude);
 
-                    if (hits2[i].collider.transform.parent.parent.gameObject.CompareTag("Carro"))
+                    if (hits2[i].collider.transform.parent.parent.gameObject.CompareTag("Carro")) //verifica se o componente principal do colisor é um carro
                     {
-                        id2 = true;
+                        id2 = true; //segunda verificação se torna real
                     }
                 }
             }
