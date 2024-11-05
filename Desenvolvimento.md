@@ -436,6 +436,156 @@ public class CarCam : MonoBehaviour
 
 ## Fatores Dificuldades das Pistas
 
+### Sol
+```
+public class Clarao : MonoBehaviour
+{
+    private Image img;
+    void Start()
+    {
+        img = GameObject.FindGameObjectWithTag("flash").GetComponent<Image>();
+        StartCoroutine(Flash());
+    }
+
+    public IEnumerator Flash()
+    {
+        yield return new WaitForSeconds(4f);
+
+        img.color = new Vector4(1,1,1,1);
+        Debug.Log("Bang");
+        float dissipar = 1f;
+        float mod = 0.01f;
+        float espera = 0f;
+
+        for (int i = 0; img.color.a > 0; i++) {
+            img.color = new Vector4(1, 1, 1, dissipar);
+            dissipar -= 0.025f;
+            mod = mod * 1.5f;
+            espera = 0.5f - mod;
+            if (espera < 0.1f) {
+                espera = 0.1f;
+            }
+            if (dissipar < 0f) { 
+                Destroy(gameObject);
+            }
+            yield return new WaitForSeconds(espera);
+        }
+    }
+}
+```
+- Ao se passar um tempo determinado, é instanciado um pequeno objeto com um EInumerator de tempo interno. Dado o tempo certo, o objeto é destruído e a tela fica branca, simulando um clarão. O efeito é criado aumentando o alfa de uma imagem branca em um canvas, diminuindo de pouco em pouco para voltar a deixar a tela visível.
+
+### Neblina/Fumaça
+```
+public class Nevoa : MonoBehaviour
+{
+    public float velocidade;
+    public float demora;
+    public float duracao;
+    public Color cor;
+    float cooldown;
+    bool avanco = false;
+
+    void Start()
+    {
+        RenderSettings.fog = false;
+        RenderSettings.fogColor = cor;
+        cooldown = demora;
+    }
+
+    void FixedUpdate()
+    {
+        if(cooldown > 0f)
+        {
+            cooldown -= Time.deltaTime;
+        }
+
+        if (cooldown < 0f && RenderSettings.fogDensity <= 0f) {
+            avanco = true;
+            RenderSettings.fog = true;
+        }
+
+
+        if (RenderSettings.fogDensity > 0.09f) {
+            avanco = false;
+        }
+    }
+
+    private void Update()
+    {
+        if (avanco)
+        {
+           RenderSettings.fogDensity += Time.deltaTime / velocidade;
+        }
+        else if(!avanco && cooldown <= 0f)
+        {
+           RenderSettings.fogDensity -= Time.deltaTime / velocidade;
+            if (RenderSettings.fogDensity < 0f) 
+            {
+                cooldown = demora;
+            }
+        }
+    }
+
+}
+```
+- Ao se passar um determinado tempo, a neblina começa a tomar conta da tela, limitando a visão do jogador. O efeito é feito ativando o `Fog` da cena e aumentando sua intensidade até um valor definido, invertendo seu avanço até 0 novamente.
+
+### Vento
+```
+public class Vento : MonoBehaviour
+{
+    public float forca;
+    float mod;
+    GameObject carro;
+    private void OnTriggerEnter(Collider other)
+    {
+        mod = Random.Range(1f, 1.5f);
+    }
+
+    private void OnTriggerStay(Collider other)
+    {
+        if (other.transform.parent.parent.CompareTag("Carro")){
+            carro = other.transform.parent.parent.gameObject;
+            Debug.Log("Força aplicada: " + forca * mod);
+            carro.GetComponent<Rigidbody>().AddForce((transform.right - transform.up) * forca * mod, ForceMode.Impulse);
+        }
+    }
+}
+```
+- Quando um carro entra no trigger de vento, é submetido a uma força externa que o empurra para as laterais da pista e atrapalha sua direção. A força utilizada cada vez que se entra muda aleatoriamente dentro de um intervalo determinado.
+
+### Pista Molhada
+```
+public class PistaMolhada : MonoBehaviour
+{
+    public WheelCollider RodaRua;
+    public WheelCollider RodaEscorrega;
+
+    private GameObject Carro;
+
+    private void OnTriggerEnter(Collider other)
+    {
+        Carro = other.gameObject.transform.parent.parent.gameObject;
+        for(int i = 0; i <  Carro.transform.Find("pneus").childCount; i++)
+        {
+            //Muda os valores dos Pneus
+            Carro.transform.Find("pneus").GetChild(i).GetComponent<WheelCollider>().sidewaysFriction = RodaEscorrega.sidewaysFriction;
+        }
+    }
+    private void OnTriggerExit(Collider other)
+    {
+        Carro = other.gameObject.transform.parent.parent.gameObject;
+        for (int i = 0; i < Carro.transform.Find("pneus").childCount; i++)
+        {
+            //Retorna os valores dos Pneus
+            Carro.transform.Find("pneus").GetChild(i).GetComponent<WheelCollider>().sidewaysFriction = RodaRua.sidewaysFriction;
+        }
+    }
+}
+```
+- Para simular a pista molhada, toda vez que um carro entra no colisão, os valores de física de suas rodas são alterados para que ele deslize mais, simulando assim uma pista escorregadia.
+
 ## Habilidade dos Personagens
 - 4(quatro) dos 6(seis) carros possuem habilidades únicas atreladas a si, com os dois excedentes sendo variações de valores de um carro mais rápido e instável e um carro mais lento e estável.
 ### E.V.A.
@@ -644,3 +794,93 @@ public class Cacador : MonoBehaviour
 - O caçador identifica se existe um carro em sua frente, enquanto isso acontecer, é acumulado um valor de velocidade interna. Após sair de trás de um carro, o valor de velocidade é descarregado por partes. O caçador não possui um tempo de espera para poder ativar sua habilidade.
 
 ## Sistema de Pontuação
+
+## Extras
+### Booster de velocidade
+- O booster de velocidade impulsiona o carro que passar por cima para frente, aumentando sua velocidade consideravelmente. Para identificar o carro, o Booster utiliza do método ´onTriggerEnter´.
+```
+public class speedpad : MonoBehaviour
+{
+    private void OnTriggerEnter(Collider collision)
+    {
+        Transform parent = collision.gameObject.transform.parent;
+        parent.gameObject.GetComponent<Rigidbody>().AddForce(collision.transform.forward * 1500f, ForceMode.Acceleration);
+    }
+}
+```
+
+### Spawn Trigger
+```
+public class CarroSpawn : MonoBehaviour
+{
+    [Tooltip("Pontos do mapa onde os carros serão invocados")]
+    public Transform[] SpawnPoints;
+
+    [Tooltip("GameObjects dos carros")]
+    public GameObject[] Carros;
+
+    [Tooltip("GameObject que vai guardar os carros instanciados")]
+    public GameObject IAParent;
+
+    [Tooltip("Qual o Waypoint atual para os carros seguirem")]
+    public int atual;
+
+    GameObject rotaAtual;
+    private float Cooldown;
+
+    private GameObject newCarro;
+    private string[] rota = {"a", "b", "c", "d", "e"}; //possíveis rotas para os carros
+
+    
+
+    private void FixedUpdate()
+    {
+        //para garantir que não sejam invocados carros repetidamente ao se passar no trigger
+        if(Cooldown > 0)
+        {
+            Cooldown -= Time.deltaTime;
+        }
+    }
+    private void OnTriggerEnter(Collider collision)
+    {
+        Transform parent = collision.gameObject.transform.parent.parent;
+        if(parent.parent.name == "player" && Cooldown <= 0)
+        {
+            Cooldown = 15f;
+            for (int i = 0; i < SpawnPoints.Length && IAParent.transform.childCount < 6; i++)
+            {
+                newCarro = Instantiate(Carros[i], SpawnPoints[i].transform.position,SpawnPoints[i].localRotation, IAParent.transform); //Instancia um novo carro na posição dos Spawn Points definidos
+                newCarro.GetComponentInChildren<CarroIA>().atual = atual; //Define o passo atual em sua rota
+                newCarro.GetComponentInChildren<CarroIA>().rota = rota[i]; //Define sua rota atual
+            }
+        }
+    }
+}   
+```
+- O SpawnTrigger é utilizado para recolocar carros na cena. Toda vez que o jogador passa por esse trigger, é invocado um número de carros até que se chegue em um limite.
+
+### Som dos carros
+```
+public class CarroSom : MonoBehaviour
+{
+    public float MaxPitch;
+    public float MinPitch;
+
+    public AudioSource AudioCarro;
+    public Rigidbody Carro;
+    void Start()
+    {
+        Carro = GetComponent<Rigidbody>();
+    }
+
+    void Update()
+    {
+        AudioCarro.pitch = MinPitch + (Carro.velocity.magnitude * 3.6f) / 300;
+        if (AudioCarro.pitch > MaxPitch)
+        {
+            AudioCarro.pitch = MaxPitch;
+        }
+    }
+}
+```
+- O som dos carros é tocado através de um componente `Audio Source`, tendo seu tom mudado em função de sua velocidade pelo script. O tom possui um valor mínimo e máximo que possa aucançar.
