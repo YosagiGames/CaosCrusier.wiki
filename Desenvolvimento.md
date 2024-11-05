@@ -151,12 +151,7 @@ public class CarroJogador : MonoBehaviour
     private float acc;
     private float sent;
 
-    bool contestadoE;
-    bool contestadoD;
-    public int ultrapassagens;
 
-    public TMP_Text _vel;
-    public TMP_Text _ult;
 
     int pontuacao;
 
