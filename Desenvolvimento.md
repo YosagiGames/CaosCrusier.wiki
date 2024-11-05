@@ -559,6 +559,7 @@ public class Raptor : MonoBehaviour
 public class Apophis : MonoBehaviour
 {
     public GameObject eu;
+    public GameObject rampa;
     Rigidbody rb;
     Collision colisorFrente;
     float cooldown = 8f;
@@ -573,19 +574,16 @@ public class Apophis : MonoBehaviour
         }
         
     }
-    void Update()
-    {
-        Debug.Log(cooldown);
-    }
     void OnCollisionEnter(Collision collision) 
     {
-        if(collision.contacts[0].thisCollider.name == "rampa (1)" && collision.gameObject.CompareTag("Carro") && cooldown <= 0f)
+        if(collision.contacts[0].thisCollider.name == rampa.name && collision.gameObject.CompareTag("Carro") && cooldown <= 0f)
         {
-            Debug.Log("Contato");
             Rigidbody rbAlvo = collision.gameObject.GetComponent<Rigidbody>();
-            rbAlvo.AddForce((-transform.forward * (rb.mass * Mathf.Pow(rb.velocity.magnitude * 3.6f, 2) / 2) + (rbAlvo.mass / 2f * transform.up)) / 5f);
+            rbAlvo.mass = 600f; //diminui a massa do alvo
+            rbAlvo.AddForce((-transform.forward * (rb.mass * Mathf.Pow(rb.velocity.magnitude * 3.6f, 2) / 2) + (rbAlvo.mass / 2f * transform.up)));
             rb.AddForce((transform.forward * rbAlvo.mass) + (-transform.up * rbAlvo.mass));
             cooldown = 8f;
+            collision.gameObject.GetComponent<CarroIA>().passado = true; //ultrapassa o alvo
         }
     }
 }
@@ -609,15 +607,17 @@ public class Cacador : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (Physics.Raycast(transform.position, transform.forward, out RaycastHit hit, 18f))
+        Debug.DrawLine(transform.position, transform.position + transform.forward * 20f, Color.red);
+        if (Physics.Raycast(transform.position, transform.forward, out RaycastHit hit, 20f))
         {
-            if(hit.collider.gameObject.tag == "Carro") 
-            { 
+            if(hit.collider.gameObject.transform.parent.parent.CompareTag("Carro")) 
+            {
+                Debug.Log("tun tun tun");
                 noVacuo = true;
-                velAcumulada += Time.deltaTime * 1.5f;
-                if (velAcumulada > 15f) 
+                velAcumulada += Time.deltaTime * 45f;
+                if (velAcumulada > 450f) 
                 {
-                    velAcumulada = 15f;
+                    velAcumulada = 450f;
                 }
             }
         }
@@ -631,7 +631,7 @@ public class Cacador : MonoBehaviour
             if (velAcumulada > 0)
             {
                 rb.AddForce(transform.forward * velAcumulada, ForceMode.Acceleration);
-                velAcumulada -= Time.deltaTime * 3f;
+                velAcumulada -= Time.deltaTime * 90f;
                 if (velAcumulada < 0f)
                 {
                     velAcumulada = 0f;
