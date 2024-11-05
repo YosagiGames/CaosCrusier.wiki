@@ -2,124 +2,136 @@
 
 
 ## Movimentação dos Personagens
-- Todos os carros, tanto os controlados pelo jogador quanto pela máquina, utilizam o mesmo comportamento para sua movimentação. Os carros são divididos por diferentes níveis de velocidade, que mudam sua aceleração escalar e velocidade máxima
+- Todos os carros, tanto os controlados pelo jogador quanto pela máquina, utilizam o mesmo comportamento para sua movimentação. Os carros são divididos por diferentes níveis de velocidade, que mudam sua aceleração escalar e velocidade máxima.
 ### Lógica geral
 ```
 public void DefirValores(float lvl, WheelCollider[] rodas, AnimationCurve curve, float[] marchas, Rigidbody rigid)
 {
-    torqueMax = 1500f + (lvl * 700f);
-    rpmMax = 2750f + (lvl * 450f);
-    rpmMin = 480f + (lvl * 300f);
-    freio = (torqueMax * 5f) + (2500f * lvl);
-    rodasGuias = rodas;
-    curva = curve;
-    racioMarchas = marchas;
-    rb = rigid;
-    marchaAtual = 0;
-    indoFrente = true;
+        torqueMax = 1000f + (lvl * 1500f);
+        rpmMax = 2000f + (lvl * 500f);
+        rpmMin = 500f + (lvl * 300f);
+        freio = (torqueMax * 7f) - (2500f * lvl);
+        rodasGuias = rodas;
+        curva = curve;
+        racioMarchas = marchas;
+        rb = rigid;
+        marchaAtual = 0;
+        indoFrente = true;
 }
 ```
 - O primeiro método da classe define os principais valores que serão usados para a movimentação do carro. Este é uma método que é chamada apenas uma vez, ou seja, só é utilizado quando o carro passa a existir.
+- Os valores que determinam as características dos carros são escalonadas de acordo com o nível. Os valores que se alteram em diferentes carros são:
+   - **torqueMax**: Determina a força máxima que será imprimida nas rodas dos carros, sendo efetivamente oque faz o carro se mover. A cada nível, essa força é aumentada.
+   - **rpmMax**: Determina quantas rotações por minuto são necessárias para que o carro troque de marcha. Essa característica é a responsável por delimitar a velocidade máxima de um carro. Quanto maior o nível, mais alto será o valor.
+   - **rpmMin**: Semelhante ao rpmMax, o rpmMin determina quantas rotações por minuto são necessárias para que o carro caia uma marcha. Quanto maior o nível, mais alto será o valor.
+   - **freio**: É a força imprimida nas rodas para parar seu movimento. Este valor é diretamente ligado ao torqueMax e ao nível.
 
 ```
-   public void DefinirDirecao(float acel, float senti)
-   {
-       acc = acel;
-       sent = senti;
-   }
+    public void DefinirDirecao(float acel, float senti)
+    {
+        acc = acel;
+        sent = senti;
+    }
 ```
 - Esta é um método que define a aceleração e o sentido do carro, direções verticais e horizontais respectivamente. Este método é constantemente atualizado.
 
 ```
-public void Andar(UnityEngine.Vector3 up, float lvl, UnityEngine.Vector3 forwardR)
-{
-    //guia do carro
-    for(int i = 0; i < rodasGuias.Length / 2; i++)
+    public void Andar(UnityEngine.Vector3 up, float lvl, UnityEngine.Vector3 forwardR)
     {
-        rodasGuias[i].steerAngle = sent * curva.Evaluate(vel) * (1 + (((6f / (lvl + 0.5f)) - 2f) / 4f));
-    }
-    if (sent == 0) {
-        for (int i = 0; i < rodasGuias.Length / 2; i++)
+        //direção do carro
+        for(int i = 0; i < rodasGuias.Length / 2; i++)
         {
-            rodasGuias[i].steerAngle = 0;
+            rodasGuias[i].steerAngle = sent * curva.Evaluate(vel) * (1 + (((6f / (lvl + 0.75f)) - 2f) / 6.5f));
         }
-    }
+        if (sent == 0) {
+            for (int i = 0; i < rodasGuias.Length / 2; i++)
+            {
+                rodasGuias[i].steerAngle = 0;
+            }
+        }
+        
 
-    vel = Mathf.Floor(rb.velocity.magnitude * 3.6f);
-    rpm = Mathf.Floor(vel * racioMarchas[marchaAtual] * 5f);
 
-    if (!indoFrente)
-    { 
-        marchaAtual = 4;
-        rpmMax = 1000 + (lvl * 50);
-        rpmMin = 160 + (lvl * 100);
-    }
-    else
-    {
-        rpmMax = 2750f + (lvl * 450f);
-        rpmMin = 480f + (lvl * 300f);
-    }
-    if(rpm > rpmMax && indoFrente)
-    {
-        marchaAtual++;
-        if(marchaAtual == racioMarchas.Length)
+        //velocidade e rpm
+        vel = Mathf.Floor(rb.velocity.magnitude * 3.6f);
+        rpm = Mathf.Floor(vel * racioMarchas[marchaAtual] * 5f);
+
+
+        //troca de marcha
+        if (!indoFrente) 
         {
-            marchaAtual--;
-        }
-    }
-    if(rpm < rpmMin && indoFrente)
-    {
-        marchaAtual--;
-        if(marchaAtual <  0){
-            marchaAtual = 0;
-        }
-    }
-
-    if (acc < 0f && vel == 0)
-    {
-        indoFrente = false;
-    }
-    else if (acc > 0f && vel == 0)
-    {
-        indoFrente = true;
-    }
-
-
-    carForca = forwardR * ((torqueMax / (marchaAtual + 1)) + (torqueMax / 1.25f));
-
-    if ((indoFrente && acc < 0) || (!indoFrente && acc > 0)) //freio
-    {
-        for (int i = 0; i < rodasGuias.Length; i++)
-        {
-            rodasGuias[i].brakeTorque = freio / 1.5f;
-        }
-        rb.AddTorque((up * (freio / 5) * vel / 55f) * sent);
-        acc = 0;
-    }
-    else
-    {
-        for (int i = 0; i < rodasGuias.Length; i++)
-        {
-            rodasGuias[i].brakeTorque = 0;
-        }
-    }
-
-    for (int i = 0; i < rodasGuias.Length / 2; i++)
-    {  
-        if((rpm > rpmMax && marchaAtual == 4) || acc == 0)
-        {
-            rodasGuias[i].motorTorque = 0;
+            //marcha ré
+            marchaAtual = 4;
+            rpmMax = 1000 + (lvl * 50);
+            rpmMin = 160 + (lvl * 100);
         }
         else
         {
-            rodasGuias[i].motorTorque = Mathf.Floor(carForca.magnitude * acc);
+            rpmMax = 2750f + (lvl * 450f);
+            rpmMin = 480f + (lvl * 300f);
         }
+        if(rpm > rpmMax && indoFrente)
+        {
+            marchaAtual++;
+            if(marchaAtual == racioMarchas.Length)
+            {
+                marchaAtual--;
+            }
+        }
+        if(rpm < rpmMin && indoFrente)
+        {
+            marchaAtual--;
+            if(marchaAtual <  0){
+                marchaAtual = 0;
+            }
+        }
+
+
+        //define se o carro está indo para frente
+        if (acc < 0f && vel == 0)
+        {
+            indoFrente = false;
+        }
+        else if (acc > 0f && vel == 0)
+        {
+            indoFrente = true;
+        }
+
+
+        carForca = forwardR * ((torqueMax / (marchaAtual + 1)) + (torqueMax / 1.25f));
+
+        if ((indoFrente && acc < 0) || (!indoFrente && acc > 0)) //freio
+        {
+            for (int i = 0; i < rodasGuias.Length; i++)
+            {
+                rodasGuias[i].brakeTorque = freio / 1.5f; //freio do carro
+            }
+            rb.AddTorque((up * (freio / 5) * vel / 55f) * sent);
+            acc = 0;
+        }
+        else
+        {
+            for (int i = 0; i < rodasGuias.Length; i++)
+            {
+                rodasGuias[i].brakeTorque = 0; //Libera as rodas para rodarem novamente
+            }
+        }
+
+        for (int i = 0; i < rodasGuias.Length / 2; i++)
+        {  
+            if((rpm > rpmMax && marchaAtual == 4) || acc == 0)
+            {
+                rodasGuias[i].motorTorque = 0;
+            }
+            else
+            {
+                rodasGuias[i].motorTorque = Mathf.Floor(carForca.magnitude * acc);
+            }
+        }     
     }
-            
-}
 ```
 - Este é o método que efetivamente move o carro, funcionando em diversas partes.
-   - **Guia do Carro**. Nesse segmento do método, é definida a angulação das rodas para guiar os carros. Para auxiliar essa rotação, é utilizado uma rotação com uma força externa para girar o carro para o sentido correto.
+   - **Direção do Carro**. Nesse segmento do método, é definida a angulação das rodas para guiar os carros. Para auxiliar essa rotação, é utilizado uma rotação com uma força externa para girar o carro para o sentido correto.
    - **Velocidade e RMP**. Aqui são definidos os valores de velocidade e RPM (rotações por minuto) do carro. Estes valores são utilizados para definir forças que influenciam no carro.
    - **Troca de Marcha**. A troca de marcha limita a velocidade de cada carro de acordo com o RPM, diminuindo a aceleração a cada marcha avançada. Uma vez que a ultima marcha é atingida, o carro alcança sua velocidade máxima. A marcha ré verifica se o carro está andando para trás, caso essa condição seja alcançada, a marcha é trocada imediatamente para a ultima, e o carro é impedido de acelerar.
    - **Forças Exercidas no carro**. A primeira funcionalidade desse segmento é definir se  o carro está indo para frente ou para trás. Após isso, é verificado se a aceleração está no mesmo sentido que o carro está indo no momento e, caso não esteja, é aplicado uma força de travagem nas rodas para desacelerar o carro. Após isso, se o carro estiver indo no mesmo sentido que a aceleração, é feita uma equação para calcular a força que será exercida nas rodas.
@@ -161,20 +173,107 @@ public class CarroJogador : MonoBehaviour
         car.DefirValores(lvlVel, rodas, curva, marchas, rb);
     }
 
-    // Update is called once per frame
     void Update()
     {
+        //Definição da direção dos carros
         sent = Input.GetAxis("Horizontal");
         acc = Input.GetAxis("Vertical");
-        _vel.text = car.vel.ToString() + " KM/H";
-        _ult.text = ultrapassagens.ToString();
-
     }
     void FixedUpdate() 
     {
+        //Chamada dos métodos da classe do carro
         car.DefinirDirecao(acc, sent);
         car.Andar(transform.up, lvlVel, rodas[0].transform.forward);
     }
+
+    private void LateUpdate()
+    {
+        lancar(rodas[0].transform.position, rodas[2].transform.position, rodas[0].transform.right);
+        lancar(rodas[1].transform.position, rodas[3].transform.position, -rodas[1].transform.right);
+    }
+
+    Ray ray;
+    RaycastHit[] idFrente;
+
+    Ray ray2;
+    RaycastHit[] hits2;
+
+    Ray ray3;
+    RaycastHit[] idTras;
+
+
+    bool id1;
+    bool id2;
+
+    GameObject carroOponente;
+
+    public void lancar(Vector3 origin, Vector3 origin2,Vector3 sent)
+    {
+        ray3 = new Ray(origin, sent);
+        ray2 = new Ray((origin + origin2) / 2, sent);
+        ray = new Ray(origin2, sent);
+
+        idFrente = Physics.RaycastAll(ray, 45f * sent.magnitude);
+        idTras = Physics.RaycastAll(ray3, 45f * sent.magnitude);
+
+        
+
+        for (int i = 0; i < idFrente.Length; i++) {
+            if (!idFrente[i].collider.gameObject.transform.parent.CompareTag("Mapa"))
+            {
+                carroOponente = idFrente[i].collider.gameObject.transform.parent.parent.gameObject;
+                if (carroOponente.CompareTag("Carro"))
+                {
+                    id1 = true;
+                    hits2 = Physics.RaycastAll(ray2, 45f * sent.magnitude);
+
+                    if (hits2[i].collider.transform.parent.parent.gameObject.CompareTag("Carro"))
+                    {
+                        id2 = true;
+                    }
+                }
+            }
+        }
+
+        if (!id1)
+        {
+            for (int i = 0; i < idTras.Length; i++)
+            {
+                if (!idTras[i].collider.gameObject.transform.parent.CompareTag("Mapa"))
+                {
+                    carroOponente = idTras[i].collider.gameObject.transform.parent.parent.gameObject;
+
+                    if (carroOponente.CompareTag("Carro"))
+                    {
+                        hits2 = Physics.RaycastAll(ray2, 45f * sent.magnitude);
+                        if (hits2[i].collider.transform.parent.parent.gameObject.CompareTag("Carro"))
+                        {
+                            id2 = true;
+                        }
+                    }
+                }
+            }
+        }
+
+        if (id2 && idFrente.Length < hits2.Length) {
+            if (id1)
+            {
+                carroOponente.GetComponent<CarroIA>().passado = true;
+                id1 = false;
+                id2 = false;
+                hits2 = null;
+            }
+            else
+            {
+                carroOponente.GetComponent<CarroIA>().passado = false;
+                id1 = false;
+                id2 = false;
+                hits2 = null;
+            }
+        }
+    }
+}
+
 ```
 - Um carro controlado pelo jogador, naturalmente possui um input definido pelo mesmo. A aceleração e o sentido são definidos pelo `Input` predefinido pela própria engine.
 ### Input: Máquina
