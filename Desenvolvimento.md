@@ -132,7 +132,7 @@ public void DefirValores(float lvl, WheelCollider[] rodas, AnimationCurve curve,
 ```
 - Este é o método que efetivamente move o carro, funcionando em diversas partes.
    - **Direção do Carro**. Nesse segmento do método, é definida a angulação das rodas para guiar os carros. Para auxiliar essa rotação, é utilizado uma rotação com uma força externa para girar o carro para o sentido correto.
-   - **Velocidade e RMP**. Aqui são definidos os valores de velocidade e RPM (rotações por minuto) do carro. Estes valores são utilizados para definir forças que influenciam no carro.
+   - **Velocidade e RPM**. Aqui são definidos os valores de velocidade e RPM (rotações por minuto) do carro. Estes valores são utilizados para definir forças que influenciam no carro.
    - **Troca de Marcha**. A troca de marcha limita a velocidade de cada carro de acordo com o RPM, diminuindo a aceleração a cada marcha avançada. Uma vez que a ultima marcha é atingida, o carro alcança sua velocidade máxima. A marcha ré verifica se o carro está andando para trás, caso essa condição seja alcançada, a marcha é trocada imediatamente para a ultima, e o carro é impedido de acelerar.
    - **Forças Exercidas no carro**. A primeira funcionalidade desse segmento é definir se  o carro está indo para frente ou para trás. Após isso, é verificado se a aceleração está no mesmo sentido que o carro está indo no momento e, caso não esteja, é aplicado uma força de travagem nas rodas para desacelerar o carro. Após isso, se o carro estiver indo no mesmo sentido que a aceleração, é feita uma equação para calcular a força que será exercida nas rodas.
 
