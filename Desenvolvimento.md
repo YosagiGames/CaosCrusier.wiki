@@ -829,7 +829,7 @@ public class CarroSpawn : MonoBehaviour
     private float Cooldown;
 
     private GameObject newCarro;
-    private string[] rota = {"a", "b", "c", "d", "e"}; //possíveis rotas para os carros
+    private string[] rota = {"a", "b", "c", "d", "e", "f"}; //possíveis rotas para os carros
 
     
 
