@@ -160,19 +160,29 @@ width="600">
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/porsche917.jpeg" width="600">
 
+ O carro apophis tem as cores inspiradas nas coroas egípcias como azul e dourado, o preto no corpo do carro, foi usado para trazer destaque para a cobra embutida, e com detalhes em amarelo, e vermelho nos olhos da cobra foi usado para trazer o sentimento de poder e perigo. 
+
 #### Caçador Arte Pintada
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/Ferrari%20250Cor.jpeg" width="600">
 
+ O carro caçador teve seu design inspirado em uma Ferrari Testarossa 1957, e a cor vermelha no corpo do carro é usada para homenagear seu carro de inspiração, junto com a cor cinza usada para trazer os traços animalescos que o carro possui. 
+
 #### E.V.A Arte Pintada
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/fordgt40.jpeg" width="600">
+
+O E.V.A foi inspirado na estética steam punk, uma estética que possui a cor dourada muito presente, e foi usada nos jatos de vapor que o carro possui, a cor preta no corpo do carro, é usada para dar destaque e elegância.
 
 #### Mercúrio Arte Pintada
  
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/porsche936.jpeg" width="600">
 
+O Mercurio, tem varias cores, incluindo varios tons de ciano e verde, e com o corpo do carro com a cor preta, as cores são usadas, para dar a ideia de um carro vindo de outro mundo, literalmente.
+
 #### Raptor Arte Pintada
 
 <img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/mazda.jpeg" width="600">
+
+O Raptor tem as cores inpirada na paleta de cor de camuflagem militar tal qual sua estética Diesel punk, procurando explorar sua estetica e trazer 
 
 #### Ultravioleta Arte Pintada
 
