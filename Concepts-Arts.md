@@ -188,6 +188,8 @@ O Raptor tem as cores inpirada na paleta de cor de camuflagem militar tal qual s
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/audior8.jpeg" width="600">
 
+O Ultravioleta possui cores neon vibrantes e saturadas, com o corpo do carro possuindo um tom de azul-escuro trazendo destaque ao seus detalhes neon rosa e azul claro, buscando representar sua tecnologia avançada.
+
 
 ### Arte Definitiva dos Cenários
 
