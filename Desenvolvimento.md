@@ -7,10 +7,10 @@
 ```
 public void DefirValores(float lvl, WheelCollider[] rodas, AnimationCurve curve, float[] marchas, Rigidbody rigid)
 {
-        torqueMax = 1000f + (lvl * 1500f);
+        torqueMax = 2500f + (lvl * 1500f);
         rpmMax = 2000f + (lvl * 500f);
         rpmMin = 500f + (lvl * 300f);
-        freio = (torqueMax * 7f) - (2500f * lvl);
+        freio = (torqueMax * 5f) - (2500f * lvl);
         rodasGuias = rodas;
         curva = curve;
         racioMarchas = marchas;
@@ -106,7 +106,7 @@ public void DefirValores(float lvl, WheelCollider[] rodas, AnimationCurve curve,
             {
                 rodasGuias[i].brakeTorque = freio / 1.5f; //freio do carro
             }
-            rb.AddTorque((up * (freio / 5) * vel / 55f) * sent);
+            rb.AddTorque((up * (freio / 5) * vel / 45f) * sent);
             acc = 0;
         }
         else
@@ -595,19 +595,25 @@ public class EVA : MonoBehaviour
     public GameObject carro;
 
     Rigidbody rb;
+    Slider barra;
     float vapor = 5f;
     float cooldown = 10f;
 
     void Start()
     {
         rb = carro.GetComponent<Rigidbody>();
+        barra = GameObject.Find("barra").GetComponent<Slider>();
+        barra.maxValue = 5;
     }
-
+    private void FixedUpdate()
+    {
+        barra.value = vapor;
+    }
     void Update()
     {
         if(Input.GetKey(KeyCode.E) && vapor > 0)
         {
-            rb.AddForce(transform.forward * 45f, ForceMode.Impulse);
+            rb.AddForce(transform.forward * 65f, ForceMode.Impulse);
             vapor -= Time.deltaTime;
             cooldown = 10f;
         }
@@ -627,6 +633,7 @@ public class EVA : MonoBehaviour
 }
 ```
 - E.V.A. usa um valor interno de combustível para se impulsionar para frente. O valor de combustível (vapor) é diminuído a cada segundo quando se aperta o botão definido. Após alguns segundos de inatividade, o combustível começa a se auto preencher.
+- O Slider "barra" é um indicativo visual do quanto o carro ainda possui em seu combustível.
 
 ### Raptor
 ```
@@ -636,19 +643,25 @@ public class Raptor : MonoBehaviour
 
     Rigidbody rb;
     RaycastHit Hit;
+    Slider barra;
 
     float cooldown = 0;
     float hp = 100f;
 
     float fImpacto;
+    public Animator animator;
     void Start()
     {
         rb = carro.GetComponent<Rigidbody>();
+        barra = GameObject.Find("barra").GetComponent<Slider>();
+        barra.maxValue = 100;
     }
     void FixedUpdate() {
+        barra.value = hp
         //Limita para que o cooldown não passe de 0
         if(cooldown <= 0)
         {
+            animator.SetBool("Batida", false);
             cooldown = 0;
         }
         //Limita o HP a 100
@@ -659,11 +672,7 @@ public class Raptor : MonoBehaviour
     }
     void Update()
     {
-        fImpacto = (Mathf.Pow(Mathf.Floor(rb.velocity.magnitude * 3.6f), 2f) * rb.mass) / 6f;
-        if (fImpacto < 8000)
-        {
-            fImpacto = 8000f;
-        }
+        fImpacto = 40f;
         cooldown -= Time.deltaTime;
         if(cooldown <= 0){
             hp += Time.deltaTime * 2.5f;
@@ -673,6 +682,7 @@ public class Raptor : MonoBehaviour
     {
        if(other.gameObject.CompareTag("Carro"))
        {
+            animator.SetBool("Batida", true);
             float sent;
             if(hp >= 25.5f)
             {
@@ -687,7 +697,7 @@ public class Raptor : MonoBehaviour
                     sent = -1f;
                 }
 
-                rbAlvo.AddForce(other.gameObject.transform.right * fImpacto *  sent);
+                rbAlvo.AddForce(other.gameObject.transform.right * fImpacto * rbAlvo.Mass *  sent, ForceMode.Impulse);
 
                 cooldown = 5f;
                 hp -= 25.5f;
@@ -702,7 +712,8 @@ public class Raptor : MonoBehaviour
 }
 
 ```
-- Raptor possui uma barra de vida que é desgastada quando é colidido com outro carro. Ao colidir, Raptor ganha um impulso de velocidade de acordo com sua velocidade atual e sua própria massa. Caso tente colidir com um carro e não possua pontos de vida o bastante, Raptor terá uma penalidade em seu movimento. Os pontos de vida se regeneram após alguns segundos de inatividade.
+- Raptor possui uma barra de vida que é desgastada quando é colidido com outro carro. Ao colidir, Raptor ganha um impulso de velocidade de acordo com sua força. Caso tente colidir com um carro e não possua pontos de vida o bastante, Raptor terá uma penalidade em seu movimento. Os pontos de vida se regeneram após alguns segundos de inatividade.
+- Toda vez que o Raptor colide com outro carro, ele começa a executar sua animação de sua cauda, cessando a animação somente ao fim de seu cooldown. O Slider "barra", mostra o quanto de HP o carro tem disponível.
 
 ### Apophis
 ```
@@ -713,14 +724,18 @@ public class Apophis : MonoBehaviour
     Rigidbody rb;
     Collision colisorFrente;
     float cooldown = 8f;
+    barra = GameObject.Find("barra").GetComponent<Slider>();
+    barra.maxValue = 8;
     void Start(){
         rb = eu.GetComponent<Rigidbody>();
     }
     void FixedUpdate() 
     {
         cooldown -= Time.deltaTime;
+        barra.Value = 8 - cooldown;
         if(cooldown <= 0){
             cooldown = 0;
+            animator.SetBool("Desativando", false); //ativa a animação de ativação
         }
         
     }
@@ -728,6 +743,8 @@ public class Apophis : MonoBehaviour
     {
         if(collision.contacts[0].thisCollider.name == rampa.name && collision.gameObject.CompareTag("Carro") && cooldown <= 0f)
         {
+            animator.SetBool("Desativando, true); //Ativa a animação de desativação
+
             Rigidbody rbAlvo = collision.gameObject.GetComponent<Rigidbody>();
             rbAlvo.mass = 600f; //diminui a massa do alvo
             rbAlvo.AddForce((-transform.forward * (rb.mass * Mathf.Pow(rb.velocity.magnitude * 3.6f, 2) / 2) + (rbAlvo.mass / 2f * transform.up)));
@@ -739,6 +756,7 @@ public class Apophis : MonoBehaviour
 }
 ```
 - Apophis funciona com base em seus colisores. Quando um carro colide com o colisor de sua rampa, é aplicada uma força direta ao carro alvo, o lançando para cima. Apophis ganha um aumento momentâneo de velocidade e só pode lançar carros após um determinado tempo.
+- Quando Apophis ativa sua habilidade, sua animação faz com que a cobra se curve, impossibilitando que sua habilidade ative. O Slider "barra" informa quando o jogador pode ativar a habilidade novamente, também indicado pela animação da cobra se levantando.
 
 ### Caçador
 ```
