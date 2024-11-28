@@ -764,6 +764,10 @@ public class Cacador : MonoBehaviour
 {
     public GameObject carro;
     Rigidbody rb;
+    public AnimationCurve impulso;
+
+    barra = GameObject.Find("barra").GetComponent<Slider>();
+    barra.maxValue = 45;
 
     float velAcumulada = 0; 
     bool noVacuo = false;
@@ -775,17 +779,16 @@ public class Cacador : MonoBehaviour
 
     void FixedUpdate()
     {
-        Debug.DrawLine(transform.position, transform.position + transform.forward * 20f, Color.red);
+        barra.value = velAcumulada;
         if (Physics.Raycast(transform.position, transform.forward, out RaycastHit hit, 20f))
         {
             if(hit.collider.gameObject.transform.parent.parent.CompareTag("Carro")) 
             {
-                Debug.Log("tun tun tun");
                 noVacuo = true;
-                velAcumulada += Time.deltaTime * 45f;
-                if (velAcumulada > 450f) 
+                velAcumulada += Time.deltaTime * 4.5f;
+                if (velAcumulada > 45f) 
                 {
-                    velAcumulada = 450f;
+                    velAcumulada = 45f;
                 }
             }
         }
@@ -798,8 +801,8 @@ public class Cacador : MonoBehaviour
         {
             if (velAcumulada > 0)
             {
-                rb.AddForce(transform.forward * velAcumulada, ForceMode.Acceleration);
-                velAcumulada -= Time.deltaTime * 90f;
+                rb.AddForce(transform.forward * impulso.Evaluate(velAcumulada), ForceMode.Acceleration);
+                velAcumulada -= Time.deltaTime * 4.5f;
                 if (velAcumulada < 0f)
                 {
                     velAcumulada = 0f;
@@ -814,16 +817,31 @@ public class Cacador : MonoBehaviour
 ## Sistema de Pontuação
 
 ## Extras
-### Booster de velocidade
-- O booster de velocidade impulsiona o carro que passar por cima para frente, aumentando sua velocidade consideravelmente. Para identificar o carro, o Booster utiliza do método ´onTriggerEnter´.
+### Status dos Carros
+- Os Status dos carros são mostrados através de 2 sliders inversamente proporcionais. São apresentados potencial de velocidade e controle de cada carro automaticamente.
 ```
-public class speedpad : MonoBehaviour
-{
-    private void OnTriggerEnter(Collider collision)
-    {
-        Transform parent = collision.gameObject.transform.parent;
-        parent.gameObject.GetComponent<Rigidbody>().AddForce(collision.transform.forward * 1500f, ForceMode.Acceleration);
-    }
+public class carroStatus(){
+   Slider velocidade;
+   Slider controle;
+   float acc;
+   float ctrl;
+   
+   GameObject adm;
+   void Start(){
+      //busca as barras
+      velocidade = GameObject.Find("velocidade").GetComponent<Slider>();
+      controle = GameObject.Find("controle").GetComponent<Slider>();
+   }
+   void update(){
+      adm = GameObject.Find("Scripts");
+
+      //conseguindo os valores dos carros e definindo nas barras
+      acc = adm.GetComponent<TrocarCar>().numC + 1;
+      ctrl = 5 - adm.GetComponent<TrocarCar>().numC;
+
+      velocidade.value = acc;
+      controle.value = ctrl;
+   }
 }
 ```
 
