@@ -793,7 +793,7 @@ public class Apophis : MonoBehaviour
     void FixedUpdate() 
     {
         cooldown -= Time.deltaTime;
-        barra.Value = 8 - cooldown;
+        barra.Value = 8 - cooldown; //faz com que a barra seja preenchida quanto mais o cooldown avança
         if(cooldown <= 0){
             cooldown = 0;
             animator.SetBool("Desativando", false); //ativa a animação de ativação
