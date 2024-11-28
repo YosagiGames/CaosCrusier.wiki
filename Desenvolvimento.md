@@ -1,6 +1,67 @@
 # Processo de Desenvolvimento e Programação C#
 
+## Corrida
+- A classe corrida é responsável por administrar quando a corrida começa e acaba durante o jogo, gerenciando tempo, ultrapassagens mínimas, máximas e atuais.
+```
+public class Corrida
+{
+    public int UltrapassagensMin { get; set; }
+    public int UltrapassagensMax { get; set; }
+    public float Tempo { get; set; }
+    private float TempoAtual {  get; set; }
+    public float Resultados { get; set; }
+    private bool Ganhou {  get; set; }
+    private bool FimCorrida {  get; set; }  
 
+    public void ComecarCorrida()
+    {
+        //inicia a corrida definindo o tempo
+        TempoAtual = Tempo;
+        FimCorrida = false;
+    }
+
+    public void ContarTempo()
+    {
+        //Enquanto a corrida estiver acontecendo, o tempo decai em 1
+        if (!FimCorrida && TempoAtual > 0) 
+        { 
+            TempoAtual--;
+        }
+    }
+    public bool TerminarCorrida(int ultrapassagem)
+    {
+        //Verifica se está qualificado a ganhar a corrida
+        if(ultrapassagem > UltrapassagensMin  && ultrapassagem < UltrapassagensMax)
+        {
+            Ganhou = true;
+        }
+        //Verifica se o jogador vai acabar a corrida imediatamente
+        else if (ultrapassagem => UltrapassagensMax)
+        {
+            FimCorrida = true;
+        }
+        else
+        {
+            Ganhou = false;
+        }
+        //termina a corrida se o tempo acabar
+        if(TempoAtual <= 0)
+        {
+            FimCorrida = true;
+        }
+
+        return FimCorrida;
+    }
+    public void VerResultados(int ultrapassagem)
+    {
+        if (Ganhou) 
+        {
+            //Recompensa o jogador com uma pontuação quanto menor o tempo e quanto mais ultrapassagens
+            Resultados = (TempoMax - TempoAtual / 2) * Ultrapassagem / (UltrapassagensMax + 1) - Ultrapassagem;
+        }
+    }
+}
+```
 ## Movimentação dos Personagens
 - Todos os carros, tanto os controlados pelo jogador quanto pela máquina, utilizam o mesmo comportamento para sua movimentação. Os carros são divididos por diferentes níveis de velocidade, que mudam sua aceleração escalar e velocidade máxima.
 ### Lógica geral
@@ -813,8 +874,6 @@ public class Cacador : MonoBehaviour
 }
 ```
 - O caçador identifica se existe um carro em sua frente, enquanto isso acontecer, é acumulado um valor de velocidade interna. Após sair de trás de um carro, o valor de velocidade é descarregado por partes. O caçador não possui um tempo de espera para poder ativar sua habilidade.
-
-## Sistema de Pontuação
 
 ## Extras
 ### Status dos Carros
