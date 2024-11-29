@@ -100,7 +100,6 @@ que consiste em um desenho contendo todos os lados do personagem para a auxiliar
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/TurnAroundPersonagens/Apophis/Captura%20de%20tela%202024-07-31%20210728.png" width="400" height="600">
 
-***
 
 #### Caçador Turn Around
 
@@ -110,7 +109,6 @@ que consiste em um desenho contendo todos os lados do personagem para a auxiliar
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/TurnAroundPersonagens/Cacador/Captura%20de%20tela%202024-07-31%20205248.png" width="400" height="600">
 
-***
 
 #### E.V.A Turn Around
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/TurnAroundPersonagens/E.V.A/fordfrentetras.png" width="600">
@@ -119,7 +117,6 @@ que consiste em um desenho contendo todos os lados do personagem para a auxiliar
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/TurnAroundPersonagens/E.V.A/Captura%20de%20tela%202024-07-31%20211503.png" width="400" height="600">
 
-***
 
 #### Mercúrio Turn Around 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/TurnAroundPersonagens/Mercurio/porsche936frente.png" width="600">
@@ -127,7 +124,6 @@ que consiste em um desenho contendo todos os lados do personagem para a auxiliar
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/TurnAroundPersonagens/Mercurio/porsche936lado.png" width="600">
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/TurnAroundPersonagens/Mercurio/porschercimaalien.png" width="400" height="600">
 
-***
 
 #### Raptor Turn Around
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/TurnAroundPersonagens/Raptor/mazdafrenteelado.png" width="600">
@@ -143,7 +139,6 @@ width="600">
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/TurnAroundPersonagens/Raptor/maszdacimadino.png" width="400" height="600">
 
-***
 
 #### Ultravioleta Turn Around
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/TurnAroundPersonagens/Ultravioleta/print.png" width="600">
@@ -153,6 +148,7 @@ width="600">
 # Artes Finalizadas
 
 ### Arte Definitiva Colorida dos Personagens 
+
 Depois do processo dos turn arounds, foi escolhidas as cores e feito um desenho com os carros pintados. 
 
 #### Apophis Arte Pintada
@@ -181,13 +177,13 @@ O Mercurio, tem varias cores, incluindo varios tons de ciano e verde, e com o co
 
 <img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/mazda.jpeg" width="600">
 
-O Raptor tem as cores inpirada na paleta de cor de camuflagem militar tal qual sua estética Diesel punk, procurando explorar sua estetica e trazer 
+O Raptor tem as cores inspirada na paleta de cor de camuflagem militar tal qual sua estética Diesel punk, procurando explorar sua estética e trazer o máximo dela.
 
 #### Ultravioleta Arte Pintada
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/PersonagensDefinitivos/audior8.jpeg" width="600">
 
-O Ultravioleta possui cores neon vibrantes e saturadas, com o corpo do carro possuindo um tom de azul-escuro trazendo destaque ao seus detalhes neon rosa e azul claro, buscando representar sua tecnologia avançada.
+O Ultravioleta possui cores néon vibrantes e saturadas, com o corpo do carro possuindo um tom de azul-escuro trazendo destaque ao seus detalhes neon rosa e azul claro, buscando representar sua tecnologia avançada.
 
 
 ### Arte Definitiva dos Cenários
@@ -200,7 +196,6 @@ O Ultravioleta possui cores neon vibrantes e saturadas, com o corpo do carro pos
 
 <img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Egito/Egito2Cor.jpg" width="600">
 
-***
 
 #### Cenário Brasil
 
@@ -210,7 +205,6 @@ O Ultravioleta possui cores neon vibrantes e saturadas, com o corpo do carro pos
 
 <img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Brasil/s_%20mato1semmato.png" width="600">
 
-***
 
 ### Cenário Austrália
 
@@ -220,7 +214,6 @@ O Ultravioleta possui cores neon vibrantes e saturadas, com o corpo do carro pos
 
 <img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Australia/AustraliaCenario3Cor.jpg" width="600">
 
-***
 
 #### Cenário Reino Unido 
 
@@ -230,7 +223,6 @@ O Ultravioleta possui cores neon vibrantes e saturadas, com o corpo do carro pos
 
 <img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/ReinoUnido/ReinoUnidoCenario3Cor.jpg" width="600">
 
-***
 
 #### Cenário Japão
 
@@ -240,7 +232,6 @@ O Ultravioleta possui cores neon vibrantes e saturadas, com o corpo do carro pos
 
 <img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Japao/JapaoCenario3Cor.jpg" width="600">
 
-***
 
 ### Artes dos Trajes + Capacetes (Pilotos)
 
@@ -249,7 +240,7 @@ O Ultravioleta possui cores neon vibrantes e saturadas, com o corpo do carro pos
 
 <img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Uniformes%26CapacetesPilotos/RoupasFemininasDefinitas.png" width="800">
 
-***
+
 
 #### Uniformes Masculinos Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Uniformes%26CapacetesPilotos/RoupasMasculinasConceptArt.png" width="800">
