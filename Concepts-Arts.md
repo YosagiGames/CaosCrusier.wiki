@@ -1,6 +1,10 @@
 # Processo de Desenvolvimento Artístico
 
+***
+
 ### Concepts Arts Iniciais dos Personagens
+
+para o processo de criação dos personagens, foram testado varias versões dos personagens principais, mas a seguir estão os visuais escolhidos por melhor representar a estética e o objetivo do jogo: 
 
 #### Apophis Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Apophis/917.png" width="600">
