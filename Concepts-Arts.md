@@ -210,9 +210,9 @@ O Ultravioleta possui cores néon vibrantes e saturadas, com o corpo do carro po
 
 <img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Australia/AustraliaCenario1Cor.jpg" width="600">
 
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Australia/AustraliaCenario2Cor.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/cenariosnovos/ponteAustralia3.jpg" width="600">
 
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Australia/AustraliaCenario3Cor.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/cenariosnovos/tremAustralia3.jpg" width="600">
 
 
 #### Cenário Reino Unido 
