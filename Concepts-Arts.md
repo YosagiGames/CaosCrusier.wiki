@@ -232,16 +232,16 @@ O Ultravioleta possui cores néon vibrantes e saturadas, com o corpo do carro po
 <img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Japao/JapaoCenario3Cor.jpg" width="600">
 
 
-### Artes dos Trajes + Capacetes (Pilotos)
+### Artes dos Uniformes e capacetes (Pilotos)
 
-#### Uniformes Femininos Concept Art 
+#### Uniformes Femininos Concept Art e finalizado
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Uniformes%26CapacetesPilotos/RoupasFemininasConceptArt.png" width="800">
 
 <img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Uniformes%26CapacetesPilotos/RoupasFemininasDefinitas.png" width="800">
 
 
 
-#### Uniformes Masculinos Concept Art
+#### Uniformes Masculinos Concept Art e finalizado
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Uniformes%26CapacetesPilotos/RoupasMasculinasConceptArt.png" width="800">
 
 <img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Uniformes%26CapacetesPilotos/RoupasMasculinasDefinitivas.png" width="800">
