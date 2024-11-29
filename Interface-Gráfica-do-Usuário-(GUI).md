@@ -59,7 +59,7 @@ Citar UIs
 <img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/HUDS/HUDSConceptArt/TelaCreditosConceptArt.png" width="800">
 
 ### Definitivo
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/HUDS/HUDSDefinitivos/cr%C3%A9ditos.png" width="800">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/HUDS/HUDSDefinitivos/creditos.png" width="800">
 
 ***
 
