@@ -9,34 +9,32 @@ para o processo de criação dos personagens, foram testado varias versões dos 
 #### Apophis Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Apophis/917.png" width="600">
 
-***
 
 #### Caçador Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Cacador/Ferrari1.jpeg" width="600">
 
-***
 
 #### E.V.A Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/E.V.A/GT40.png" width="600">
 
-***
 
 #### Mercurio Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Mercurio/Porche936.png" width="600">
 
-***
 
 #### Raptor Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Raptor/mazdadino.jpg" width="600">
 
-***
 
 #### Ultravioleta Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Ultravioleta/RPM2.jpeg" width="600">
 
 ***
 
+
 ### Concepts Arts Iniciais dos Cenários
+
+Os cenários ao contrário das concept Art dos carros foram feitos à medida do jogo, assim se encaixando perfeitamente e seguindo para a fase de modelagem
 
 #### Egito Concept Art
 
@@ -46,8 +44,6 @@ para o processo de criação dos personagens, foram testado varias versões dos 
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20COMPLETO.jpg" width="600">
 
-***
-
 #### Brasil Concept Art
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20BrasilCenario1%20(1).jpg" width="600">
@@ -55,8 +51,6 @@ para o processo de criação dos personagens, foram testado varias versões dos 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/CENA%20COMPLETA%20(2).jpg" width="600">
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/s_%20mato%20(2).jpg" width="600">
-
-***
 
 #### Austrália Concept Art
 
@@ -66,8 +60,6 @@ para o processo de criação dos personagens, foram testado varias versões dos 
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO.jpg" width="600">
 
-***
-
 #### Reino Unido Concept Art
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20ReinoUnidoCenario1.jpg" width="600">
@@ -75,8 +67,6 @@ para o processo de criação dos personagens, foram testado varias versões dos 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20ReinoUnidoCenario2.jpg" width="600">
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20ReinoUnidoCenario3.jpg" width="600">
-
-***
 
 #### Japão Concept Art
 
@@ -88,7 +78,11 @@ para o processo de criação dos personagens, foram testado varias versões dos 
 
 # Desenvolvimento
 
+***
+
 ### Turn Around dos Personagens
+Após as escolha do design de cada carro foi feito o desenvolvimento para a modelagem dos carros, com um processo de desenho tecnico chamado turn around, 
+que consiste em um desenho contendo todos os lados do personagem para a auxiliar a visualização do artista 3D que irá fazer o modelo.
 
 #### Apophis Turn Around
 
@@ -159,6 +153,7 @@ width="600">
 # Artes Finalizadas
 
 ### Arte Definitiva Colorida dos Personagens 
+Depois do processo dos turn arounds, foi escolhidas as cores e feito um desenho com os carros pintados. 
 
 #### Apophis Arte Pintada
 
