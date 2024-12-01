@@ -9,7 +9,7 @@
 
  ##### Australia - Melbourne
 
-- **elementos**
+- **ELEMENTOS**
 
 - **Pista Australia** - Pista do respectivo pais, com curvas de alta e baixa velocidade, contém uma lateral de pista bem alta.
 <img width="800" src="https://github.com/user-attachments/assets/9ad4d730-cb91-49af-81a5-9f9ce8940e92">
