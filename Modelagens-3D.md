@@ -159,51 +159,23 @@
 
 - **ELEMENTOS**
 
-- **Pista Australia** - Pista do respectivo pais, com curvas de alta e baixa velocidade, contém uma lateral de pista bem alta.
+- **Pista Melbourne** - Pista do respectivo pais, com curvas de alta e baixa velocidade, contém uma lateral de pista bem alta.
+
 <img width="800" src="">
 
-- **Ponte fase 1** - Ponte que esta presente entre os prédios na fase um da Austrália, tem uma estética mais industrial de estilo Steampunk.
+- **FASE 1 - Prédios e Fábricas** - Ponte que esta presente entre os prédios na fase um da Austrália, tem uma estética mais industrial de estilo Steampunk.
 
 <img width = "800" src="">
 
-
-- **Predios fase 1** - Diferentes tipos de prédios presentes na fase 1 para gerar uma diversidade durante o decorrer da fase. Os prédios seguem uma estética mais vitoriana e antiga
-
-<img width="800" src="">
-
-- **Fabrica Fase 1** - fabrica presente ao fim da primeira parte da Austrália com uma estética bem industrial e agressiva.
-<img width="800" src="">
-
-
-- **Ponte fase 2** -  Ponte bem característica da fase 2 da Austrália contém aspectos da arquitetura presente na Austrália atualmente, baseada na ponte da baia de Sydney.
+- **FASE 2 - Ponte Principal e Opera House** -  Ponte bem característica da segunda fase da Austrália contém aspectos da arquitetura presente na Austrália atualmente, baseada na ponte da baia de Sydney.
 
 <img width = "800" src="">
 
-- **Opera House** - A Opera House é baseada na própria Opera House presente em Sydney na Austrália.
-
-<img width="800" src="">
-<img width="800" src="">
-
-- **Barreiras** - Barreiras presentes na lateral da pista na segunda parte da pista.
+- **FASE 2 - Barreiras e Torres ** - As barreiras presentes na lateral da pista na segunda parte da pista, as Torres presentes na lateral da ponte, antes de seu inicio.
 
 <img width="800" src="">
 
-- **Torres ponte** - Torres presentes na lateral da ponte, antes de seu inicio.
-<img width="800" src="">
-
-- **Fabrica fase 3** - Presente da terceira parte do circuito essa fabrica é bem maior e mais detalhada que a primeira, com chaminés, tubos e grandes cilindros de vapor.
-
-<img width="800" src="">
-
-- **Arquibancadas** - São as arquibancadas presentes na fase 3, tem seu estilo mais antigo mesmo, bem simples.
-
-<img width="800" src="">
-
-- **Grades de proteção** - Grades de proteção em caso de colisão, contem engrenagens e tubos passando vapor por elas.
-
-<img width="800" src="">
-
-- **Tubo e Relógio** - um grande tubo conectado a uma carcaça de relogio.
+- **FASE 3 - Fábricas, Arquibancadas, Grades de Proteção, Tubo e Relógio** - Presente da terceira parte do circuito essa fabrica é bem maior e mais detalhada que a primeira, com chaminés, tubos e grandes cilindros de vapor. As arquibancadas presentes na fase 3, tem seu estilo mais antigo mesmo, bem simples. As grades de proteção em caso de colisão, contem engrenagens e tubos passando vapor por elas, por fim, um grande tubo conectado a uma carcaça de relogio.
 
 <img width="800" src="">
 
