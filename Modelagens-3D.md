@@ -40,11 +40,11 @@
 
 <img width="800" src="https://github.com/user-attachments/assets/f7b5f2f6-9ad5-4ae7-9db9-4aaa2f8b7915">
 
-- **FASE 2 - Prédios** - Elaborado para transmitir as formas das casas na estética do país, com formatos mais cilíndricos e achatados, possuindo mais deetalhes.
+- **FASE 2 - Prédios** - Elaborado para transmitir as formas das casas na estética do país, com formatos mais cilíndricos e achatados, possuindo mais detalhes.
 
 <img width="800" src="https://github.com/user-attachments/assets/51526dd3-960d-4fa0-89eb-de8d61f3c34b">
 
-- **FASE 2 - Cristo Redentor** - Implementação da recreação do Cristo Redentor. Para contextualizar, os monstros do país deformaram sua face e agora, o ambiente passa pela reconstrução.
+- **FASE 2 - Cristo Redentor** - Implementação da inspiração do Cristo Redentor. Para contextualizar, os monstros do país deformaram sua face e agora, o ambiente passa pela reconstrução.
 
 <img width="800" src="https://github.com/user-attachments/assets/eaf96e62-9cde-4930-9f1e-d2474168a415">
 
