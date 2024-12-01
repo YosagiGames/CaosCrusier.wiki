@@ -12,7 +12,7 @@
 
 - **elementos**
 
-- **Pista Fujikawa**
+- **Pista Fujikawa** - Durante o trajeto da primeira fase a pista possui subidas e descida, conseguinte, a pista possui uam grande reta e uma curva fechada.
 
 <img width="800" src="https://github.com/user-attachments/assets/c881f481-6d6d-4f84-838d-f6b75526aced">
 
