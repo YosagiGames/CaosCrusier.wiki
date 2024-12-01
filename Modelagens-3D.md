@@ -35,7 +35,6 @@
 
 <img width="800" src="https://github.com/user-attachments/assets/2b8128d3-18fd-4874-9f0a-ee257d69d85d">
 
-
 - **Fase 3 - Monte Fuji**
 
 <img width="800" src="https://github.com/user-attachments/assets/5a6deed0-9866-4cc6-a9fa-be8aa7539fd7">
@@ -43,7 +42,6 @@
 <img width="800" src="https://github.com/user-attachments/assets/0adf663e-8f69-4cc2-a922-a22adb55960d">
 
 <img width="800" src="https://github.com/user-attachments/assets/ed471e0a-7913-49f3-af6d-b54138763cd8">
-
 
 - **Fase 3 - Cena Completa**
 
@@ -115,21 +113,46 @@
 
 ![image](https://github.com/user-attachments/assets/5ac1c61f-8f29-4654-90f9-45f93bfe84d8)
 
-
-
 ***
 
  ##### Harimo
 
 - **elementos**
 
-- **Pista Harimo**
+- **Pista Harimo** - A pista de Harimo é caracterizada por ser uma das pistas mais complexas de todos os cenários, pois possui sua pista no interior da pirâmide. A pista externa exibe grandes retas e curvas.
 
-<img width="800" src="">
+<img width="800" src="https://github.com/user-attachments/assets/2077510a-e735-4f6d-8b86-e042ce1d0468">
 
-- **Fase 1 - Ambientação **
+- **Fase 1 - Ambientação ** - A ambientação é repleta de dunas de areia, cactos e pedras.
 
-- **Fase 2 - Interior da Pirâmide **
+<img width="800" src="https://github.com/user-attachments/assets/a28e59ba-3e91-4996-98ad-7f24a72f75bb">
+
+<img width="800" src="https://github.com/user-attachments/assets/80c7c832-dfeb-4c94-96ee-469c83333baa">
+
+<img width="800" src="https://github.com/user-attachments/assets/be30207e-6b94-4fd3-8f45-9c237e7ed3fd">
+
+- **Fase 2 - Interior da Pirâmide** - No interior da pirâmide se passa a maior parte do trajeto, sendo: a pista, a base da sociedade e no topo a minoria da sociedade, contribuindo para a crítica social do ambiente. 
+
+<img width="800" src="https://github.com/user-attachments/assets/849eba42-1dcb-489f-b0ee-354148a754e7">
+
+- **Fase 2 - Sol Artificial** - O sol artificial proporciona a iluminação no interior da pirâmide, além de contribuir para a narrativa do cenário.
+
+<img width="800" src="https://github.com/user-attachments/assets/480cb0a2-05ce-4168-9c23-be5fac748a43">
+
+- **Fase 2 - Base: Periferia e Marginalizados** - Representa a comunidade urbana, sendo a base trabalhadora da sociedade. 
+
+<img width="800" src="https://github.com/user-attachments/assets/a5ac6bf1-3c6e-4298-ac70-b25b2193cdeb">
+
+
+<img width="800" src="https://github.com/user-attachments/assets/a9475c12-4e8b-4430-8cab-c31c674416f3">
+
+<img width="800" src="https://github.com/user-attachments/assets/1316842f-7315-4335-869c-bd078ac1335a">
+
+- **Fase 2 - Topo: Burguesia e Luxo** - Representa a burguesia da sociedade, o povo que consiguiu se manter estável financeiramente depois dos acidentes ocorridos nas placas tectônicas, seguindo a narrativa.
+
+<img width="800" src="https://github.com/user-attachments/assets/bc546904-d6e7-4b02-b60c-583a5aadaf30">
+
+<img width="800" src="https://github.com/user-attachments/assets/5408e662-5628-41d1-be34-b1df78e55d67">
 
 ***
  ##### Melbourne
