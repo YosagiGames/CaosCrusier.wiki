@@ -14,14 +14,40 @@
 
 - **Pista Fujikawa**
 
-<img width="800" src="">
+<img width="800" src="https://github.com/user-attachments/assets/c881f481-6d6d-4f84-838d-f6b75526aced">
 
-- **Fase 1 - Prédios e Neons**
 
-- **Fase 2 - Vila Feudal Japonesa**
+- **Fase 1 - Prédios e Neons** - Os grandes edíficios emitem luzes neons que ambientam o jogador a cidade metropolitana japonesa, durante a madrugada, muito conhecida por suas luzes e reflexos. 
+
+<img width="800" src="https://github.com/user-attachments/assets/e4cb8ff1-1782-43c7-badc-2d12de31deff">
+
+<img width="800" src="https://github.com/user-attachments/assets/af032af1-8af5-46d4-b70b-62370c0ae0a0">
+
+<img width="800" src="https://github.com/user-attachments/assets/e4d77a48-f93c-42b4-ac59-e873d5fa9109">
+
+- **Fase 2 - Vila Feudal Japonesa** - A vila feudal do interior do japão está presente em nosso projeto, apresentando comércios, residências e árvores de sakura originais da região inspirada.
+
+<img width="800" src="https://github.com/user-attachments/assets/1b936cd6-1563-4252-adaf-f9c9c368224a">
+
+<img width="800" src="https://github.com/user-attachments/assets/3e900205-4170-4a04-b58f-2d8b010cd370">
+
+<img width="800" src="https://github.com/user-attachments/assets/afc9bb23-580d-4821-8b84-917055f57317">
+
+<img width="800" src="https://github.com/user-attachments/assets/2b8128d3-18fd-4874-9f0a-ee257d69d85d">
+
 
 - **Fase 3 - Monte Fuji**
 
+<img width="800" src="https://github.com/user-attachments/assets/5a6deed0-9866-4cc6-a9fa-be8aa7539fd7">
+
+<img width="800" src="https://github.com/user-attachments/assets/0adf663e-8f69-4cc2-a922-a22adb55960d">
+
+<img width="800" src="https://github.com/user-attachments/assets/ed471e0a-7913-49f3-af6d-b54138763cd8">
+
+
+- **Fase 3 - Cena Completa**
+
+<img width="800" src="https://github.com/user-attachments/assets/6ca70c88-94d3-4a4c-9209-202eb1457903">
 
 ***
 
