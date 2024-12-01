@@ -33,7 +33,7 @@
  
 <img width="800" src="https://github.com/user-attachments/assets/43d31af6-e4e5-4a94-a005-17bea4fd4f93">
 
-- **FASE 1 - Prédios Brasil** -  Foram projetados de maneira simples, com o objetivo de seguir a estética da primeira fase do país e compor a cena com formas mais retas e sem curvas.
+- **FASE 1 - Prédios Brasil** -  Os edifícios são altos, proporcionando os pontos segos durante as curvas, seguindo a mesma paleta de cores e ambientação de abandono. 
 
 <img width="800" src="https://github.com/user-attachments/assets/df96e05b-b7ba-4273-b428-1ccacd2fa835">
 
