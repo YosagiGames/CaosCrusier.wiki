@@ -78,7 +78,8 @@
 
 - **FASE 3 - Floresta e ambientação** - A floresta ambienta o jogador durante o trecho, trazendo a diversidade de flora presente no estado inspirado.
 
-<img width="800" src="https://github.com/user-attachments/assets/93833a41-d695-4e75-aad6-7680b8ffb215">
+<img width="800" src="https://github.com/user-attachments/assets/9ba03b35-f3ed-434e-ac90-14cae7b1dad9">
+
 
 **FASE 3 - Capsula** - A capsula guarda o segredo do povo, em seu interior, um líquido verde e sombrio. 
 
