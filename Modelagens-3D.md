@@ -31,7 +31,7 @@
 
 - **Pista Guarapári** -  De modo geral, a pista possui curvas em 90° e curvas acentuadas que agregam na dificuldade da trajetória.
  
-<img width="800" src="https://github.com/user-attachments/assets/d9f72e40-6446-4bc1-b3cb-9210945a48a9">
+<img width="800" src="https://github.com/user-attachments/assets/43d31af6-e4e5-4a94-a005-17bea4fd4f93">
 
 
 - **Fase 1 - Prédios Brasil** -  Foram projetados de maneira simples, com o objetivo de seguir a estética da primeira fase do país e compor a cena com formas mais retas e sem curvas.
