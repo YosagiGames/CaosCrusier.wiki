@@ -55,7 +55,7 @@
 
 - **FASE 2 - Cristo Redentor** - Implementação da inspiração do Cristo Redentor. Para contextualizar, os monstros do país deformaram sua face e agora, o ambiente passa pela reconstrução.
 
-<img width="800" src="https://github.com/user-attachments/assets/a6655364-b0ec-49d1-aab2-332437ec963b">
+<img width="400" src="https://github.com/user-attachments/assets/a6655364-b0ec-49d1-aab2-332437ec963b">
 
 - **FASE 2 - Casas** - As construções foram projetadas para possuir modelos diferentes, detalhes e ambientar o cenário.
 
@@ -85,6 +85,8 @@
 <img width="800" src="https://github.com/user-attachments/assets/b5ae924d-485a-41d7-8a6f-bb89243ca7b2">
 
 - **FASE 3 - Cena Completa**
+
+![image](https://github.com/user-attachments/assets/5ac1c61f-8f29-4654-90f9-45f93bfe84d8)
 
 
 
