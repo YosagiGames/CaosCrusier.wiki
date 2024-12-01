@@ -7,7 +7,67 @@
 
 #### Cenários
 
- ##### Australia - Melbourne
+***
+
+ ##### Fujikawa
+
+- **elementos**
+
+- **Pista Fujikawa**
+
+- **Fase 1 - Prédios e Neons**
+
+- **Fase 2 - Vila Feudal Japonesa**
+
+- **Fase 3 - Monte Fuji**
+
+
+***
+
+ ##### Guarapári
+
+- **elementos**
+
+- **Pista Guarapári** -  De modo geral, a pista possui curvas em 90° e curvas acentuadas que agregam na dificuldade da trajetória.
+ 
+<img width="800" src="https://github.com/user-attachments/assets/dcaab8e5-82af-42fe-b89c-89bf9ae7a3d3">
+
+- **Fase 1 - Prédios Brasil** -  Foram projetados de maneira simples, com o objetivo de seguir a estética da primeira fase do país e compor a cena com formas mais retas e sem curvas.
+
+<img width="800" src="https://github.com/user-attachments/assets/dc5660fc-927d-4374-8768-5e37f7eb61b5">
+
+- **FASE 2 - Bondinho** - O bondinho foi elaborado para compor a cena conforme a concepts, utilizando as formas geométricas, mirror (simetria) e subdivision (mais divisões).
+
+<img width="800" src="https://github.com/user-attachments/assets/f7b5f2f6-9ad5-4ae7-9db9-4aaa2f8b7915">
+
+- **FASE 2 - Prédios** - Elaborado para transmitir as formas das casas na estética do país, com formatos mais cilíndricos e achatados, possuindo mais deetalhes.
+
+<img width="800" src="https://github.com/user-attachments/assets/51526dd3-960d-4fa0-89eb-de8d61f3c34b">
+
+- **FASE 2 - Cristo Redentor** - Implementação da recreação do Cristo Redentor. Para contextualizar, os monstros do país deformaram sua face e agora, o ambiente passa pela reconstrução.
+
+<img width="800" src="https://github.com/user-attachments/assets/eaf96e62-9cde-4930-9f1e-d2474168a415">
+
+- **FASE 2 - Casas** - As construções foram projetadas para possuir modelos diferentes, detalhes e ambientar o cenário.
+
+IMAGEM AQUI 
+
+- **FASE 3 - **
+***
+
+ ##### Harimo
+
+- **elementos**
+
+- **Pista Harimo**
+
+
+- **Fase 1 - Ambientação **
+
+- **Fase 2 - Interior da Pirâmide **
+
+***
+ ##### Melbourne
 
 - **ELEMENTOS**
 
@@ -61,58 +121,20 @@
 
 
 ***
-
- ##### Brasil - Guarápari
-
-- **elementos**
-
-- **Pista Brasil** -  De modo geral, a pista possui curvas em 90° e curvas acentuadas que agregam na dificuldade da trajetória.
- 
-<img width="800" src="https://github.com/user-attachments/assets/dcaab8e5-82af-42fe-b89c-89bf9ae7a3d3">
-
-- **Fase 1 - Prédios Brasil** -  Foram projetados de maneira simples, com o objetivo de seguir a estética da primeira fase do país e compor a cena com formas mais retas e sem curvas.
-
-<img width="800" src="https://github.com/user-attachments/assets/dc5660fc-927d-4374-8768-5e37f7eb61b5">
-
-- **FASE 2 - Bondinho** - O bondinho foi elaborado para compor a cena conforme a concepts, utilizando as formas geométricas, mirror (simetria) e subdivision (mais divisões).
-
-<img width="800" src="https://github.com/user-attachments/assets/f7b5f2f6-9ad5-4ae7-9db9-4aaa2f8b7915">
-
-- **FASE 2 - Prédios** - Elaborado para transmitir as formas das casas na estética do país, com formatos mais cilíndricos e achatados, possuindo mais deetalhes.
-
-<img width="800" src="https://github.com/user-attachments/assets/51526dd3-960d-4fa0-89eb-de8d61f3c34b">
-
-- **FASE 2 - Cristo Redentor** - Implementação da recreação do Cristo Redentor. Para contextualizar, os monstros do país deformaram sua face e agora, o ambiente passa pela reconstrução.
-
-<img width="800" src="https://github.com/user-attachments/assets/eaf96e62-9cde-4930-9f1e-d2474168a415">
-
-- **FASE 2 - Casas** - As construções foram projetadas para possuir modelos diferentes, detalhes e ambientar o cenário.
-
-IMAGEM AQUI 
-
-- **FASE 3 - **
-***
-
- ##### Egito - Harimo
+ ##### NeoLondres
 
 - **elementos**
 
-***
+- **Pista Neolondres **
 
- ##### Japão - Fujikawa
+- **Fase 1 - Cidade Destruída**
 
-- **elementos**
+- **Fase 2 - Base Militar **
 
-***
-
- ##### Reino Unido - NeoLondres
-
-- **elementos**
+- **Fase 3 - Região luxuosa e Palácio de Buckingham**
 
 
 ***
-
-
 
 ### Modelagem dos Personagens (abordar respectivamente cada personagem com fotos, ângulos, partes específicas de destaque)
 
