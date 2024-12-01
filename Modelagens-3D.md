@@ -161,24 +161,46 @@
 
 - **Pista Melbourne** - Pista do respectivo pais, com curvas de alta e baixa velocidade, contém uma lateral de pista bem alta.
 
-<img width="800" src="">
+<img width="800" src="https://github.com/user-attachments/assets/59ef1d6a-ea0d-414b-bd23-c17c0bb043e9">
+
 
 - **FASE 1 - Prédios e Fábricas** - Ponte que esta presente entre os prédios na fase um da Austrália, tem uma estética mais industrial de estilo Steampunk.
 
-<img width = "800" src="">
+<img width = "800" src="https://github.com/user-attachments/assets/0824a492-bf83-4823-8226-48427e3699f1">
 
-- **FASE 2 - Ponte Principal e Opera House** -  Ponte bem característica da segunda fase da Austrália contém aspectos da arquitetura presente na Austrália atualmente, baseada na ponte da baia de Sydney.
+<img width = "800" src="https://github.com/user-attachments/assets/67903850-6c82-405e-b61d-1145abd8506c">
 
-<img width = "800" src="">
+- **FASE 1 - Cena Completa**
 
-- **FASE 2 - Barreiras e Torres ** - As barreiras presentes na lateral da pista na segunda parte da pista, as Torres presentes na lateral da ponte, antes de seu inicio.
+<img width = "800" src="https://github.com/user-attachments/assets/b971d4a6-86e6-41a6-9841-14f2a988d0f9">
 
-<img width="800" src="">
+- **FASE 2 - Ponte Principal, Torres e Opera House** -  Ponte bem característica da segunda fase da Austrália contém aspectos da arquitetura presente na Austrália atualmente, baseada na ponte da baia de Sydney, conseguinte, as Torres presentes na lateral da ponte, antes de seu inicio
+
+<img width = "800" src="https://github.com/user-attachments/assets/6ae49008-fd24-4d9c-aba2-6b51f16d644c">
+
+<img width = "800" src="https://github.com/user-attachments/assets/57abfa99-dbc9-4892-a7fe-550b8e5fe3f1">
+
+- **FASE 2 - Barreiras ** - As barreiras presentes na lateral da pista na segunda parte da pista.
+
+<img width="800" src="https://github.com/user-attachments/assets/de81ea4b-0a73-4fda-b098-20677215f038">
+
+- **FASE 2 - Cena Completa**
+
+<img width="800" src="https://github.com/user-attachments/assets/ba411e41-901a-4b11-ae63-9fd0c4ce803b">
 
 - **FASE 3 - Fábricas, Arquibancadas, Grades de Proteção, Tubo e Relógio** - Presente da terceira parte do circuito essa fabrica é bem maior e mais detalhada que a primeira, com chaminés, tubos e grandes cilindros de vapor. As arquibancadas presentes na fase 3, tem seu estilo mais antigo mesmo, bem simples. As grades de proteção em caso de colisão, contem engrenagens e tubos passando vapor por elas, por fim, um grande tubo conectado a uma carcaça de relogio.
 
-<img width="800" src="">
+<img width="800" src="https://github.com/user-attachments/assets/62e499da-45dc-4aa3-b894-8e8651ce1a05">
 
+<img width="800" src="https://github.com/user-attachments/assets/b80e3f8f-0444-4be5-a9e0-a1a130ea96bb">
+
+<img width="800" src="https://github.com/user-attachments/assets/ccf78bde-4380-42c2-b4bc-5d70bbe8dd8f">
+
+<img width="800" src="https://github.com/user-attachments/assets/9ea34242-751a-483f-bce7-22d4ba72bb56">
+
+- **FASE 3 - Cena Completa**
+
+<img width="800" src="https://github.com/user-attachments/assets/01d10199-62a4-4f4f-86b2-997fcbe712e8">
 
 ***
  ##### NeoLondres
