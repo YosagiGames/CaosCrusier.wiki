@@ -1035,7 +1035,7 @@ public class Cenario
 ```
 
 ## CicloDoDia
-- Script usado no gerenciamento do ciclo do dia no jogo, calculando um tempo a partir de uma determinada duração definida
+- Script usado no gerenciamento do ciclo do dia no jogo, calculando um tempo a partir de uma determinada duração definida. A partir disso ele vai girar a luz direcional da cena no angulo X e modificar sua intensidade a partir de sua rotação
 
 ```
 public class CicloDoDIa : MonoBehaviour
@@ -1081,6 +1081,7 @@ public class CicloDoDIa : MonoBehaviour
          MomentoDiaX = Mathf.Lerp(-90,270, segundos / 86400);
         LuzDia.rotation = Quaternion.Euler(MomentoDiaX,direcaoSolY,anguloSolZ);
 
+ // Verifica o momento do dia para definir um valor para a  intensidade da luz 
         if(MomentoDiaX >= 195)
         {
 
@@ -1134,7 +1135,7 @@ public class RodaVirar : MonoBehaviour
 ```
 
 ## SliderConfig
-- Script
+- Script da configuração dos sliders na configuração, o valor do slider é passado para a variavel e assim é modificado,. O mesmo guarda a informação para as outras fases assim mantendo-se sempre alterável em qualquer momento do jogo.
 
 ```
 public class SliderConfig : MonoBehaviour
@@ -1220,5 +1221,79 @@ public class SliderConfig : MonoBehaviour
    
 
     
+}
+```
+
+## TelaLoading
+- Script da tela de loading. É ativado quando uma ação de mudar de cena é feita, como selecionar um veiculo ou uma fase, ele ativa um canvas de Loading e desativa o canvas padrão com as outras informações. Todos os metodos de mundaça de cena tem um metodo de loading antes da mudança de cena que faz com que o canvas de loadign apareça enquanto determinada cena é carregada.
+
+```
+public class TelaLoading : MonoBehaviour
+{
+   
+
+    public RectTransform RodaLoad;
+    public TMPro.TMP_Text Porcentagem;
+    public GameObject CanvasOff;
+    public GameObject loadingOn;
+
+    private bool loading;
+
+    public AsyncOperation cena; 
+
+  
+
+    void Start()
+    {
+        loading = false;
+        loadingOn = GameObject.Find("TelaLoading");
+        loadingOn.SetActive(false);
+        
+    }
+    void Update()
+    { 
+// Roda a imagem de pneu enquanto a cena carrega
+            RodaLoad.localEulerAngles += new Vector3(0, 0, 75 * Time.deltaTime);
+
+    }
+
+
+    private void LoadingCenas()
+    {
+        loading = true;
+
+ // Verifica se o bool de Loading é verdadeiro para ativar o canvas.
+        if (loading)
+        {
+
+
+            loadingOn.SetActive(true);
+            CanvasOff.SetActive(false);
+          
+            loading = false;
+        }
+        else if (!loading)
+        {
+
+            loadingOn.SetActive(false);
+            CanvasOff.SetActive(true);
+        }
+
+
+
+
+
+        Debug.Log("CARREGOU");
+        ;
+    }
+
+    private Quaternion Vector2(int v1, int v2, float progress)
+    {
+        throw new NotImplementedException();
+    }
+    public void ChamaLoad()
+    {
+        LoadingCenas();
+    }
 }
 ```
