@@ -489,11 +489,6 @@ public class CarCam : MonoBehaviour
 ![Demonstração da distancia da câmera aumentando]()
 
 - Esta é uma lógica simples que muda o sentido em que a câmera olha para o jogador dependendo da direção que o carro está se movendo. A câmera verifica se a velocidade vetorial do carro é maior que o valor de tolerância para a mudança de direção, quando a condição é atingida, a câmera rotaciona para a nova posição.
-![Demonstração da mudança de sentido da câmera]()
-
-![Imagem do Script 3]()
-- Motion blur - Desenvolvimento
-![Demonstração do Motion blur]()
 
 ## Fatores Dificuldades das Pistas
 
