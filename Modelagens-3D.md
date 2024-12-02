@@ -273,7 +273,7 @@
 
 #### E.V.A. (Exaustor de Vapor Ativo)
 
-<img width="800" src="https://github.com/user-attachments/assets/241ba30c-d524-4be5-b019-0b867476cd81)">
+<img width="800" src="https://github.com/user-attachments/assets/241ba30c-d524-4be5-b019-0b867476cd81">
 
 <img width="800" src="https://github.com/user-attachments/assets/b5fb951f-b31f-4894-ad5d-495263ba218c">
 
