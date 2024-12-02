@@ -255,4 +255,15 @@
 
 ### Modelagem dos Personagens
 
+#### Apophis 
+
+#### Caçador 
+
+#### E.V.A. (Exaustor de Vapor Ativo)
+
+#### Mercúrio 
+
+#### Raptor
+
+#### Ultravioleta 
 
