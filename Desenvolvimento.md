@@ -1698,3 +1698,356 @@ public class BotoesIU : MonoBehaviour
     }
 }
 ```
+## Velocimetro
+- Script do velocímetro do carro onde ele recebe os valores da classe Carro e do script do carro jogador, assim exibindo no canto inferior direito a velocidade e marcha do carro. O ponteiro ele rotaciona no eixo Z de acordo com o aumento do RPM (rotação por minuto).
+
+```
+public class Velocimetro : MonoBehaviour
+{
+
+  
+    public CarroJogador jogador = new CarroJogador();
+
+    public float rpmMaxPont;
+   
+  
+    public float velocidade;
+    float rpm;
+    int marcha;
+
+    public TMPro.TMP_Text NumMarcha;
+    public TMPro.TMP_Text Veloci;
+
+    public float velCar;
+    public GameObject carro;
+
+    public Transform pont;
+    // Start is called before the first frame update
+    void Start()
+    {
+   
+        NumMarcha = GameObject.Find("marcha").GetComponent<TMP_Text>();
+        Veloci  = GameObject.Find("velocidade").GetComponent<TMP_Text>();
+        pont = GameObject.Find("PONT").transform;
+    }
+   
+    void Update()
+    {
+   // recebe o rpm para mais a frente usar no calculo do rpm para rotacionar o ponteiro
+            rpm = carro.GetComponent<CarroJogador>().Rpm;
+
+   // recebe a marcha atual do carro
+            marcha = carro.GetComponent<CarroJogador>().Marcha + 1;
+
+   // identifica a velocidade do carro
+            velCar = Mathf.Floor(GetComponent<Rigidbody>().velocity.magnitude * 3.6f);
+        
+        if (pont != null)
+        {
+            pont.localEulerAngles = new Vector3(0, 0, Mathf.Lerp(0, (rpm / rpmMaxPont) * (6000 / (2000 + (carro.GetComponent<CarroJogador>().lvlVel * 500))), 3));
+            NumMarcha.text = marcha.ToString();
+            Veloci.text = velCar.ToString(); 
+        }
+
+    }
+}
+```
+
+## ConfiChuva
+- Script que faz a ativação das partículas de chuva e da neblina gerada por ela. A chuva fica ativa com a entrada do jogador no trigger da área de chuva assim a ativando, após sair a chuva é desativada.
+
+```
+public class ConfiChuva : MonoBehaviour
+{
+    public GameObject chuva;
+    float cooldown;
+     
+   private bool AtChuva;
+    void Start()
+    {
+        chuva.SetActive(false);
+        AtChuva = false;
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+  // verificando o valor do cooldown para o diminuir
+        if(cooldown > 0)
+        {
+            cooldown -= Time.deltaTime;
+        }
+    }
+    private void OnTriggerEnter(Collider other)
+    {
+
+        Debug.Log(other.gameObject.transform.parent.parent.gameObject.name);
+  // Verifica se o carro a entrar no colisor trigger é o veiculo do jogador
+        if (other.gameObject.transform.parent.parent.parent.name == "player")  
+        {
+  // verifica se a chuva esta ativa e o valor do cooldown para poder ser ativo
+            if (!AtChuva && cooldown <= 0)
+            {
+                Debug.Log("passou");
+                AtChuva = true;
+                chuva.SetActive (true);
+                cooldown = 2f;
+                RenderSettings.fog = true;
+            }
+
+
+            
+        }
+    }
+
+    private void OnTriggerExit(Collider other)
+    {
+        Debug.Log(other.gameObject.transform.parent.parent.gameObject.name);
+        if (other.gameObject.transform.parent.parent.parent.name == "player")
+
+            if (AtChuva && cooldown <= 0)
+            {
+
+            AtChuva = false;
+            chuva.SetActive(false);
+            cooldown = 2f;
+            RenderSettings.fog = false;
+
+            }
+
+    }
+}
+
+```
+
+## SeguirChuva
+- Script que faz a chuva seguir o carro do player após a ativação. A chuva segue o jogador igualando seus valores X e Z mantendo um Y padrão
+
+```
+public class Seguirchuva : MonoBehaviour
+{
+    public Transform player;
+    void Start()
+    {
+  // identifica o carro ativo
+        player = GameObject.FindGameObjectWithTag("posicao").transform.parent;
+    }
+
+   
+    void Update()
+    {
+   // faz com que os valores X e Z da chuva sejam os mesmo do carro.
+        transform.position = new Vector3(player.position.x, 20 ,player.position.z);
+
+    }
+}
+```
+## FinalizarCorrida
+- Script que gerencia a corrida, fazendo a cronometragem do tempo, contando ultrapassagens e finalizando a corrida após o jogador alcançar o numero máximo de ultrapassagem ou o cronometro chegar  0.
+```
+public class FinalizarCorrida : MonoBehaviour
+{
+   
+    Corrida Cor = new();
+    CamFimCorrida CamFim;
+    SpawnarCarro Spa;
+  
+
+    public TMPro.TMP_Text posicao;
+    public TMPro.TMP_Text pontos;
+    public TMPro.TMP_Text ultrapassagens;
+    public TMPro.TMP_Text tempoFinal;
+    public TMPro.TMP_Text tempoAt;
+    public TMPro.TMP_Text _conta;
+
+    public GameObject fimTimeLine;
+   
+    public bool Terminar;
+
+    float transicao;
+    public float ResulFinal;
+    public int ult;
+    public int ultMi;
+    public int ultMa;
+
+
+    public GameObject[] Carros;
+    public GameObject   Carro;
+    public GameObject TelResultados;
+    public GameObject hud;
+    void Start()
+    {
+        _conta = GameObject.Find("Ultrapassagens").GetComponent<TMP_Text>();
+        tempoAt = GameObject.Find("Tempo").GetComponent<TMP_Text>();
+        tempoFinal = GameObject.Find("tempoRest").GetComponent<TMP_Text>();
+        pontos = GameObject.Find("pontuacao").GetComponent<TMP_Text>();
+        hud = GameObject.Find("EleHUD");
+
+        TelResultados = GameObject.Find("Resultados");
+        TelResultados.SetActive(false);
+
+        Terminar = false;
+
+        Spa = GetComponent<SpawnarCarro>();
+        CamFim = GetComponent<CamFimCorrida>();
+
+  // define um tempo a corrida
+        Cor.Tempo = 721f;
+
+  // Instancia os valores das variaveis ao script
+        Cor.UltrapassagensMax = ultMa;
+        Cor.UltrapassagensMin = ultMi;
+        Cor.ComecarCorrida();
+        InvokeRepeating("IniciaContagem", 1f, 1f);
+
+        fimTimeLine.SetActive(false);
+
+        transicao = 0f;
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+  // Identifica o carro selecionado do player
+        for(int i = 0; i< Carros.Length; i++)
+        {
+            if (i == Spa.ContCar)
+            {
+                Carro = Carros[i];
+            }
+
+        }
+        Debug.Log(Cor.VerResultados(ult));
+
+      
+
+        if (_conta != null)
+        {
+            _conta.text = ult.ToString() + " / " + ultMi.ToString();
+
+        }
+        ult = Carro.GetComponent<CarroJogador>().ultrapassagens;
+       
+        Terminar = Cor.TerminarCorrida(ult);
+        AcabarCorrida();
+
+        ResulFinal = Cor.Resultados;
+    }
+
+    private void AcabarCorrida()
+    {
+        
+       
+        if (Terminar == true)
+        {
+    // Com a corrida terminada é feita uma transição de câmera e contado um tempo até seu fim
+            fimTimeLine.SetActive(true);
+            CamFim.AtivarCamFim();
+            transicao += Time.deltaTime;
+
+           hud.SetActive(false);
+            
+
+            if (transicao >= 5f)
+            {
+   // Após determinado tempo da transição, a cena pausa e a tela de resultados é exibida com as devidas informações sobre a corrida
+                Time.timeScale = 0;
+                AudioListener.pause = true;
+                TelResultados.SetActive(true);
+                pontos.text = Cor.VerResultados(ult).ToString();
+                ultrapassagens.text = ult.ToString() + " / " + ultMi.ToString();
+
+
+
+             // Verifica se o jogador ganhou ou não
+                if (Cor.Ganhou == true)
+                {
+                    posicao.text = "Vitoria";
+
+                }
+                else if (Cor.Ganhou == false)
+                {
+                    posicao.text = "DERROTADO";
+                }
+            }
+
+        }
+    }
+    public void IniciaContagem()
+    {
+  // Instancia o método de contar tempo
+        Cor.ContarTempo();
+
+        Contador(Cor.TempoAtual, GetTempo(), GetTempoFinal());
+    }
+    public TMPro.TMP_Text GetTempo()
+    {
+        return tempoAt;
+    }
+    
+    public TMPro.TMP_Text GetTempoFinal()
+    {
+        return tempoFinal;
+    }
+
+    private void Contador(float ContaTempo, TMPro.TMP_Text tempo, TMPro.TMP_Text tempoFinal)
+    {
+
+        if (ContaTempo < 0f)
+        {
+            ContaTempo = 0f;
+        }
+
+  // Transforma o valor em minutos
+        float minutos = Mathf.FloorToInt(ContaTempo / 60);
+
+  // Transforma o valor em segundos
+        float segundos = Mathf.FloorToInt(ContaTempo % 60);
+
+  // Define um formato para a exibição do tempo
+        tempo.text = string.Format("{0:00}:{1:00}", minutos, segundos);
+        tempoFinal.text = string.Format("{0:00}:{1:00}", minutos, segundos);
+
+    }
+
+}
+```
+
+## CamFimCorrida
+- Script que identifica a câmera de finalização do carro ativo
+```
+public class CamFimCorrida: MonoBehaviour
+{
+    int CamNum;
+     public GameObject[] carros;
+
+    public GameObject CamCarroAtivo;
+
+    SpawnarCarro Spa;
+
+    private void Start()
+    {
+        Spa = GetComponent<SpawnarCarro>();
+
+    }
+    public void AtivarCamFim()
+    {
+   
+        for (int i = 0; i < carros.Length; i++)
+        {
+   // Verifica o carro ativado 
+            if (i == Spa.ContCar)
+            {
+   // habilita câmera final do carro ativo 
+                CamCarroAtivo = carros[i];
+                CamCarroAtivo.SetActive(true);
+            }else 
+            {
+                CamCarroAtivo = carros[i];
+                CamCarroAtivo.SetActive(false);
+            }
+
+        }
+    }
+}
+```
