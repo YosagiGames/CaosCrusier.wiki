@@ -1217,6 +1217,8 @@ public class SliderConfig : MonoBehaviour
     
 }
 ```
+<img width = "550" src="https://github.com/user-attachments/assets/94b991f9-554d-4a82-9846-1a8f4f925f10">
+
 
 ## TelaLoading
 - Script da tela de loading. É ativado quando uma ação de mudar de cena é feita, como selecionar um veiculo ou uma fase, ele ativa um canvas de Loading e desativa o canvas padrão com as outras informações. Todos os metodos de mundaça de cena tem um metodo de loading antes da mudança de cena que faz com que o canvas de loadign apareça enquanto determinada cena é carregada.
@@ -1291,6 +1293,8 @@ public class TelaLoading : MonoBehaviour
     }
 }
 ```
+
+
 ## TrocarCar
 - Script que altera os carros na tela de seleção. É definido um valor que vai aumentando ou diminuindo de acordo com que o jogador vai escolhendo, assim que ele escolhe esse valor é armazenado na maquina para ser usado no momento de identificar o carro escolhido.
 
@@ -1385,3 +1389,149 @@ public class TrocarCar : MonoBehaviour
     }
 }
 ```
+<img width = "550" src="https://github.com/user-attachments/assets/d4adb36f-b5b5-4f2e-b692-d80b33f9fda3">
+
+## TrocarIMG
+
+- Script que troca a imagem da fase exibida, funciona como a seleção de veiculos, temos um valor que se altera de acordo com a fase exibida, quando a fase é escolhida ele verifica esse valor e carrega a fase selecionada.
+
+```
+public class TrocarIMG : MonoBehaviour
+{
+    Cenario Cen = new();
+
+    public GameObject[] fases;
+
+    public GameObject faseAtual;
+
+    public int num;
+
+    TelaLoading Load;
+
+    void Start()
+    {
+        Load = GetComponent<TelaLoading>();
+
+        num = 0;
+
+        Cen.cena = fases;
+      
+    }
+    public void volt()
+    {
+// diminui o valor do cenario exibido
+        if (num > -1)
+        {
+
+            num--;
+            Debug.Log("abaixou");
+        }
+        if (num == -1)
+        {
+            num = 4;
+        }
+    }
+    public void passar()
+    {
+
+// aumenta o valor do cenario exibido
+        if (num < 5)
+        {
+
+            num++;
+            Debug.Log("aumenta");
+        }
+        if (num == 5)
+        {
+            num = 0;
+        }
+
+    }
+    
+    public void mudar()
+    {
+      
+        Cen.GerarCenario(num);
+
+       
+    }
+    public void selecionar()
+    {
+
+  //  Verifica o valor da fase e carrega ela logo após.
+        if (num == 0) {
+            Load.ChamaLoad();
+            Load.cena = SceneManager.LoadSceneAsync("ReinoUnido");
+
+     // deixa o tempo da cena em 1, caso seja 0 a cena fica pausada
+            Time.timeScale = 1;
+        }
+
+        if (num == 1)
+        {
+            Load.ChamaLoad();
+            Load.cena = SceneManager.LoadSceneAsync("Australia");
+            Time.timeScale = 1;
+        }
+        if (num == 2)
+        {
+            Load.ChamaLoad();
+            Load.cena = SceneManager.LoadSceneAsync("Egito");
+            Time.timeScale = 1;
+        }
+        
+        if (num == 3)
+        {
+            Load.ChamaLoad();
+            Load.cena = SceneManager.LoadSceneAsync("Japao");
+            Time.timeScale = 1;
+        } 
+        
+        if (num == 4)
+        {
+            Load.ChamaLoad();
+            Load.cena = SceneManager.LoadSceneAsync("Brasil");
+            Time.timeScale = 1;
+        } 
+    }
+}
+```
+<img width = "550" src="https://github.com/user-attachments/assets/68a10df1-6d8e-4761-8648-7a785adcbc5f">
+
+## SpawnarCarro
+- Script que verifica o valor do carro salvo durante a seleção de personagem e aplica em uma lista onde estão os carros a partir do método na classe cenário, o numero ira corresponder ao carro escolhido junto de seus ícones de capacetes.
+```
+public class SpawnarCarro : MonoBehaviour
+{
+    Cenario Cen = new();
+    public GameObject[] carro;
+    public GameObject[] iconCar;
+
+    public GameObject CarroJogador;
+
+ 
+     public int ContCar;
+    // Start is called before the first frame update
+    void Start()
+    {
+  // recebe o valor salvo na tela de seleção
+        int numC = PlayerPrefs.GetInt("ContCar");
+        ContCar = numC;
+
+        Cen.carros =  carro;
+        Cen.iconCarros = iconCar;
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+ // instanciando o método da classe Cenario que verifica
+        Cen.GerarCarro(ContCar);
+
+        
+        
+    }
+}
+```
+
+## 
