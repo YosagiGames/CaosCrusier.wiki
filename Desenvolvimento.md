@@ -1593,7 +1593,7 @@ public class BotoesIU : MonoBehaviour
     }
     void Update()
     {
-       
+       // chama os métodos
         Pause();
         Tutorial();
     }
@@ -1612,6 +1612,7 @@ public class BotoesIU : MonoBehaviour
 
     public void config()
     {
+  // verifica o bool de configuração para exibir ou fechar a tela de configuração
         if (confiTela)
         {
             confiTela = false;
@@ -1629,7 +1630,7 @@ public class BotoesIU : MonoBehaviour
 
     public void fechar()
     {
-        
+        // fecha a tela de pause e volta o jogo ao normal
         pause.SetActive(false);
         Time.timeScale = 1;
         AudioListener.pause = false;
@@ -1637,6 +1638,7 @@ public class BotoesIU : MonoBehaviour
     
     public void Pause()
     {
+ // pausa o jogo após o clique da tela Esc (Escape)
         if (Input.GetKey(KeyCode.Escape))
         {
             if (Time.timeScale == 1)
@@ -1650,7 +1652,7 @@ public class BotoesIU : MonoBehaviour
     }
     public void creditos()
     {
-
+  // verifica o bool de creditos para exibir ou fechar a tela de configuração
         if (crediTela)
         {
             crediTela = false;
@@ -1665,7 +1667,7 @@ public class BotoesIU : MonoBehaviour
     }
     public void menu()
     {
-       
+       // volta para o menu reiniciando todos os valores definidos e o do carro escolhido
         Load.ChamaLoad();
         Load.cena =  SceneManager.LoadSceneAsync("Menu");
         int numC = PlayerPrefs.GetInt("ContC");
@@ -1675,6 +1677,7 @@ public class BotoesIU : MonoBehaviour
     }
    public void Tutorial()
     {
+ // exibe a janela de tutorial ao apertar Tab
         if (Input.GetKey(KeyCode.Tab))
         {
             if (!TutoTela)
