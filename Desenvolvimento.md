@@ -1291,3 +1291,97 @@ public class TelaLoading : MonoBehaviour
     }
 }
 ```
+## TrocarCar
+- Script que altera os carros na tela de seleção. É definido um valor que vai aumentando ou diminuindo de acordo com que o jogador vai escolhendo, assim que ele escolhe esse valor é armazenado na maquina para ser usado no momento de identificar o carro escolhido.
+
+```
+public class TrocarCar : MonoBehaviour
+{
+    Cenario Cen = new();
+
+    public GameObject[] Carros;
+
+    Slider velocidade;
+    Slider controle;
+
+    public GameObject[] Atributos;
+
+
+    TelaLoading Load;
+
+    public int numC;
+    void Start()
+    {
+        numC = 0;
+        Load = GetComponent<TelaLoading>();
+
+        velocidade = GameObject.Find("velocidade").GetComponent<Slider>();
+        controle = GameObject.Find("controle").GetComponent<Slider>();
+
+// define os valores dos atributos para serem alterados
+        velocidade.maxValue = 5;
+        controle.maxValue = 5;
+
+        
+       Cen.iconCarros = Atributos;
+        Cen.carros = Carros;
+
+    }
+
+    private void Update()
+    {
+  // altera os valores dos sliders de atributos dos carros com base em seu nivel
+        velocidade.value = numC + 1;
+        controle.value = 5 - numC;
+    }
+
+  
+
+    public void volta()
+    {
+
+ // diminui o valor  para mudar o carro exibido
+       if(numC > -1)
+        {
+
+            numC--;
+            Debug.Log("volta");
+        }
+        
+        if (numC < 0)
+        {
+            numC = 5;
+        }
+    } 
+    public void pass()
+    {
+  // aumenta o valor  para mudar o carro exibido
+       if(numC < 6) { 
+        
+        numC++;
+            Debug.Log("pass");
+        }
+        if (numC == 6)
+        {
+            numC = 0;
+        }
+
+
+    }
+
+    public void troc()
+    {
+
+
+        Cen.GerarCarro(numC);
+            
+        }
+    public void selec()
+    {
+  // salva o valor do carro escolhido e passa para a proxima fase
+        PlayerPrefs.SetInt("ContCar", numC);
+        Load.ChamaLoad();
+        Load.cena = SceneManager.LoadSceneAsync("SeleFase");
+    }
+}
+```
