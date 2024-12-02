@@ -257,13 +257,50 @@
 
 #### Apophis 
 
+<img width="800" src="https://github.com/user-attachments/assets/9d42b96d-e112-46eb-9eae-bafcc8269350">
+
+<img width="800" src="https://github.com/user-attachments/assets/fce05a91-c153-424d-a927-974e7c538399">
+
+<img width="800" src="https://github.com/user-attachments/assets/6716b7a7-ad06-4071-9962-beeabd8e4e25">
+
 #### Caçador 
+
+<img width="800" src="https://github.com/user-attachments/assets/3ee8a974-b3a1-40d1-abcc-2578ca0935f7">
+
+<img width="800" src="https://github.com/user-attachments/assets/f9614e5f-ba7c-42d8-8772-936ba162955f">
+
+<img width="800" src="https://github.com/user-attachments/assets/d36a9ce3-1662-408a-854d-f9bc955d849c">
 
 #### E.V.A. (Exaustor de Vapor Ativo)
 
+<img width="800" src="">
+
+<img width="800" src="">
+
+<img width="800" src="">
+
 #### Mercúrio 
+
+<img width="800" src="https://github.com/user-attachments/assets/0c964bda-f42d-40c8-8007-02ef53afd51a">
+
+<img width="800" src="["](https://github.com/user-attachments/assets/d3d2d014-1ecf-4b35-93ab-dc6304622607)>
+
+<img width="800" src="https://github.com/user-attachments/assets/968703de-9711-4161-8193-14f350f01369">
 
 #### Raptor
 
+<img width="800" src="">
+
+<img width="800" src="">
+
+<img width="800" src="">
+
 #### Ultravioleta 
+
+<img width="800" src="https://github.com/user-attachments/assets/22e9053f-e358-46e9-a00c-20773221873c">
+
+<img width="800" src="https://github.com/user-attachments/assets/f1e30cc4-4910-40e6-8c18-89e05bb7a48b">
+
+<img width="800" src="https://github.com/user-attachments/assets/dbcf5bd4-b04d-435f-b0a5-9b7deacd5aa3">
+
 
