@@ -207,19 +207,52 @@
 
 - **elementos**
 
-- **Pista Neolondres **
+- **Pista Neolondres ** A pista ambienta o jogador no cenário de destruição e pós-guerra. Possuindos cruvas estreitas e poucas retas para aumento de velocidade.
 
-<img width="800" src="">
+<img width="800" src="https://github.com/user-attachments/assets/803a7071-2184-4ba2-8b89-df4e1614e80b">
 
-- **Fase 1 - Cidade Destruída**
+- **Fase 1 - Cidade Destruída** 
+
+<img width="800" src="https://github.com/user-attachments/assets/b1b3b184-ee54-419c-b2f6-51c5731ff541">
+
+<img width="800" src="https://github.com/user-attachments/assets/0fb902c2-6fcd-4de8-8391-d3c47e19dd11">
+
+- **Fase 1 - Cena Completa**
+
+<img width="800" src="https://github.com/user-attachments/assets/54c32446-5e6f-4d63-b2ce-5f4fbcac0808">
 
 - **Fase 2 - Base Militar **
+
+<img width="800" src="https://github.com/user-attachments/assets/abd870d9-026e-4a66-8698-ede3966a1b70">
+
+- **Fase 2 - Ponte**
+
+<img width="800" src="https://github.com/user-attachments/assets/3c45f116-872a-488f-b674-9ca2e91f6dcb">
+
+- **Fase 2 - Submarinos e Tanques**
+
+<img width="800" src="https://github.com/user-attachments/assets/e5c9a3b4-7a06-47b4-bc94-47c46680f6f7">
+
+<img width="800" src="https://github.com/user-attachments/assets/13869ca7-42ee-4ae6-9f11-6f6c41c73af5">
+
+- **Fase 2 - Cena Completa**
+
+<img width="800" src="https://github.com/user-attachments/assets/53a1bf3f-444a-4903-a63f-960e6032c789">
 
 - **Fase 3 - Região luxuosa e Palácio de Buckingham**
 
 
+<img width="800" src="https://github.com/user-attachments/assets/82b6e827-7e7e-40df-b614-0f5d68e8ca9a">
+
+
+<img width="800" src="https://github.com/user-attachments/assets/05759a52-a5d1-445e-8947-bffddcca07d5">
+
+- **Fase 3 - Cena Completa**
+
+<img width="800" src="https://github.com/user-attachments/assets/5b88d8fb-c791-4db2-bcc2-535f037046e0">
+
 ***
 
-### Modelagem dos Personagens (abordar respectivamente cada personagem com fotos, ângulos, partes específicas de destaque)
+### Modelagem dos Personagens
 
 
