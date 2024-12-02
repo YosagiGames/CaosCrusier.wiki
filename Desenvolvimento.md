@@ -978,4 +978,247 @@ public class CarroSom : MonoBehaviour
     }
 }
 ```
-- O som dos carros é tocado através de um componente `Audio Source`, tendo seu tom mudado em função de sua velocidade pelo script. O tom possui um valor mínimo e máximo que possa aucançar.
+- O som dos carros é tocado através de um componente `Audio Source`, tendo seu tom mudado em função de sua velocidade pelo script. O tom possui um valor mínimo e máximo que possa alcançar.
+
+## Cenario
+- Classe cenario usada para gerenciar a cena com a fase selecionada e carro escolhido
+
+```
+public class Cenario
+{
+
+    
+
+    public GameObject[] carros { get; set; }
+    public GameObject[] iconCarros { get; set; }
+    public GameObject[] cena { get; set; }
+
+
+
+    public void GerarCarro(int numCarros)
+    {
+        for (int i = 0; i < carros.Length; i++)
+        {
+            if (i == numCarros)
+            {
+                carros[i].SetActive(true);
+                iconCarros[i].SetActive(true);
+            }
+            else
+            {
+                carros[i].SetActive(false);
+                iconCarros[i].SetActive(false);
+            }
+        }
+
+    }
+    public void GerarCenario(int numCena)
+    {
+
+        for (int i = 0; i < cena.Length; i++)
+        {
+            if (i == numCena)
+            {
+
+                cena[i].SetActive(true);
+
+            }
+            else
+            {
+                cena[i].SetActive(false);
+
+            }
+        }
+    }
+
+}
+```
+
+## CicloDoDia
+- Script usado no gerenciamento do ciclo do dia no jogo, calculando um tempo a partir de uma determinada duração definida
+
+```
+public class CicloDoDIa : MonoBehaviour
+{
+    public Transform LuzDia;
+    [SerializeField] private int duracao;
+
+    public Light forca;
+    private float segundos;
+    private float multi;
+
+    public float direcaoSolY;
+    public float anguloSolZ;
+    
+    float MomentoDiaX;
+    // Start is called before the first frame update
+    void Start()
+    {
+  // calcula uma duração em segundos com base no tempo definido
+        multi = 86400 / duracao;
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+  // aumenta o tempo com base na duração multiplicada acima
+
+        segundos += Time.deltaTime * multi;
+
+        if(segundos >= 86400) {
+            segundos = 0;
+        }
+
+        
+        PassarDia();
+    }
+
+    private void PassarDia()
+    {
+
+        // Gira a Luz direcionnal da fase com base na nos valores dados acima
+         MomentoDiaX = Mathf.Lerp(-90,270, segundos / 86400);
+        LuzDia.rotation = Quaternion.Euler(MomentoDiaX,direcaoSolY,anguloSolZ);
+
+        if(MomentoDiaX >= 195)
+        {
+
+            forca.intensity = 0.0f;
+           
+        } 
+       else if(MomentoDiaX >= -19)
+        {
+            forca.intensity = 1.5f;
+        }
+    }
+}
+```
+
+## RodaVirar
+- Script usado para virar visualmente os pneus e rodas do carro a partir da direção do colisor de roda do carro.
+
+```
+public class RodaVirar : MonoBehaviour
+{
+
+    CarroJogador joga = new CarroJogador();
+    public Transform[] pneu;
+
+
+
+    public WheelCollider[] rodas;
+    void Start()
+    {
+
+       joga.rodas = rodas;
+      
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+
+    // Identifica a roda e pneu correspondente ao colisor
+        for (int i = 0; i < rodas.Length; i++)
+        {
+            Quaternion quat;
+            Vector3 pos;
+            rodas[i].GetWorldPose(out pos, out quat);
+            pneu[i].rotation = quat;
+
+        }
+
+    }
+}
+```
+
+## SliderConfig
+- Script
+
+```
+public class SliderConfig : MonoBehaviour
+{
+    public Slider audioJogo; 
+    public Slider brilhoJogo;
+    public Slider musicaJogo;
+
+    float musica;
+    float volume;
+    float brilho = 1f;
+
+    public PostProcessProfile profile;
+    public PostProcessLayer layer;
+
+    AutoExposure exposure;
+
+    AudioSource soundTrack;
+
+    void Start()
+    {
+        // procurando gameobject da soundtrack da fase
+        soundTrack = GameObject.Find("SoundTrack").GetComponent<AudioSource>();
+
+        // instanciando os valores que serão alterados do brilho
+        profile.TryGetSettings(out exposure);
+        AjustarBrilho();
+
+        // mantendo valor do audio do jogo a partir da informação armmazenada na maquina;
+
+        volume = PlayerPrefs.GetFloat("audioJogo");
+
+        audioJogo.value  = volume;
+
+        AudioListener.volume = volume;
+
+
+        // mantendo valor do brilho a partir da informação armmazenada na maquina;
+        brilho = PlayerPrefs.GetFloat("brilhoJogo");
+
+        brilhoJogo.value = brilho;
+
+        exposure.keyValue.value = brilho;
+
+        // mantendo valor da musica a partir da informação armmazenada na maquina;
+        musica = PlayerPrefs.GetFloat("musicaJogo");
+
+        musicaJogo.value = musica;
+
+        soundTrack.volume = musica;
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        // definindo valor do slider do volume do jogo
+        volume = audioJogo.value;
+        // guardando informação na maquina
+        PlayerPrefs.SetFloat("audioJogo", volume);
+
+        AudioListener.volume = volume;
+
+        // definindo valor do slider do brihlo do jogo
+        brilho = brilhoJogo.value;
+
+        PlayerPrefs.SetFloat("brilhoJogo", brilho);
+        exposure.keyValue.value = brilho;
+
+        // definindo valor do slider do volume da musica
+        musica = musicaJogo.value;
+
+        PlayerPrefs.SetFloat("musicaJogo", musica);
+
+        soundTrack.volume = musica;
+
+
+    }
+    public void AjustarBrilho()
+    {
+        exposure.keyValue.value = brilho;
+       
+    }
+   
+
+    
+}
+```
