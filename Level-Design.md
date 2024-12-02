@@ -39,19 +39,19 @@ O desafio da pista australiana é uma neblina densa que vem das fábricas e toda
 
 ## Brasil
 
-Os desafios na pista do Brasil são diversos, árvores e bondinhos caídos atrapalhando o caminho, buracos espalhados pela pista e rampas que podem ajudar (ou dificultar) o jogador.
+Os desafios do mapa do Brasil é uma união de todos os outros mapas, sendo o trajeto mais difícil do jogo.
 
 ## Egito
 
-O desafio do Egito é um flash de luz aleatório que cega o jogador
+O desafio do Egito é um flash de luz aleatório que cega o jogador, atrapalhando sua visão.
 
 ## Japão
 
-
+Os trechos chuvosos dificultam o controle do jogador sobre o carro, o atrapalhando durante o trajeto.
 
 ## Reino Unido
 
-
+Ocasionalmente, uma nuvem de fumaça irá aparecer para limitar o campo de visão do jogador. Além disso, ventos podem soprar para estabilizar o controle do jogador sobre o jogo.
 
 # Fluxos de Níveis 
 
