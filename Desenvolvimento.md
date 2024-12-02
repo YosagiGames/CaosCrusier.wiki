@@ -1534,4 +1534,164 @@ public class SpawnarCarro : MonoBehaviour
 }
 ```
 
-## 
+## ConfiVideo
+- Script que passa da cena com video de inicio do jogo para o menu com base no tempo decorrente
+
+```
+
+public class ConfiVideo : MonoBehaviour
+{
+    float tempo;
+    void Start()
+    {
+        tempo = 0f;
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        tempo += Time.deltaTime;
+
+        if(tempo > 14f) 
+        {
+            SceneManager.LoadScene("Menu");
+        }
+    }
+}
+```
+
+## BotoesUI
+- Script que gerencia os botões de todo o jogo, desde o que inicia o jogo ao da tela de configurações. Sendo diversos métodos que são chamados por determinados botões, em sua grande maioria são para ativar alguma tela ou passar para uma cena diferente.
+
+```
+public class BotoesIU : MonoBehaviour
+{
+    TelaLoading Load;
+    GameObject tela;
+    
+
+    public GameObject confi; 
+    public GameObject pause;
+    public GameObject credito;
+    public GameObject TelaTutorial;
+    private bool TutoTela;
+    public bool confiTela;
+    public bool crediTela;
+   
+
+    public int contC;
+
+    private void Start()
+    {
+        Load = GetComponent<TelaLoading>();
+        
+  // bool definido com true para manter desativada a tela de configuração e credito
+        confiTela = true;
+        crediTela = true;
+       
+        
+    }
+    void Update()
+    {
+       
+        Pause();
+        Tutorial();
+    }
+    public void jogar()
+    {
+
+        Load.ChamaLoad();
+        Load.cena = SceneManager.LoadSceneAsync("SelePerso" );
+    }
+
+    public void sair()
+    {
+        
+        Application.Quit();
+    }
+
+    public void config()
+    {
+        if (confiTela)
+        {
+            confiTela = false;
+            confi.SetActive(true);
+        }else if (!confiTela) { 
+        
+        confi.SetActive(false);
+            confiTela = true;
+        }
+                
+            
+        
+        
+    }
+
+    public void fechar()
+    {
+        
+        pause.SetActive(false);
+        Time.timeScale = 1;
+        AudioListener.pause = false;
+    }
+    
+    public void Pause()
+    {
+        if (Input.GetKey(KeyCode.Escape))
+        {
+            if (Time.timeScale == 1)
+            {
+                AudioListener.pause = true;
+                pause.SetActive(true);
+                Time.timeScale = 0;
+                
+            }
+        }
+    }
+    public void creditos()
+    {
+
+        if (crediTela)
+        {
+            crediTela = false;
+            credito.SetActive(true);
+        }
+        else if (!crediTela)
+        {
+
+            credito.SetActive(false);
+            crediTela = true;
+        }
+    }
+    public void menu()
+    {
+       
+        Load.ChamaLoad();
+        Load.cena =  SceneManager.LoadSceneAsync("Menu");
+        int numC = PlayerPrefs.GetInt("ContC");
+        contC = 0;
+        AudioListener.pause = false;    
+        Time.timeScale = 1;
+    }
+   public void Tutorial()
+    {
+        if (Input.GetKey(KeyCode.Tab))
+        {
+            if (!TutoTela)
+            {
+                TelaTutorial.SetActive(true);
+                TutoTela = true;
+
+            }
+            else if (TutoTela)
+            {
+
+                TelaTutorial.SetActive(false);
+                TutoTela = false;
+            }
+
+        }
+      
+    }
+}
+```
