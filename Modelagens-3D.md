@@ -254,6 +254,7 @@
 ***
 
 ### Modelagem dos Personagens
+Os carros a seguir são respectivamente, os carros citados anteriormente no processo do âmbito artístico e de narrativa. As imagens exibem um pouco mais de ângulos e cores que os mesmos possuem na modelagem. 
 
 #### Apophis 
 
