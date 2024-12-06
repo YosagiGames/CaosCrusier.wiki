@@ -21,12 +21,14 @@ Para o processo de criação dos personagens, foram testado varias versões dos 
 - E.V.A. com o estilo definido para a Austrália de steampunk, industrial a vapor, foi desenhando pensando nestes aspectos. Sua habilidade de turbo faz com que a aparência dele seja agressiva com exaustores gigantes nas laterais. O carro base usado foi o Ford GT40 que foi campeão em corridas de longas duração no passado, reconhecido por sua potencia.
 
 #### Mercúrio - Concept Art
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Mercurio/Porche936.png" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Mercurio/Porche936.png" width="800">
 
+- O carro original usado como base para o desenho foi o Porsche 936 que tinha forma peculiar, com isso em mente e seu estilo definido como algo extraterrestre, o Mercúrio foi desenhado com elementos que deformam o comum presente nos outros veículos.
 
 #### Raptor - Concept Art
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Raptor/mazdadino.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Raptor/mazdadino.jpg" width="800">
 
+- Com base em sua habilidade de colidir com o adversário e ganhar impulso com isso, o Raptor foi projetado para ter uma aparência mais agressiva e radical como a de um dinossauro. Seu carro de inspiração, o Mazda 787b, contendo um visual bem agressivo de maneira aerodinâmica e com potencia e roncos violentos e assustadores.
 
 #### Ultravioleta - Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Ultravioleta/RPM2.jpeg" width="600">
