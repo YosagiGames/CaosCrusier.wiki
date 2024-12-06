@@ -227,44 +227,44 @@ O Ultravioleta possui cores néon vibrantes e saturadas, com o corpo do carro po
 
 #### Cenário Egito
 
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/cenariosnovos/egitoCorPiramide.jpeg" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/cenariosnovos/egitoCorPiramide.jpeg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/cenariosnovos/pistaEgito2.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/cenariosnovos/pistaEgito2.jpg" width="800">
 
 
 #### Cenário Brasil
 
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/cenariosnovos/brasilmapa1.png" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/cenariosnovos/brasilmapa1.png" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/cenariosnovos/s_%20mato1semmato%20(1).png" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/cenariosnovos/s_%20mato1semmato%20(1).png" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Brasil/brasil3.png" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Brasil/brasil3.png" width="800">
 
 
 ### Cenário Austrália
 
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Australia/AustraliaCenario1Cor.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Australia/AustraliaCenario1Cor.jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/cenariosnovos/ponteAustralia3.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/cenariosnovos/ponteAustralia3.jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/cenariosnovos/tremAustralia3.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/cenariosnovos/tremAustralia3.jpg" width="800">
 
 
 #### Cenário Reino Unido 
 
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/ReinoUnido/ReinoUnidoCenario1Cor.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/ReinoUnido/ReinoUnidoCenario1Cor.jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/ReinoUnido/ReinoUnidoCenario3Cor.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/ReinoUnido/ReinoUnidoCenario3Cor.jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/cenariosnovos/aguaReinoUnido3.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/cenariosnovos/aguaReinoUnido3.jpg" width="800">
 
 #### Cenário Japão
 
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Japao/JapaoCenario1Cor.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Japao/JapaoCenario1Cor.jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Japao/JapaoCenario2Cor.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Japao/JapaoCenario2Cor.jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Japao/JapaoCenario3Cor.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCrusier/blob/main/Imgs/ConceptArt/Cenarios/Japao/JapaoCenario3Cor.jpg" width="800">
 
 ***
 
