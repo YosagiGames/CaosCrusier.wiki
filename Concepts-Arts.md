@@ -13,10 +13,12 @@ Para o processo de criação dos personagens, foram testado varias versões dos 
 #### Caçador - Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Cacador/Ferrari1.jpeg" width="800">
 
-- O Caçador inspirado por sua habilidade de vácuo e o destino de sempre ficar atrás do carro adversário como um predador, sua aparência foi sendo projetada como a de um lobo junto do estilo Biopunk presente no Brasil, seu pais de origem.
-#### E.V.A. - Concept Art
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/E.V.A/GT40.png" width="600">
+- O Caçador inspirado por sua habilidade de vácuo e o destino de sempre ficar atrás do carro adversário como um predador, sua aparência foi sendo projetada como a de um lobo junto do estilo Biopunk presente no Brasil, seu pais de origem. Sua carroceria inspirada na Ferrari 250 Testa Rossa mantém um visual mais clássico ao carro.
 
+#### E.V.A. - Concept Art
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/E.V.A/GT40.png" width="800">
+
+- E.V.A. com o estilo definido para a Austrália de steampunk, industrial a vapor, foi desenhando pensando nestes aspectos. Sua habilidade de turbo faz com que a aparência dele seja agressiva com exaustores gigantes nas laterais. O carro base usado foi o Ford GT40 que foi campeão em corridas de longas duração no passado, reconhecido por sua potencia.
 
 #### Mercúrio - Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Mercurio/Porche936.png" width="600">
