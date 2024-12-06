@@ -6,8 +6,9 @@
 Para o processo de criação dos personagens, foram testado varias versões dos personagens principais, mas a seguir estão os visuais escolhidos por melhor representar a estética e o objetivo do jogo: 
 
 #### Apophis - Concept Art
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Apophis/917.png" width="600">
+<img width="800" src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Apophis/917.png" >
 
+- os projetos iniciais do Apophis seguiram bem seu modelo original, o Porsche 917k, porém com a estética egípcia inserida em si
 
 #### Caçador - Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Cacador/Ferrari1.jpeg" width="600">
