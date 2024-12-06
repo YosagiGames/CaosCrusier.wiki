@@ -43,43 +43,47 @@ Os cenários, ao contrário das Concept Art dos carros, foram feitos à medida d
 
 #### Egito - Concept Art
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/CONCEPTS%20Fase%201.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/CONCEPTS%20Fase%201.jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20Fase%201.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20Fase%201.jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20COMPLETO.jpg" width="600">
+-  Como mostra acima, a primeira fase do Egito se passa pela parte de fora da pirâmide, assim sendo um ambiente bem vazio e desértico com a imponente pirâmide no horizonte.
+
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20COMPLETO.jpg" width="800">
+
+-  Adentro da grande pirâmide temos uma verdadeira pirâmide social com uma pista extremamente desafiadora a frente. A parte de baixo da pirâmide fica a população mais pobre e quanto mais alto vai ficando, as condições de vida também vão crescendo.
 
 #### Brasil - Concept Art
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20BrasilCenario1%20(1).jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20BrasilCenario1%20(1).jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/CENA%20COMPLETA%20(2).jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/CENA%20COMPLETA%20(2).jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/s_%20mato%20(2).jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/s_%20mato%20(2).jpg" width="800">
 
 #### Austrália - Concept Art
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20AustraliaCenario1.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20AustraliaCenario1.jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20AustraliaCenario2.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20AustraliaCenario2.jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO.jpg" width="800">
 
 #### Reino Unido - Concept Art
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20ReinoUnidoCenario1.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20ReinoUnidoCenario1.jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20ReinoUnidoCenario2.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20ReinoUnidoCenario2.jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20ReinoUnidoCenario3.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20ReinoUnidoCenario3.jpg" width="800">
 
 #### Japão - Concept Art
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20(1).jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20(1).jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20JapaoCenario2.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20JapaoCenario2.jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20JapaoCenario3.jpg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20JapaoCenario3.jpg" width="800">
 
 ***
 
