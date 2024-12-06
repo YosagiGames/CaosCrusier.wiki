@@ -31,7 +31,9 @@ Para o processo de criação dos personagens, foram testado varias versões dos 
 - Com base em sua habilidade de colidir com o adversário e ganhar impulso com isso, o Raptor foi projetado para ter uma aparência mais agressiva e radical como a de um dinossauro. Seu carro de inspiração, o Mazda 787b, contendo um visual bem agressivo de maneira aerodinâmica e com potencia e roncos violentos e assustadores.
 
 #### Ultravioleta - Concept Art
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Ultravioleta/RPM2.jpeg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Ultravioleta/RPM2.jpeg" width="800">
+
+- O carro usado de inspiração, o Audi R8 LMP, continha uma forma aerodinâmica fluida e com isso era possível fazer curvas em alta velocidade. Seguindo estes detalhes e a habilidade do veiculo que tinha o mesmo proposito, foi criado o Ultravioleta com um visual com uma aerodinâmica inovadora e estilo neon como seu pais de origem, o Japão.
 
 ***
 
