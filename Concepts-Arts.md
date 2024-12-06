@@ -8,12 +8,12 @@ Para o processo de criação dos personagens, foram testado varias versões dos 
 #### Apophis - Concept Art
 <img width="800" src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Apophis/917.png" >
 
-- os projetos iniciais do Apophis seguiram bem seu modelo original, o Porsche 917k, porém com a estética egípcia inserida em si
+- os projetos iniciais do Apophis seguiram bem seu modelo original, o Porsche 917k, porém com a estética egípcia inserida em si junto de sua habilidade de jogar os carros para trás os carros a frente, por conta disto a parte frontal do carro é mais baixa e a traseira mas alta de forma linear.
 
 #### Caçador - Concept Art
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Cacador/Ferrari1.jpeg" width="600">
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/Cacador/Ferrari1.jpeg" width="800">
 
-
+- O Caçador inspirado por sua habilidade de vácuo e o destino de sempre ficar atrás do carro adversário como um predador, sua aparência foi sendo projetada como a de um lobo junto do estilo Biopunk presente no Brasil, seu pais de origem.
 #### E.V.A. - Concept Art
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/Personagens/ConceptArtPersonagens/E.V.A/GT40.png" width="600">
 
