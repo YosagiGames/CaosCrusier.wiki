@@ -119,7 +119,7 @@
 
 - **elementos**
 
-- **Pista Harimo** - A pista de Harimo é caracterizada por ser uma das pistas mais complexas de todos os cenários, pois possui sua pista no interior da pirâmide. A pista externa exibe grandes retas e curvas.
+- **Pista Harimo** - A pista de Harimo é caracterizada por ser uma das pistas mais complexas de todos os cenários, pois possui sua pista no interior da pirâmide. A pista externa exibe uma grande reta e curvas.
 
 <img width="800" src="https://github.com/user-attachments/assets/2077510a-e735-4f6d-8b86-e042ce1d0468">
 
@@ -148,7 +148,7 @@
 
 <img width="800" src="https://github.com/user-attachments/assets/1316842f-7315-4335-869c-bd078ac1335a">
 
-- **Fase 2 - Topo: Burguesia e Luxo** - Representa a burguesia da sociedade, o povo que consiguiu se manter estável financeiramente depois dos acidentes ocorridos nas placas tectônicas, seguindo a narrativa.
+- **Fase 2 - Topo: Burguesia e Luxo** - Representa a burguesia da sociedade, o povo que conseguiu se manter estável financeiramente depois dos acidentes ocorridos nas placas tectônicas, seguindo a narrativa.
 
 <img width="800" src="https://github.com/user-attachments/assets/bc546904-d6e7-4b02-b60c-583a5aadaf30">
 
@@ -159,12 +159,12 @@
 
 - **ELEMENTOS**
 
-- **Pista Melbourne** - Pista do respectivo pais, com curvas de alta e baixa velocidade, contém uma lateral de pista bem alta.
+- **Pista Melbourne** - Pista do respectivo país, com curvas de alta e baixa velocidade, contém uma lateral de pista bem alta.
 
 <img width="800" src="https://github.com/user-attachments/assets/59ef1d6a-ea0d-414b-bd23-c17c0bb043e9">
 
 
-- **FASE 1 - Prédios e Fábricas** - Ponte que esta presente entre os prédios na fase um da Austrália, tem uma estética mais industrial de estilo Steampunk.
+- **FASE 1 - Prédios e Fábricas** - Ponte que está presente entre os prédios na fase 1 (um) da Austrália, seguindo o aspecto mais industrial e Era Vitoriana, com cores mais rústicas e marcantes.
 
 <img width = "800" src="https://github.com/user-attachments/assets/0824a492-bf83-4823-8226-48427e3699f1">
 
@@ -174,7 +174,7 @@
 
 <img width = "800" src="https://github.com/user-attachments/assets/b971d4a6-86e6-41a6-9841-14f2a988d0f9">
 
-- **FASE 2 - Ponte Principal, Torres e Opera House** -  Ponte bem característica da segunda fase da Austrália contém aspectos da arquitetura presente na Austrália atualmente, baseada na ponte da baia de Sydney, conseguinte, as Torres presentes na lateral da ponte, antes de seu inicio
+- **FASE 2 - Ponte Principal, Torres e Opera House** - Ponte característica da segunda fase da Austrália, contém aspectos da arquitetura presente no país atualmente, baseada na ponte da baia de Sydney, conseguinte, as Torres presentes na lateral da ponte, antes de seu inicio.
 
 <img width = "800" src="https://github.com/user-attachments/assets/6ae49008-fd24-4d9c-aba2-6b51f16d644c">
 
@@ -188,7 +188,7 @@
 
 <img width="800" src="https://github.com/user-attachments/assets/ba411e41-901a-4b11-ae63-9fd0c4ce803b">
 
-- **FASE 3 - Fábricas, Arquibancadas, Grades de Proteção, Tubo e Relógio** - Presente da terceira parte do circuito essa fabrica é bem maior e mais detalhada que a primeira, com chaminés, tubos e grandes cilindros de vapor. As arquibancadas presentes na fase 3, tem seu estilo mais antigo mesmo, bem simples. As grades de proteção em caso de colisão, contem engrenagens e tubos passando vapor por elas, por fim, um grande tubo conectado a uma carcaça de relogio.
+- **FASE 3 - Fábricas, Arquibancadas, Grades de Proteção, Tubo e Relógio** - Presente da terceira parte do circuito essa fabrica é bem maior e mais detalhada que a primeira com chaminés, tubos e grandes cilindros de vapor. As arquibancadas presentes na fase 3 (três), tem seu estilo mais antigo, mais simples. As grades de proteção em caso de colisão, contém engrenagens e tubos passando vapor por elas, por fim, um grande tubo conectado a uma carcaça de relógio.
 
 <img width="800" src="https://github.com/user-attachments/assets/62e499da-45dc-4aa3-b894-8e8651ce1a05">
 
@@ -207,7 +207,7 @@
 
 - **elementos**
 
-- **Pista Neolondres ** A pista ambienta o jogador no cenário de destruição e pós-guerra. Possuindos cruvas estreitas e poucas retas para aumento de velocidade.
+- **Pista Neolondres ** A pista ambienta o jogador no cenário de destruição e pós-guerra. Possuindo curvas estreitas e poucas retas para aumento de velocidade.
 
 <img width="800" src="https://github.com/user-attachments/assets/803a7071-2184-4ba2-8b89-df4e1614e80b">
 
@@ -239,11 +239,9 @@
 
 <img width="800" src="https://github.com/user-attachments/assets/53a1bf3f-444a-4903-a63f-960e6032c789">
 
-- **Fase 3 - Região luxuosa e Palácio de Buckingham**
-
+- **Fase 3 - Região luxuosa e Palácio de Buckingham** - A região da burguesia engloba cores marcantes e fortes, tons de amarelo e cinza. Abrindo margens para cores terrosas e o bege no palácio de Buckingham.
 
 <img width="800" src="https://github.com/user-attachments/assets/82b6e827-7e7e-40df-b614-0f5d68e8ca9a">
-
 
 <img width="800" src="https://github.com/user-attachments/assets/05759a52-a5d1-445e-8947-bffddcca07d5">
 
@@ -254,7 +252,7 @@
 ***
 
 ### Modelagem dos Personagens
-Os carros a seguir são respectivamente, os carros citados anteriormente no processo do âmbito artístico e de narrativa. As imagens exibem um pouco mais de ângulos e cores que os mesmos possuem na modelagem. 
+Os carros a seguir são respectivamente, os carros citados anteriormente no processo do âmbito artístico e de narrativa. As imagens exibem um pouco mais de ângulos e cores que os mesmos possuem na modelagem e dessa forma, foi mantido no projeto principal.
 
 #### Apophis 
 
