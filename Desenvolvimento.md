@@ -80,10 +80,10 @@ public void DefirValores(float lvl, WheelCollider[] rodas, AnimationCurve curve,
         indoFrente = true;
 }
 ```
-- O primeiro método da classe define os principais valores que serão usados para a movimentação do carro. Este é uma método que é chamada apenas uma vez, ou seja, só é utilizado quando o carro passa a existir.
+- O primeiro método da classe define os principais valores que serão usados para a movimentação do carro. Este é um método que é chamada apenas uma vez, ou seja, só é utilizado quando o carro passa a existir.
 - Os valores que determinam as características dos carros são escalonadas de acordo com o nível. Os valores que se alteram em diferentes carros são:
-   - **torqueMax**: Determina a força máxima que será imprimida nas rodas dos carros, sendo efetivamente oque faz o carro se mover. A cada nível, essa força é aumentada.
-   - **rpmMax**: Determina quantas rotações por minuto são necessárias para que o carro troque de marcha. Essa característica é a responsável por delimitar a velocidade máxima de um carro. Quanto maior o nível, mais alto será o valor.
+   - **torqueMax**: Determina a força máxima que será imprimida nas rodas dos carros, sendo efetivamente o que faz o carro se mover. A cada nível, essa força é aumentada.
+   - **rpmMax**: Determina quantas rotações por minuto são necessárias para que o carro troque de marcha. Essa característica é responsável por delimitar a velocidade máxima de um carro. Quanto maior o nível, mais alto será o valor.
    - **rpmMin**: Semelhante ao rpmMax, o rpmMin determina quantas rotações por minuto são necessárias para que o carro caia uma marcha. Quanto maior o nível, mais alto será o valor.
    - **freio**: É a força imprimida nas rodas para parar seu movimento. Este valor é diretamente ligado ao torqueMax e ao nível.
 
@@ -94,7 +94,7 @@ public void DefirValores(float lvl, WheelCollider[] rodas, AnimationCurve curve,
         sent = senti;
     }
 ```
-- Esta é um método que define a aceleração e o sentido do carro, direções verticais e horizontais respectivamente. Este método é constantemente atualizado.
+- Este é um método que define a aceleração e o sentido do carro, direções verticais e horizontais respectivamente. Este método é constantemente atualizado.
 
 ```
     public void Andar(UnityEngine.Vector3 up, float lvl, UnityEngine.Vector3 forwardR)
@@ -192,9 +192,9 @@ public void DefirValores(float lvl, WheelCollider[] rodas, AnimationCurve curve,
     }
 ```
 - Este é o método que efetivamente move o carro, funcionando em diversas partes.
-   - **Direção do Carro**. Nesse segmento do método, é definida a angulação das rodas para guiar os carros. Para auxiliar essa rotação, é utilizado uma rotação com uma força externa para girar o carro para o sentido correto.
-   - **Velocidade e RPM**. Aqui são definidos os valores de velocidade e RPM (rotações por minuto) do carro. Estes valores são utilizados para definir forças que influenciam no carro.
-   - **Troca de Marcha**. A troca de marcha limita a velocidade de cada carro de acordo com o RPM, diminuindo a aceleração a cada marcha avançada. Uma vez que a ultima marcha é atingida, o carro alcança sua velocidade máxima. A marcha ré verifica se o carro está andando para trás, caso essa condição seja alcançada, a marcha é trocada imediatamente para a ultima, e o carro é impedido de acelerar.
+   - **Direção do Carro**. Nesse segmento do método, é definida a angulação das rodas para guiar os carros. Para auxiliar essa rotação, é utilizado uma força externa para girar o carro para o sentido correto.
+   - **Velocidade e RPM**. Aqui são definidos os valores de velocidade e RPM (rotações por minuto) do carro. Estes valores são utilizados para definir forças que influenciam o carro.
+   - **Troca de Marcha**. A troca de marcha limita a velocidade de cada carro de acordo com o RPM, diminuindo a aceleração a cada marcha avançada. Uma vez que a última marcha é atingida, o carro alcança sua velocidade máxima. A marcha ré verifica se o carro está andando para trás, caso essa condição seja alcançada, a marcha é trocada imediatamente para a última, e o carro é impedido de acelerar.
    - **Forças Exercidas no carro**. A primeira funcionalidade desse segmento é definir se  o carro está indo para frente ou para trás. Após isso, é verificado se a aceleração está no mesmo sentido que o carro está indo no momento e, caso não esteja, é aplicado uma força de travagem nas rodas para desacelerar o carro. Após isso, se o carro estiver indo no mesmo sentido que a aceleração, é feita uma equação para calcular a força que será exercida nas rodas.
 
 ### Input: Jogador
@@ -338,8 +338,8 @@ public class CarroJogador : MonoBehaviour
 }
 
 ```
-- Um carro controlado pelo jogador, naturalmente possui um input definido pelo mesmo. A aceleração e o sentido são definidos pelo `Input` predefinido pela própria engine.
-- O sistema de ultrapassagem funciona com base em Raycast. É criado um raio que parte das rodas para as laterais, cobrindo a largura da pista. Toda vez que um carro é identificado, ocorrem diversas verificações para determinar se o carro foi ultrapassado ou se o jogador foi deixado para trás. Essa verificação ocorre para todos os carros que forem identificados no Raycast, através do método ``RaycastAll``. Para verificar se um carro já foi ultrapassado, uma variável boolean interna dos carros IA se torna real caso o jogador ultrapasse e falsa caso o oposto aconteça.
+- Um carro controlado pelo jogador, naturalmente possui um input definido pelo mesmo. A aceleração e o sentido são definidos pelo `Input` predefinido pela própria engine do Unity.
+- O sistema de ultrapassagem funciona com base em Raycast. É criado um raio que parte das rodas para as laterais, cobrindo a largura da pista. Toda vez que um carro é identificado, ocorrem diversas verificações para determinar se o carro foi ultrapassado ou se o jogador foi deixado para trás. Essa verificação ocorre para todos os carros que forem identificados no Raycast, através do método ``RaycastAll``. Para verificar se um carro já foi ultrapassado, a variável boolean interna dos carros IA se torna real caso o jogador ultrapasse e caso o oposto aconteça ela se tornará falsa.
 ### Input: Máquina
 ```
 public class CarroIA : MonoBehaviour
@@ -429,7 +429,7 @@ public class CarroIA : MonoBehaviour
     }
 }
 ```
-- Um carro controlado pela máquina é guiado por "Waypoins" na pista e tem seus inputs definidos por eles. Cada waypoint possui um valor de velocidade armazenado em si, caso a velocidade armazenada no waypoint seja maior que a velocidade atual do carro, a aceleração será positiva, caso o contrario será negativa. Para definir o sentido, é utilizado o método `Clamp` para limitar a diferença da distancia do carro para o waypoint entre -1 e 1.
+- Um carro controlado pela máquina é guiado por "Waypoints" na pista e tem seus inputs definidos por eles. Cada waypoint possui um valor de velocidade armazenado em si, caso a velocidade armazenada no waypoint seja maior que a velocidade atual do carro, a aceleração será positiva, caso o contrario será negativa. Para definir o sentido, é utilizado o método `Clamp` para limitar a diferença da distância do carro para o waypoint entre -1 e 1.
 
 
 ## Script Câmera 
@@ -485,9 +485,9 @@ public class CarCam : MonoBehaviour
     }
 }
 ```
-- A função `Lerp` é utilizada para gerar um "atraso" na câmera do jogador, permitindo que a câmera vá tomando uma distancia cada vez maior quanto mais rápido o carro se move, ajudando na sensação de  velocidade.
+- A função `Lerp` é utilizada para gerar um "atraso" na câmera do jogador, permitindo que a câmera vá tomando uma distância cada vez maior quanto mais rápido o carro se move, ajudando na sensação de velocidade.
 
-- Esta é uma lógica simples que muda o sentido em que a câmera olha para o jogador dependendo da direção que o carro está se movendo. A câmera verifica se a velocidade vetorial do carro é maior que o valor de tolerância para a mudança de direção, quando a condição é atingida, a câmera rotaciona para a nova posição.
+- Esta é uma lógica simples que muda o sentido em que a câmera olha para o jogador dependendo da direção que o carro está se movendo. A câmera verifica se a velocidade vetorial do carro é maior que o valor de tolerância para a mudança de direção, quando a condição é atingida, a câmera é rotacionada para uma nova posição.
 
 ## Fatores Dificuldades das Pistas
 
@@ -639,7 +639,7 @@ public class PistaMolhada : MonoBehaviour
     }
 }
 ```
-- Para simular a pista molhada, toda vez que um carro entra no colisão, os valores de física de suas rodas são alterados para que ele deslize mais, simulando assim uma pista escorregadia.
+- Para simular a pista molhada, toda vez que um carro entra no colisão, os valores de física de suas rodas são alterados para que ele deslize com facilidade, simulando assim uma pista escorregadia.
 
 ## Habilidade dos Personagens
 - 4(quatro) dos 6(seis) carros possuem habilidades únicas atreladas a si, com os dois excedentes sendo variações de valores de um carro mais rápido e instável e um carro mais lento e estável.
@@ -688,7 +688,7 @@ public class EVA : MonoBehaviour
 }
 ```
 - E.V.A. usa um valor interno de combustível para se impulsionar para frente. O valor de combustível (vapor) é diminuído a cada segundo quando se aperta o botão definido. Após alguns segundos de inatividade, o combustível começa a se auto preencher.
-- O Slider "barra" é um indicativo visual do quanto o carro ainda possui em seu combustível.
+- O Slider "barra" é um indicativo visual da interface que apresenta quanto o carro ainda possui em seu combustível.
 
 ### Raptor
 ```
@@ -767,8 +767,8 @@ public class Raptor : MonoBehaviour
 }
 
 ```
-- Raptor possui uma barra de vida que é desgastada quando é colidido com outro carro. Ao colidir, Raptor ganha um impulso de velocidade de acordo com sua força. Caso tente colidir com um carro e não possua pontos de vida o bastante, Raptor terá uma penalidade em seu movimento. Os pontos de vida se regeneram após alguns segundos de inatividade.
-- Toda vez que o Raptor colide com outro carro, ele começa a executar sua animação de sua cauda, cessando a animação somente ao fim de seu cooldown. O Slider "barra", mostra o quanto de HP o carro tem disponível.
+- Raptor possui uma barra de vida que é desgastada quando é colidida com outro carro. Ao colidir, Raptor ganha um impulso de velocidade de acordo com sua força. Caso tente colidir com um carro e não possua pontos de vida o bastante, Raptor terá uma penalidade em seu movimento. Os pontos de vida se regeneram após alguns segundos de inatividade.
+- Toda vez que o Raptor colide com outro carro, ele começa a executar sua animação de sua cauda, e somente cessando a animação ao fim de seu cooldown. O Slider "barra", mostra o quanto de HP o carro tem disponível.
 
 ### Apophis
 ```
@@ -867,11 +867,11 @@ public class Cacador : MonoBehaviour
     }
 }
 ```
-- O caçador identifica se existe um carro em sua frente, enquanto isso acontecer, é acumulado um valor de velocidade interna. Após sair de trás de um carro, o valor de velocidade é descarregado por partes. O caçador não possui um tempo de espera para poder ativar sua habilidade.
+- O caçador identifica se existe um carro em sua frente, quando isso ocorrer, é acumulado um valor de velocidade interna. Após sair de trás de um carro, o valor de velocidade é descarregado por partes. O caçador não possui um tempo de espera para poder ativar sua habilidade.
 
 ## Extras
 ### Status dos Carros
-- Os Status dos carros são mostrados através de 2 sliders inversamente proporcionais. São apresentados potencial de velocidade e controle de cada carro automaticamente.
+- Os Status dos carros são mostrados através de 2 sliders inversamente proporcionais. São apresentados os potenciais de velocidade e controle de cada carro automaticamente.
 ```
 public class carroStatus(){
    Slider velocidade;
@@ -946,7 +946,7 @@ public class CarroSpawn : MonoBehaviour
     }
 }   
 ```
-- O SpawnTrigger é utilizado para recolocar carros na cena. Toda vez que o jogador passa por esse trigger, é invocado um número de carros até que se chegue em um limite.
+- O SpawnTrigger é utilizado para recolocar os carros na cena. Toda vez que o jogador passa por esse trigger, é invocado um número de carros até que se chegue em um limite.
 
 ### Som dos carros
 ```
@@ -972,10 +972,10 @@ public class CarroSom : MonoBehaviour
     }
 }
 ```
-- O som dos carros é tocado através de um componente `Audio Source`, tendo seu tom mudado em função de sua velocidade pelo script. O tom possui um valor mínimo e máximo que possa alcançar.
+- O som dos carros é tocado através de um componente `Audio Source`, tendo seu tom mudado em função de sua velocidade pelo script. O tom possui um valor mínimo e máximo que possa alcançar durante a corrida.
 
-## Cenario
-- Classe cenario usada para gerenciar a cena com a fase selecionada e carro escolhido
+## Cenário
+- Classe cenário é usada para gerenciar a cena com a fase selecionada e carro escolhido pelo jogador.
 
 ```
 public class Cenario
@@ -1029,7 +1029,7 @@ public class Cenario
 ```
 
 ## CicloDoDia
-- Script usado no gerenciamento do ciclo do dia no jogo, calculando um tempo a partir de uma determinada duração definida. A partir disso ele vai girar a luz direcional da cena no angulo X e modificar sua intensidade a partir de sua rotação
+- Script usado no gerenciamento do ciclo do dia no jogo, calculando um tempo a partir de uma determinada duração definida. A partir disso ele vai girar a luz direcional da cena no ângulo X e modificar sua intensidade a partir de sua rotação.
 
 ```
 public class CicloDoDIa : MonoBehaviour
@@ -1091,7 +1091,7 @@ public class CicloDoDIa : MonoBehaviour
 ```
 
 ## RodaVirar
-- Script usado para virar visualmente os pneus e rodas do carro a partir da direção do colisor de roda do carro.
+- É o Script usado para virar visualmente os pneus e rodas do carro a partir da direção do colisor de roda do carro.
 
 ```
 public class RodaVirar : MonoBehaviour
@@ -1129,7 +1129,7 @@ public class RodaVirar : MonoBehaviour
 ```
 
 ## SliderConfig
-- Script da configuração dos sliders na configuração, o valor do slider é passado para a variavel e assim é modificado,. O mesmo guarda a informação para as outras fases assim mantendo-se sempre alterável em qualquer momento do jogo.
+- É o Script da configuração dos sliders na configuração, o valor do slider é passado para a variável e assim é modificado,. O mesmo guarda a informação para as outras fases assim mantendo-se sempre alterável em qualquer momento do jogo.
 
 ```
 public class SliderConfig : MonoBehaviour
@@ -1158,7 +1158,7 @@ public class SliderConfig : MonoBehaviour
         profile.TryGetSettings(out exposure);
         AjustarBrilho();
 
-        // mantendo valor do audio do jogo a partir da informação armmazenada na maquina;
+        // mantendo valor do audio do jogo a partir da informação armazenada na maquina;
 
         volume = PlayerPrefs.GetFloat("audioJogo");
 
@@ -1167,14 +1167,14 @@ public class SliderConfig : MonoBehaviour
         AudioListener.volume = volume;
 
 
-        // mantendo valor do brilho a partir da informação armmazenada na maquina;
+        // mantendo valor do brilho a partir da informação armazenada na maquina;
         brilho = PlayerPrefs.GetFloat("brilhoJogo");
 
         brilhoJogo.value = brilho;
 
         exposure.keyValue.value = brilho;
 
-        // mantendo valor da musica a partir da informação armmazenada na maquina;
+        // mantendo valor da música a partir da informação armazenada na máquina;
         musica = PlayerPrefs.GetFloat("musicaJogo");
 
         musicaJogo.value = musica;
@@ -1192,7 +1192,7 @@ public class SliderConfig : MonoBehaviour
 
         AudioListener.volume = volume;
 
-        // definindo valor do slider do brihlo do jogo
+        // definindo valor do slider do brilho do jogo
         brilho = brilhoJogo.value;
 
         PlayerPrefs.SetFloat("brilhoJogo", brilho);
@@ -1221,7 +1221,7 @@ public class SliderConfig : MonoBehaviour
 
 
 ## TelaLoading
-- Script da tela de loading. É ativado quando uma ação de mudar de cena é feita, como selecionar um veiculo ou uma fase, ele ativa um canvas de Loading e desativa o canvas padrão com as outras informações. Todos os metodos de mundaça de cena tem um metodo de loading antes da mudança de cena que faz com que o canvas de loadign apareça enquanto determinada cena é carregada.
+- Script da tela de loading. É ativado quando uma ação de mudar de cena é feita, como selecionar um veículo ou uma fase, ele ativa um canvas de Loading e desativa o canvas padrão com as outras informações. Todos os métodos de mudança de cena tem um método de loading antes da mudança de cena que faz com que o canvas de loading apareça enquanto determinada cena é carregada.
 
 ```
 public class TelaLoading : MonoBehaviour
@@ -1296,7 +1296,7 @@ public class TelaLoading : MonoBehaviour
 
 
 ## TrocarCar
-- Script que altera os carros na tela de seleção. É definido um valor que vai aumentando ou diminuindo de acordo com que o jogador vai escolhendo, assim que ele escolhe esse valor é armazenado na maquina para ser usado no momento de identificar o carro escolhido.
+- É o Script que altera os carros na tela de seleção. É definido um valor que vai aumentando ou diminuindo de acordo com que o jogador vai escolhendo, assim que ele escolhe esse valor é armazenado na máquina para ser usado no momento de identificar o carro escolhido.
 
 ```
 public class TrocarCar : MonoBehaviour
@@ -1334,7 +1334,7 @@ public class TrocarCar : MonoBehaviour
 
     private void Update()
     {
-  // altera os valores dos sliders de atributos dos carros com base em seu nivel
+  // altera os valores dos sliders de atributos dos carros com base em seu nível
         velocidade.value = numC + 1;
         controle.value = 5 - numC;
     }
@@ -1382,7 +1382,7 @@ public class TrocarCar : MonoBehaviour
         }
     public void selec()
     {
-  // salva o valor do carro escolhido e passa para a proxima fase
+  // salva o valor do carro escolhido e passa para a próxima fase
         PlayerPrefs.SetInt("ContCar", numC);
         Load.ChamaLoad();
         Load.cena = SceneManager.LoadSceneAsync("SeleFase");
@@ -1393,7 +1393,7 @@ public class TrocarCar : MonoBehaviour
 
 ## TrocarIMG
 
-- Script que troca a imagem da fase exibida, funciona como a seleção de veiculos, temos um valor que se altera de acordo com a fase exibida, quando a fase é escolhida ele verifica esse valor e carrega a fase selecionada.
+- É o Script que troca a imagem da fase exibida, funciona como seleção de veículos, temos um valor que se altera de acordo com a fase exibida, quando a fase é escolhida ele verifica esse valor e carrega a fase selecionada.
 
 ```
 public class TrocarIMG : MonoBehaviour
@@ -1434,7 +1434,7 @@ public class TrocarIMG : MonoBehaviour
     public void passar()
     {
 
-// aumenta o valor do cenario exibido
+// aumenta o valor do cenário exibido
         if (num < 5)
         {
 
@@ -1499,7 +1499,7 @@ public class TrocarIMG : MonoBehaviour
 <img width = "550" src="https://github.com/user-attachments/assets/68a10df1-6d8e-4761-8648-7a785adcbc5f">
 
 ## SpawnarCarro
-- Script que verifica o valor do carro salvo durante a seleção de personagem e aplica em uma lista onde estão os carros a partir do método na classe cenário, o numero ira corresponder ao carro escolhido junto de seus ícones de capacetes.
+- É o Script que verifica o valor do carro salvo durante a seleção de personagem e aplica em uma lista onde estão os carros a partir do método da classe cenário. O número irá corresponder ao carro escolhido junto de seus ícones de capacetes.
 ```
 public class SpawnarCarro : MonoBehaviour
 {
@@ -1525,7 +1525,7 @@ public class SpawnarCarro : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
- // instanciando o método da classe Cenario que verifica
+ // instanciando o método da classe Cenário que verifica
         Cen.GerarCarro(ContCar);
 
         
@@ -1535,7 +1535,7 @@ public class SpawnarCarro : MonoBehaviour
 ```
 
 ## ConfiVideo
-- Script que passa da cena com video de inicio do jogo para o menu com base no tempo decorrente
+- É o Script que passa da cena com video de início do jogo para o menu com base no tempo decorrente.
 
 ```
 
@@ -1561,7 +1561,7 @@ public class ConfiVideo : MonoBehaviour
 ```
 
 ## BotoesUI
-- Script que gerencia os botões de todo o jogo, desde o que inicia o jogo ao da tela de configurações. Sendo diversos métodos que são chamados por determinados botões, em sua grande maioria são para ativar alguma tela ou passar para uma cena diferente.
+- É o Script que gerência os botões de todo o jogo, desde o que inicia o jogo ao da tela de configurações. Sendo diversos métodos que são chamados por determinados botões, em sua grande maioria são para ativar alguma tela ou passar para uma cena diferente.
 
 ```
 public class BotoesIU : MonoBehaviour
@@ -1585,7 +1585,7 @@ public class BotoesIU : MonoBehaviour
     {
         Load = GetComponent<TelaLoading>();
         
-  // bool definido com true para manter desativada a tela de configuração e credito
+  // bool definido com true para manter desativada a tela de configuração e crédito
         confiTela = true;
         crediTela = true;
        
@@ -1652,7 +1652,7 @@ public class BotoesIU : MonoBehaviour
     }
     public void creditos()
     {
-  // verifica o bool de creditos para exibir ou fechar a tela de configuração
+  // verifica o bool de créditos para exibir ou fechar a tela de configuração
         if (crediTela)
         {
             crediTela = false;
@@ -1699,7 +1699,7 @@ public class BotoesIU : MonoBehaviour
 }
 ```
 ## Velocimetro
-- Script do velocímetro do carro onde ele recebe os valores da classe Carro e do script do carro jogador, assim exibindo no canto inferior direito a velocidade e marcha do carro. O ponteiro ele rotaciona no eixo Z de acordo com o aumento do RPM (rotação por minuto).
+- É o Script do velocímetro do carro onde ele recebe os valores da classe Carro e do script do carro jogador, assim exibindo no canto inferior direito a velocidade e marcha do carro. O ponteiro ele rotaciona no eixo Z de acordo com o aumento do RPM (rotação por minuto).
 
 ```
 public class Velocimetro : MonoBehaviour
@@ -1754,7 +1754,7 @@ public class Velocimetro : MonoBehaviour
 ```
 
 ## ConfiChuva
-- Script que faz a ativação das partículas de chuva e da neblina gerada por ela. A chuva fica ativa com a entrada do jogador no trigger da área de chuva assim a ativando, após sair a chuva é desativada.
+- Script que faz a ativação das partículas de chuva e da neblina gerada por ela. A chuva fica ativa com a entrada do jogador no trigger da área de chuva assim a ativando, após sair, a chuva é desativada.
 
 ```
 public class ConfiChuva : MonoBehaviour
@@ -1821,7 +1821,7 @@ public class ConfiChuva : MonoBehaviour
 ```
 
 ## SeguirChuva
-- Script que faz a chuva seguir o carro do player após a ativação. A chuva segue o jogador igualando seus valores X e Z mantendo um Y padrão
+- É o Script que faz a chuva seguir o carro do player após a ativação. A chuva segue o jogador igualando seus valores X e Z, mantendo o valor Y padrão.
 
 ```
 public class Seguirchuva : MonoBehaviour
@@ -1843,7 +1843,7 @@ public class Seguirchuva : MonoBehaviour
 }
 ```
 ## FinalizarCorrida
-- Script que gerencia a corrida, fazendo a cronometragem do tempo, contando ultrapassagens e finalizando a corrida após o jogador alcançar o numero máximo de ultrapassagem ou o cronometro chegar  0.
+- É o Script que gerência a corrida, fazendo a cronometragem do tempo, contando ultrapassagens e finalizando a corrida após o jogador alcançar o número máximo de ultrapassagem ou o cronômetro chegar a 0.
 ```
 public class FinalizarCorrida : MonoBehaviour
 {
@@ -1940,7 +1940,7 @@ public class FinalizarCorrida : MonoBehaviour
        
         if (Terminar == true)
         {
-    // Com a corrida terminada é feita uma transição de câmera e contado um tempo até seu fim
+    // Com a corrida terminada é feita uma transição de câmera e contando um tempo até seu fim
             fimTimeLine.SetActive(true);
             CamFim.AtivarCamFim();
             transicao += Time.deltaTime;
@@ -1975,7 +1975,7 @@ public class FinalizarCorrida : MonoBehaviour
     }
     public void IniciaContagem()
     {
-  // Instancia o método de contar tempo
+  // Instância o método de contar tempo
         Cor.ContarTempo();
 
         Contador(Cor.TempoAtual, GetTempo(), GetTempoFinal());
@@ -2014,7 +2014,7 @@ public class FinalizarCorrida : MonoBehaviour
 ```
 
 ## CamFimCorrida
-- Script que identifica a câmera de finalização do carro ativo
+- É o Script que identifica a câmera de finalização do carro ativo.
 ```
 public class CamFimCorrida: MonoBehaviour
 {
