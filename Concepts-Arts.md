@@ -57,33 +57,56 @@ Os cenários, ao contrário das Concept Art dos carros, foram feitos à medida d
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20BrasilCenario1%20(1).jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/CENA%20COMPLETA%20(2).jpg" width="800">
-
+- Seguindo o estilo biopunk as primeiras versões da fase do Brasil se baseia na ideia de monstros invadindo e convivendo em no meio da cidade uma grande metrópole, com grandes edifícios e com a natureza invadindo o local. 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/s_%20mato%20(2).jpg" width="800">
+
+- Na segunda fase, temos como inspiração o Rio De Janeiro se fundindo com a estética biopunk, com prédios em formatos ovais e diferentes do comum presente na sociedade.
+
+
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/CENA%20COMPLETA%20(2).jpg" width="800">
+- Como ultima fase no Brasil, temos uma área mais florestal Com ocas indígenas que viriam a ser mais tecnológicas. Além disso mantemos uma capsula que esconde um mistério suspensa no meio da pista
 
 #### Austrália - Concept Art
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20AustraliaCenario1.jpg" width="800">
 
-<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20AustraliaCenario2.jpg" width="800">
+- Para a Austrália adotamos a estética steampunk que foca na indústria do vapor em uma era vitoriana. Na primeira fase temos uma área urbana com fabricas bem ao fundo e mais alguns elementos desta estética como o relógio.
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO.jpg" width="800">
+
+- A segunda fase segue ainda mais o estilo industrial do steampunk com muros bem robustos e duas torres de entrada para a ponte. Por fim o elemento que define o local, ao fundo é possível ver a Opera House
+
+<img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20AustraliaCenario2.jpg" width="800">
+
+- Como ultima parte da pista australiana temos um área dedicada mais ao espectador da corrida e o ápice das fabricas presentes no pais, junto de um horizonte chamativo pela paisagem.
 
 #### Reino Unido - Concept Art
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20ReinoUnidoCenario1.jpg" width="800">
 
+- O Reino Unido cenário onde a guerra é bem presente, passamos por uma área urbana destruída, sobrando apenas os destroços dos edifícios.
+
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20ReinoUnidoCenario2.jpg" width="800">
 
+- Em sua segunda parte estamos no epicentro de todo o conflito, no meio da ponte de Londres podemos ver o caos ao fundo, com tanques e aviões atacando, além de todo cenário de guerra.
+
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20ReinoUnidoCenario3.jpg" width="800">
+
+ - Por fim o ultimo trecho, temos a área da burguesia e nobreza de Londres, com arranha-céus e um grande palacio que esta longe da guerra porém só por um momento. 
 
 #### Japão - Concept Art
 
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20(1).jpg" width="800">
 
+- No Japão seguimos para a estética Cyberpunk com o forte neon presente nas fases. Em seu primeiro trecho passamos por uma metrópole japonesa tomada pela tecnologia e pelas luzes. 
+
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20JapaoCenario2.jpg" width="800">
 
+- No segundo trecho vamos para uma parte mais feudal do Japão, seguindo com sua principal cultural japonesa, contudo com a tecnologia da grande metrópole presente mas de forma controlada diferente da cidade
+
 <img src="https://github.com/YosagiGames/CaosCruiser/blob/main/Imgs/ConceptArt/ConceptArtCenarios/DEFINITIVO%20_%20JapaoCenario3.jpg" width="800">
+
+- Por fim, apesar de manter a naturalidade do ambiente japonês como o monte Fuji ao fundo e as belas arvores de cerejeira, porém a extração da tecnologia presente no monte Fuji é continua e esta bem visível ao decorrer da fase. 
 
 ***
 
